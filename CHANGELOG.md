@@ -2,6 +2,38 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+### ⚠️ Changes you may need to act on
+- **Web & Mail: the 26.11.27 package could not start its web server.** nginx and PHP were missing libraries, and BIND and memcached were not in the package at all. The new package has everything again; it updates itself after the system update, or update it under Extensions.
+
+### 🌐 Network
+- **Two network cards on the same network keep their addresses.** One card answered for the other's address, so the appliance gave up its address and took a new one, a different one on every start. Each card now answers only for its own addresses.
+- **A network card without an address of its own** (some boards ship a second card with an empty one) keeps the same address and the same name on every start, also when another device is switched off in the BIOS. Before, it got a new random address each time, so the DHCP server handed it a new lease, and its name could change to something like eth126.
+- **The interface address without https://** — typing the address with :8443 but without https:// opened an empty page. It now goes to the interface.
+- **A WiFi card coming up** no longer takes the addresses of the wired cards away for a few seconds.
+- **Intel WiFi cards** (such as the AX211) find their firmware and see networks.
+
+### 🖥️ Interface
+- **Overview:** the appliance's card now shows the whole machine across the full width — a picture of the board, the processor, board, BIOS, memory, kernel, graphics card, the network cards and the drives — with what runs, System Health and the latest messages below it. The tiles at the top show CPU, RAM and storage use as rings, the drives, the network cards with a link and the hottest temperature, then what runs, the apps and the uptime.
+- **Info:** without the Ignis banner; this install and the credits are at the end of the page.
+- **The terminal under System** shows the shell again; it stayed empty.
+- **Containers** no longer shows up for a few seconds after a reload on an appliance without Docker.
+- **Settings pages** no longer fail now and then with "the extension … is disabled".
+- **Network boot** lists the ISOs on the data volume.
+
+### 📦 Apps
+- **Video Station:** MP4, MOV, AVI and WebM videos reach TVs and other DLNA players.
+- **Audio Station:** DLNA players see the music, and Play on keeps working after the settings are saved.
+- **Photos:** shared links keep their names; People counts who is left after removing someone.
+- **Live TV:** switching channels on a single tuner works, and slow channels start faster.
+- **Download Station:** a magnet link is one row, and removing it removes its files.
+- **Backup & Sync:** files downloaded from a backup keep their names; Cloud Sync's folder picker shows the folders.
+- **Game Servers:** backups and the Files tab list what is there.
+- **Web & Mail:** the database dumps list shows the dumps.
+- **LED Control:** the page sees the controller running.
+- **NVIDIA:** on an appliance without an NVIDIA card, the driver says so.
+
 ## 26.11.27
 
 *2026-11-27*
