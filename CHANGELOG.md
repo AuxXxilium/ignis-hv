@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.11.28
+
+*2026-11-28*
 
 ### ⚠️ Changes you may need to act on
 - **Web & Mail: the 26.11.27 package could not start its web server.** nginx and PHP were missing libraries, and BIND and memcached were not in the package at all. The new package has everything again; it updates itself after the system update, or update it under Extensions.
