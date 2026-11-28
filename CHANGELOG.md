@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.11.28.1
+
+*2026-11-28*
 
 ### 🌐 Network
 - **Two network cards on the same network answer through the right card.** Answers to the second card's address left through the first card, so a WireGuard phone or laptop set to that address never connected. Each address now answers through its own card, also after a new DHCP lease, a fixed address or a virtual network on the card.
