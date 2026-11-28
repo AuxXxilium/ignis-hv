@@ -2,6 +2,22 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+### 🌐 Network
+- **Two network cards on the same network answer through the right card.** Answers to the second card's address left through the first card, so a WireGuard phone or laptop set to that address never connected. Each address now answers through its own card, also after a new DHCP lease, a fixed address or a virtual network on the card.
+- **Changing the card your browser uses** waits to be kept again with two cards on the same network: the 90-second undo looked at the wrong card.
+
+### 🖥️ Interface
+- **App screens** (Web Browser, Windows Apps, Android Apps, consoles) use the fast UDP connection on an address the appliance got after the screens' service started, instead of falling back to TCP until a restart.
+
+### 📦 Apps
+- **Calendar & Contacts:** phones, DAVx⁵ and Thunderbird find the calendars and address books with the appliance's address alone (`/.well-known/caldav` and `/.well-known/carddav`).
+- **Download Station:** a magnet link without trackers finds its peers on a fresh install too; before, it could wait a long time for nothing.
+- **App Station:** removing an app also removes the Docker images it brought, unless another app or container still uses them.
+- **Game Servers:** a deleted server's container no longer stays behind and keeps its ports.
+- **Video Station and Drive:** after the Graphics Runtime was installed or updated, conversions went back to the graphics card only an hour later; now within two minutes.
+
 ## 26.11.28
 
 *2026-11-28*
