@@ -2,6 +2,11 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+### 🛠️ Fixes
+- **Email from the appliance reaches more mail servers.** Ignis introduced itself to the mail server with a name that was no host name, and servers that check it turned the email away. Microsoft 365 and Outlook got no answer at all, because Ignis stopped waiting before their server replied. When sending fails, the test on System > Email now shows the mail server's own reason, such as a wrong password, instead of just "Error".
+
 ## 26.11.28.1
 
 *2026-11-28*
