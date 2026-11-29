@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.11.29
+
+*2026-11-29*
 
 ### 🖥️ Interface
 - **Every button shows an icon beside its word**, across the interface, in dialogs and on every app's page, so actions are quicker to tell apart. The account menu's My profile, Change password, Two-factor sign-in and Sign out have their icons too.
