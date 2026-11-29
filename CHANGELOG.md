@@ -4,6 +4,12 @@ What each Ignis release brings, the newest first.
 
 ## Next
 
+### 🖥️ Interface
+- **Every button shows an icon beside its word**, across the interface, in dialogs and on every app's page, so actions are quicker to tell apart. The account menu's My profile, Change password, Two-factor sign-in and Sign out have their icons too.
+- **Dialogs blur and dim the page behind them again.** An animation had switched that off, so the page showed sharp through every dialog.
+- **The desktop's shortcuts lost their thin white ring**, like every other box.
+- **A virtual machine's addresses are copy buttons** instead of text links.
+
 ### 🛠️ Fixes
 - **Email from the appliance reaches more mail servers.** Ignis introduced itself to the mail server with a name that was no host name, and servers that check it turned the email away. Microsoft 365 and Outlook got no answer at all, because Ignis stopped waiting before their server replied. When sending fails, the test on System > Email now shows the mail server's own reason, such as a wrong password, instead of just "Error".
 
