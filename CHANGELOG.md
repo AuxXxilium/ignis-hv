@@ -2,6 +2,11 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+### 💻 Machines
+- **A virtual machine can no longer be given all of the host's memory.** The host keeps 2 GB for itself, so a machine gets at most the rest. Before, an 8 GB machine on a host with 8 GB started fine and was ended by the host as soon as the guest really used its memory, for example while DSM was installing a package. The editor shows the limit beside Memory, and a machine set higher than this host can give asks to be lowered before it starts. New DSM machines from Arx DSM start at what the host can give when that is under 8 GB.
+
 ## 26.12.01
 
 *2026-12-01*
