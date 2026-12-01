@@ -8,7 +8,17 @@ What each Ignis release brings, the newest first.
 - **A virtual machine can no longer be given all of the host's memory.** The host keeps 2 GB for itself, so a machine gets at most the rest. Before, an 8 GB machine on a host with 8 GB started fine and was ended by the host as soon as the guest really used its memory, for example while DSM was installing a package. The editor shows the limit beside Memory, and a machine set higher than this host can give asks to be lowered before it starts. New DSM machines from Arx DSM start at what the host can give when that is under 8 GB.
 - **The host's memory goes further.** When memory runs short, the pages used least are now compressed in memory, typically to a third, instead of the host ending a machine. It is on by default and can be turned off on System > Host > Memory.
 - **Machines of one kind can share their memory.** On System > Host > Memory, "Merge identical memory of the machines" keeps one copy of pages that are the same in several machines, such as two DSM or two Windows machines. It is off by default, because it costs some processor time and lets machines learn a little about each other's memory.
-- **Memory a Linux machine frees goes back to the host.** Before, a build or a large copy inside a machine kept that memory away from the host for as long as the machine ran. It is set per machine under Extended settings ("Return freed memory"); a Windows machine can use it with the virtio balloon driver.
+- **Memory a Linux machine frees goes back to the host.** Before, a build or a large copy inside a machine kept that memory away from the host for as long as the machine ran. It is set per machine under Extended settings ("Return freed memory"); a Windows machine can use it with the virtio balloon driver. DSM machines from Arx DSM use it too.
+
+### 🖥️ Interface
+- **System > Host lines up.** Hostname and Uploads sit one above the other beside the web interface ports, and Virtualisation and Memory share the row below, without empty space between the boxes.
+- **The help texts describe Ignis as it is now.** Many still named things that have changed: the firewall as an extension, Network Shares as an app of its own, the old runtimes, Settings buttons where the gear is now, and the Schedules tab. Button names, the Users page, the roles and where to restart or shut down the host are now right everywhere, in every language.
+- **"Last run" on Schedules** is a date and time instead of a raw timestamp, and removing a USB or test device in the machine editor looks like removing any other device.
+
+### 🛠️ Fixes
+- **Share links work again in Drive, Photos and Video Station.** Since 26.11.22 making or showing a link could fail, so Shared by me stayed empty once a link existed, and converting a video from Drive could not reach the server.
+- **A RAID 1 volume reads as mirrored on Storage.** It said "no protection against a drive failing", although it survives one drive failing.
+- **A phpMyAdmin website has its icon** on Web Station again.
 
 ## 26.12.01
 
