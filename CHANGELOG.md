@@ -6,6 +6,9 @@ What each Ignis release brings, the newest first.
 
 ### 💻 Machines
 - **A virtual machine can no longer be given all of the host's memory.** The host keeps 2 GB for itself, so a machine gets at most the rest. Before, an 8 GB machine on a host with 8 GB started fine and was ended by the host as soon as the guest really used its memory, for example while DSM was installing a package. The editor shows the limit beside Memory, and a machine set higher than this host can give asks to be lowered before it starts. New DSM machines from Arx DSM start at what the host can give when that is under 8 GB.
+- **The host's memory goes further.** When memory runs short, the pages used least are now compressed in memory, typically to a third, instead of the host ending a machine. It is on by default and can be turned off on System > Host > Memory.
+- **Machines of one kind can share their memory.** On System > Host > Memory, "Merge identical memory of the machines" keeps one copy of pages that are the same in several machines, such as two DSM or two Windows machines. It is off by default, because it costs some processor time and lets machines learn a little about each other's memory.
+- **Memory a Linux machine frees goes back to the host.** Before, a build or a large copy inside a machine kept that memory away from the host for as long as the machine ran. It is set per machine under Extended settings ("Return freed memory"); a Windows machine can use it with the virtio balloon driver.
 
 ## 26.12.01
 
