@@ -34,7 +34,7 @@ Ignis turns a PC or server into a small, dedicated host for virtual machines, co
 ### 🖥️ Virtual machines
 
 * **Windows and Linux**: create, edit, clone and run Windows, Windows Server and Linux machines. Each machine can have its own TPM 2.0 and Secure Boot with Microsoft's keys, so Windows 11 installs without workarounds
-* **Screen in the browser**: open a machine's display in a browser tab. You can change its CD/DVD, and shut it down, reset it or power it off from the same window
+* **Screen in the browser**: open a machine's display in a window of its own, and shut it down, reset it or power it off from there. Change its CD/DVD while it runs, from the machine's menu (**CD/DVD drives**)
 * **Snapshots and backups**: save a machine's state and go back to it. Back it up on a timetable, and old snapshots are cleaned up for you
 * **Schedules for everything**: plan machine tasks, container updates and the tasks of your apps, such as nightly website and mail backups, in one place
 * **Import and export**: bring in machines from ESXi, Hyper-V, VirtualBox or an `.ova` file, and export them as `.ova` for other systems
@@ -72,7 +72,7 @@ Ignis turns a PC or server into a small, dedicated host for virtual machines, co
 
 ### 🧩 Apps
 
-Add apps from the **Extensions** tab. Install only the ones you need; each one is updated on its own, apart from Ignis. In the sidebar your apps sit right under the machines, grouped into **Files**, **Media**, **Web & Mail**, **Network**, **Apps** and **Misc**, and each group can be folded away. When an app requires another one, the tab tells you and installs it with a click, and apps you have switched on start by themselves when Ignis starts.
+Add apps from the **Extensions** tab. Install only the ones you need; each one is updated on its own, apart from Ignis. In the sidebar your apps sit right under the machines, grouped into **Files**, **Media**, **Web & Mail**, **Network**, **Apps**, **Runtimes** and **Misc**, and each group can be folded away. When an app requires another one, the tab tells you and installs it with a click, and apps you have switched on start by themselves when Ignis starts.
 
 Apps that belong together come as one package: **Web & Mail**, **Drive & Shares**, **Backup & Sync**, the **Graphics Runtime**, and **Docker** with App Station. One switch turns the whole package on or off, updates and removes it. If you had one of the parts installed on its own before, it moves into its package with everything it holds.
 
@@ -118,15 +118,7 @@ One page for backups and cloud sync. **Backup** makes encrypted, versioned backu
 
 **Use it for:** the 3-2-1 rule (a USB disk, a second Ignis at a friend's, the cloud); backing up the family's laptops every day; restoring a dead PC's whole disk; keeping a copy of your Google Drive or OneDrive at home; backing up the VMs of an ESXi or Hyper-V host.
 
-<img alt="Backup: five backup tasks with their state and buttons" src="assets/screenshots/apps/backup.png" width="100%">
-
-#### 📅 Calendar & Contacts
-
-Your calendars, tasks and contacts for every phone and computer (CalDAV and CardDAV), and in the browser with month, week and list views and an address book. Keeps them in step with a Google account if you want.
-
-**Use it for:** a shared family calendar on everyone's phone; contacts without Google or iCloud; to-do lists that sync to Thunderbird and your phone.
-
-<img alt="Calendar & Contacts: a month of family events and a task list" src="assets/screenshots/apps/calendar.png" width="100%">
+<img alt="Backup &amp; Sync: five backup tasks and the cloud sync tasks below them" src="assets/screenshots/apps/backup.png" width="100%">
 
 #### 🔄 Ignis Sync
 
@@ -194,6 +186,12 @@ Records your IP cameras, with a live grid that fits your screen, motion events a
 
 <img alt="Surveillance: four cameras live in a grid" src="assets/screenshots/apps/surveillance.png" width="100%">
 
+#### 👁️ Vision Runtime
+
+The image recognition that Photos and Surveillance use. It has no page of its own.
+
+**Use it for:** you do not add it yourself: Photos and Surveillance bring it for faces, objects and number plates.
+
 ### 🌐 Web & Mail
 
 #### ✉️ Web & Mail
@@ -205,6 +203,14 @@ Records your IP cameras, with a live grid that fits your screen, motion events a
 <img alt="Web Station: websites with their subdomains, PHP and certificates" src="assets/screenshots/apps/web.png" width="100%">
 <p><img alt="Mail Server: today's mail, services and certificates" src="assets/screenshots/apps/mail.png" width="49%"> <img alt="Web Station's DNS server and zones" src="assets/screenshots/apps/dns.png" width="49%"></p>
 <img alt="Webmail: its addresses and the mail servers it reads" src="assets/screenshots/apps/webmail.png" width="100%">
+
+#### 📅 Calendar & Contacts
+
+Your calendars, tasks and contacts for every phone and computer (CalDAV and CardDAV), and in the browser with month, week and list views and an address book. Keeps them in step with a Google account if you want.
+
+**Use it for:** a shared family calendar on everyone's phone; contacts without Google or iCloud; to-do lists that sync to Thunderbird and your phone.
+
+<img alt="Calendar & Contacts: a month of family events and a task list" src="assets/screenshots/apps/calendar.png" width="100%">
 
 ### 🔒 Network
 
@@ -272,7 +278,7 @@ Runs language models on your own GPU, beside online services such as OpenAI, Ant
 
 #### 🌍 Web Browser
 
-A browser on Ignis, inside the page, with tabs. Open your router and other devices at home from anywhere, and save downloads straight to a share.
+A browser on Ignis, inside the page, with tabs. Open your router and other devices at home from anywhere, and save downloads straight to a share. Requires the Graphics Runtime.
 
 **Use it for:** your router's or printer's settings from outside; downloads that go straight onto the NAS.
 
@@ -288,7 +294,7 @@ Reach the PCs, servers and machines on your network in the browser over RDP, VNC
 
 #### 🪟 Windows Apps
 
-Runs Windows programs in your browser without a Windows licence. Each set of programs has its own Windows, and sees only the folders and networks you allow.
+Runs Windows programs in your browser without a Windows licence. Each set of programs has its own Windows, and sees only the folders and networks you allow. Requires the Graphics Runtime.
 
 **Use it for:** an old Windows program you still need, from any device; a tool that should only see one folder.
 
@@ -302,15 +308,15 @@ Runs Android apps in your browser, as a whole Android screen or each app in its 
 
 <img alt="Android Apps: the installed apps" src="assets/screenshots/apps/android.png" width="100%">
 
-#### 🗄️ DSM machines
+### 🧰 Runtimes
 
-Sets up Synology DSM machines with the Arx loader and keeps the loader up to date.
+What other apps run on. An app that needs one installs it with itself.
 
-**Use it for:** Synology's own apps in a virtual machine beside Ignis.
+#### 🎛️ Media Runtime
 
-<img alt="Arx DSM: four DSM machines, one with a loader update" src="assets/screenshots/apps/dsm.png" width="100%">
+One copy of FFmpeg and the media libraries for every app that plays, converts or reads pictures, music and video. Installed by itself with the apps that need it. It has no page of its own.
 
-### ⚙️ Misc
+**Use it for:** you do not add it yourself: Photos, Video Station, Audio Station, Live TV, Surveillance, Documents, Web & Mail and the Graphics Runtime bring it.
 
 #### 🎨 Graphics Runtime
 
@@ -319,6 +325,14 @@ The screen the Web Browser, Windows Apps, Android Apps and Remote Desktop run on
 **Use it for:** you rarely add it yourself; it lets the apps above use your graphics card, and gives Linux VMs 3D graphics.
 
 <p><img alt="Display Runtime: the graphics cards and the running sessions" src="assets/screenshots/apps/display.png" width="49%"> <img alt="Video Compute Runtime: the FFmpeg builds" src="assets/screenshots/apps/vcrt.png" width="49%"></p>
+
+#### 🟩 NVIDIA GPU
+
+The NVIDIA driver, so containers can use the GPU. It has no page of its own.
+
+**Use it for:** Jellyfin or Plex transcoding, AI and other containers on an NVIDIA card.
+
+### ⚙️ Misc
 
 #### 🔋 UPS
 
@@ -336,20 +350,16 @@ Drives the front panel LEDs of UGREEN NAS boxes from the activity and temperatur
 
 <img alt="LED Control: the front panel and four bays with their disks" src="assets/screenshots/apps/ledcontrol.png" width="100%">
 
-#### 🟩 NVIDIA
+#### 🗄️ Arx DSM
 
-The NVIDIA driver, so containers can use the GPU. It has no page of its own.
+Sets up Synology DSM machines with the Arx loader and keeps the loader up to date.
 
-**Use it for:** Jellyfin or Plex transcoding, AI and other containers on an NVIDIA card.
+**Use it for:** Synology's own apps in a virtual machine beside Ignis.
 
-#### 👁️ Vision Runtime
-
-The image recognition that Photos and Surveillance use. It has no page of its own.
-
-**Use it for:** you do not add it yourself: Photos and Surveillance bring it for faces, objects and number plates.
+<img alt="Arx DSM: four DSM machines, one with a loader update" src="assets/screenshots/apps/dsm.png" width="100%">
 
 > [!NOTE]
-> Some of these apps are brand new. If one is not on the Extensions tab yet, it comes with one of the next releases. **Web & Mail** needs ports 80 and 443 for your websites, so it moves the Ignis interface to ports 8080 and 8443. It asks you to confirm the move first. Web Station's DNS server and AdGuard Home can run side by side, each on its own network card: for example the DNS server on the card that faces the internet and AdGuard Home on your home network's.
+> Some of these apps are brand new. If one is not on the Extensions tab yet, it comes with one of the next releases. **Web & Mail** needs ports 80 and 443 for your websites. A new Ignis has its interface on 8080 and 8443 already; on an older one that still uses 80 and 443, Web & Mail offers to move the interface to 8080 and 8443, and asks you to confirm the move first. Web Station's DNS server and AdGuard Home can run side by side, each on its own network card: for example the DNS server on the card that faces the internet and AdGuard Home on your home network's.
 
 You can also make an app of your own. See [extensions](extensions/README.md).
 
@@ -379,13 +389,13 @@ Ignis keeps two things apart: **the system**, which each update replaces as a wh
 | **LXC** | Linux containers from ready images: start, stop, console, snapshots, backups and clones |
 | **Containers** | Run containers and compose projects, see their logs and usage, update and clean up |
 | **Virtual Networks** | The networks your machines and containers use: private networks, bridges that put them straight on your network, or a VLAN from your switch for them |
-| **Storage** | Disk images, ISOs, uploads, extra volumes and the drives in your box, shown like a file manager. You choose how large an upload may be (4 GB unless you change it) |
+| **Storage** | Disk images, ISOs, uploads, extra volumes and the drives in your box, shown like a file manager, with **Storage Health** and the **Storage Analyzer**: what uses the space. You choose how large an upload may be (4 GB unless you change it) |
 | **Schedules** | Timed start, shutdown, snapshot, backup, container and data check tasks, and the tasks your apps offer: website and mail backups, WordPress updates, downloads only at night, cameras on and off, and more |
 | **Passthrough** | Graphics cards, PCI and USB devices your machines can use |
-| **Monitor** | The host right now, its **History** over time, **Storage Health**, and the **Storage Analyzer**: what uses the space |
+| **Monitor** | The host right now, its **History** over time, its **Processes**, and a **Benchmark** of the disks, processor and graphics card |
 | **Users** | Accounts, roles and their permissions, and who sees which machines and pages |
 | **Network & Firewall** | Ignis's own network cards and addresses, VLANs and bonded network cards, the router with its local networks, DHCP and connected devices, and the firewall: access, zones, protection, outgoing traffic, port forwards and what was blocked |
-| **System** | The host's name, time, CPU (governor, turbo and clock limits) and fans, linked hosts, the smart home interface, email, services, updates, a terminal, and **shortlinks**: addresses of your own such as `http://<ip>/download` that open a page straight away |
+| **System** | The host's name, time, CPU (governor, turbo and clock limits) and fans, linked hosts, the smart home interface, email, services, updates, a terminal, and **shortlinks**: short addresses of your own, such as `https://<ip>:8443/download`, that open a page straight away |
 | **Extensions** | Install, update, turn on, restart and remove apps, see which apps need each other and what each package includes |
 | **Info** | What this host supports, and a report to copy into a bug report |
 
@@ -442,11 +452,12 @@ Once Ignis is running, the **Info** page shows what your host supports, and what
 ## 💿 Installing
 
 1. Download the latest ISO from the [releases](https://github.com/AuxXxilium/ignis-hv/releases/latest) and write it to a USB stick
-2. Start the machine from the stick and choose **Install**
+2. Start the machine from the stick and choose **Install Ignis HV**
 3. Pick the disks to install to. **Everything on them is erased**
-4. Choose where the system goes (one disk or a mirror) and how the disks for your data work together. Only the options your disks allow are offered
+4. With more than one disk, choose how the disks hold your data (a mirror, RAID 5, RAID 6, RAID 10 or a stripe). Only the levels your disks allow are offered. The system needs no choice: on one disk it is that disk, on several it is mirrored across all of them
 5. Set a root password
-6. Remove the stick and restart. The screen shows the address to open in your browser. Sign in as `root`
+6. Choose how Ignis gets its address: automatically (DHCP) or a fixed one
+7. Remove the stick and restart. The screen shows the address to open in your browser, such as `https://192.168.1.10:8443`. Sign in as `root`
 
 With several disks, every disk can start Ignis, so the machine still boots if one of them fails.
 

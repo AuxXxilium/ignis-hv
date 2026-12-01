@@ -23,8 +23,10 @@ cp -r presets/template my-extension
 tar czf my-extension.tar.gz my-extension
 ```
 
-Upload `my-extension.tar.gz` on the **Extensions** tab, then click **Enable**.
-A new extension is never started until you enable it.
+Upload `my-extension.tar.gz` on the **Extensions** tab. A new extension is switched
+on and started as soon as it is installed, and again at every boot. What it requires is
+installed first; if something it requires is off, it stays off until that is on.
+**Disable** keeps it off. Installing over an existing copy keeps it on or off as it was.
 
 That's it. The template already handles starting, stopping, the status badge
 and the log.

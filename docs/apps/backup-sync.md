@@ -2,7 +2,7 @@
 
 Backup & Sync is one page for backups and cloud sync. **Backup** makes encrypted, versioned backups of your folders, your computers and your VMware and Hyper-V machines, to a disk, another Ignis or the cloud. **Ignis Recovery** brings a failed computer back whole. **Cloud Sync** keeps folders in step with Google Drive, OneDrive, Dropbox, S3 and many more.
 
-<img alt="Backup: five backup tasks with their source, destination, schedule and last run, each with Back up now or Stop, Restore, edit, Log and delete" src="../../assets/screenshots/apps/backup.png" width="100%">
+<img alt="Backup &amp; Sync: five backup tasks with their source, destination, schedule and last run, and the cloud sync tasks below them" src="../../assets/screenshots/apps/backup.png" width="100%">
 
 ## Installing
 

@@ -2,7 +2,7 @@
 
 Drive & Shares is one page for your shared folders. In the browser (**Drive**) you browse, upload, preview, edit and share files, also with a link for people who have no account. On the network (**Shares**) the same folders are offered over SMB like a NAS, and over SFTP and FTPS if you want, so Windows, Macs and Linux computers open them as network drives.
 
-<p><img alt="Drive: the Family share with its folders, the shares listed on the left" src="../../assets/screenshots/apps/drive.png" width="49%"> <img alt="Drive: three share links on Shared by me, with their limits and buttons" src="../../assets/screenshots/apps/drive-links.png" width="49%"></p>
+<p><img alt="Drive &amp; Shares: the Family share with its folders and files, the shares and a remote server on the left" src="../../assets/screenshots/apps/drive.png" width="49%"> <img alt="Drive &amp; Shares: share links on Shared by me, with their limits, uses and buttons" src="../../assets/screenshots/apps/drive-links.png" width="49%"></p>
 
 ## Installing
 
