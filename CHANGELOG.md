@@ -7,6 +7,7 @@ What each Ignis release brings, the newest first.
 ### 🖥️ Interface
 - **App screens and consoles react faster.** Chrome and Edge now show each picture of the Web Browser, Windows Apps, Android Apps, Remote Desktop and virtual machine consoles as soon as it arrives, instead of holding it back to smooth the stream. On the home network that is about 10 to 20 ms less per picture, and more over WiFi. Firefox keeps its own delay.
 - **App screens stay smooth on a slow connection**, such as from outside or over mobile data. A whole new page or a scroll no longer arrives as one big burst that stalls the picture: the picture keeps within what the connection carries and sharpens a moment after it stops changing. In a test at 2 Mbit/s the delay from arrival to picture fell from about 150 ms to between 4 and 50 ms, without dropped pictures. On the home network the picture stays as sharp as before.
+- **An app screen that does not change shows its picture right away.** Opening the Web Browser on a still page, an idle desktop or a waiting console could leave the window empty until something on the screen moved.
 
 ## 26.11.29
 
