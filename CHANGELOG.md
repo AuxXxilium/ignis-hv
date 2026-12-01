@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.01
+
+*2026-12-01*
 
 ### 🖥️ Interface
 - **App screens and consoles react faster.** Chrome and Edge now show each picture of the Web Browser, Windows Apps, Android Apps, Remote Desktop and virtual machine consoles as soon as it arrives, instead of holding it back to smooth the stream. On the home network that is about 10 to 20 ms less per picture, and more over WiFi. Firefox keeps its own delay.
