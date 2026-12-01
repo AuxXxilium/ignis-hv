@@ -415,6 +415,17 @@ Pick the look you like from the account menu: a light or dark mode, an accent co
 
 ---
 
+## 📖 Guide
+
+New to Ignis? The [guide](docs/README.md) walks you through it, with screenshots:
+
+* [Getting started](docs/getting-started.md): the USB stick, the installer, the first sign-in and a tour of the interface
+* [Virtual machines](docs/machines.md), [Containers](docs/containers.md), [Storage](docs/storage.md) and [Network](docs/network.md)
+* [Users and sign-in](docs/users.md), [Apps](docs/apps.md) with [a page for every app](docs/apps/README.md), and [System](docs/system.md)
+* [Troubleshooting](docs/troubleshooting.md)
+
+---
+
 ## 📋 What you need
 
 * An x86-64 PC or server, with virtualisation (Intel VT-x or AMD-V) turned on in the BIOS
