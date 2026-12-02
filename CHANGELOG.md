@@ -11,6 +11,11 @@ What each Ignis release brings, the newest first.
 - **Memory a Linux machine frees goes back to the host.** Before, a build or a large copy inside a machine kept that memory away from the host for as long as the machine ran. It is set per machine under Extended settings ("Return freed memory"); a Windows machine can use it with the virtio balloon driver. DSM machines from Arx DSM use it too.
 - **The RAM ring on a machine's card shows what the guest really uses.** It showed how much of the host's memory the machine held, and a guest that had touched all its memory once read 100%: a DSM machine using 30%, a Windows machine, any machine after a large copy. The figure now comes from the guest itself, the same as its own task manager shows. A guest without the virtio balloon driver (Windows without it, DSM without the driver in its loader) shows no memory ring instead of a wrong one. System > History still shows what each machine holds on the host.
 
+### 🌐 Network
+- **The router works without the firewall.** Router mode (internet for your local networks, what each network may reach) and its DHCP now run whether the firewall is on or off. Switching the firewall on or off only changes the filtering, and the devices on your local networks stay online while you do it. With the firewall off, Ignis itself is open on the adapter to the internet; the Router and Firewall tabs say so. Port forwards stay part of the firewall.
+- **The firewall has a tab of its own.** Network & Firewall > Firewall holds its on/off switch, its state, how much was turned away and its log setting. The "firewall is off" note now shows only on the firewall's own tabs, not on Overview, Router or Adapters.
+- **Network boot no longer needs the firewall on.** The DHCP service it answers through starts with network boot.
+
 ### 🖥️ Interface
 - **System > Host lines up.** Hostname and Uploads sit one above the other beside the web interface ports, and Virtualisation and Memory share the row below, without empty space between the boxes.
 - **The help texts describe Ignis as it is now.** Many still named things that have changed: the firewall as an extension, Network Shares as an app of its own, the old runtimes, Settings buttons where the gear is now, and the Schedules tab. Button names, the Users page, the roles and where to restart or shut down the host are now right everywhere, in every language.
@@ -23,6 +28,7 @@ What each Ignis release brings, the newest first.
 - **Share links work again in Drive, Photos and Video Station.** Since 26.11.22 making or showing a link could fail, so Shared by me stayed empty once a link existed, and converting a video from Drive could not reach the server.
 - **A RAID 1 volume reads as mirrored on Storage.** It said "no protection against a drive failing", although it survives one drive failing.
 - **A phpMyAdmin website has its icon** on Web Station again.
+- **The network map shows the firewall as it is.** After switching the firewall off, the Ignis box on the Overview map could still say "Firewall on" with a count of what was turned away.
 - **The browser no longer has to accept a new certificate after a restart.** When the network came up late at boot, Ignis issued its certificate again without the appliance's address, so the browser warned again and the restart page waited forever. The certificate now keeps every name and address it had.
 
 ## 26.12.01
