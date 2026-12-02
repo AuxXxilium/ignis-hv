@@ -30,6 +30,7 @@ What each Ignis release brings, the newest first.
 - **A phpMyAdmin website has its icon** on Web Station again.
 - **The network map shows the firewall as it is.** After switching the firewall off, the Ignis box on the Overview map could still say "Firewall on" with a count of what was turned away.
 - **The browser no longer has to accept a new certificate after a restart.** When the network came up late at boot, Ignis issued its certificate again without the appliance's address, so the browser warned again and the restart page waited forever. The certificate now keeps every name and address it had.
+- **A renewed certificate no longer shows an error page.** When the certificate was renewed (for example because a second network card got an address), the web server restarted and the open page showed error 500. It now takes the new certificate without dropping anything.
 
 ## 26.12.01
 
