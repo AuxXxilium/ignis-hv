@@ -15,6 +15,8 @@ What each Ignis release brings, the newest first.
 - **The router works without the firewall.** Router mode (internet for your local networks, what each network may reach) and its DHCP now run whether the firewall is on or off. Switching the firewall on or off only changes the filtering, and the devices on your local networks stay online while you do it. With the firewall off, Ignis itself is open on the adapter to the internet; the Router and Firewall tabs say so. Port forwards stay part of the firewall.
 - **The firewall has a tab of its own.** Network & Firewall > Firewall holds its on/off switch, its state, how much was turned away and its log setting. The "firewall is off" note now shows only on the firewall's own tabs, not on Overview, Router or Adapters.
 - **Network boot no longer needs the firewall on.** The DHCP service it answers through starts with network boot.
+- **The router and the firewall check themselves.** Every minute Ignis compares what you set with what runs: the firewall's rules, the router's internet sharing, each local network with its address, the DHCP server where it is on, DNS where Ignis hands itself out as the DNS server, and IPv6 staying off. What is wrong shows on the Overview and Router tabs, and as the new Network tile in System Health, each with a button to the place where you fix it. A problem also rings the bell.
+- **One change, one reload.** Switching the firewall, saving a router change or extensions starting one after another at boot now load the firewall's rules once instead of several times in a row. A rule someone removes by hand is put back.
 
 ### 🖥️ Interface
 - **System > Host lines up.** Hostname and Uploads sit one above the other beside the web interface ports, and Virtualisation and Memory share the row below, without empty space between the boxes.
@@ -30,6 +32,7 @@ What each Ignis release brings, the newest first.
 - **A phpMyAdmin website has its icon** on Web Station again.
 - **The network map shows the firewall as it is.** After switching the firewall off, the Ignis box on the Overview map could still say "Firewall on" with a count of what was turned away.
 - **The browser no longer has to accept a new certificate after a restart.** When the network came up late at boot, Ignis issued its certificate again without the appliance's address, so the browser warned again and the restart page waited forever. The certificate now keeps every name and address it had.
+- **Devices on your local networks get an address right after a restart with the firewall on.** The firewall loaded before the DHCP server and kept DHCP and DNS closed until it looked again, up to 15 seconds later.
 - **A renewed certificate no longer shows an error page.** When the certificate was renewed (for example because a second network card got an address), the web server restarted and the open page showed error 500. It now takes the new certificate without dropping anything.
 
 ## 26.12.01
