@@ -15,11 +15,15 @@ What each Ignis release brings, the newest first.
 - **System > Host lines up.** Hostname and Uploads sit one above the other beside the web interface ports, and Virtualisation and Memory share the row below, without empty space between the boxes.
 - **The help texts describe Ignis as it is now.** Many still named things that have changed: the firewall as an extension, Network Shares as an app of its own, the old runtimes, Settings buttons where the gear is now, and the Schedules tab. Button names, the Users page, the roles and where to restart or shut down the host are now right everywhere, in every language.
 - **"Last run" on Schedules** is a date and time instead of a raw timestamp, and removing a USB or test device in the machine editor looks like removing any other device.
+- **The bell takes you there.** Clicking a notification opens the page it is about, on the right tab: an update on System > Update, a full disk on Storage, a drive warning on Storage > Health, a fan or temperature on the hardware page, a blocked address on Network & Firewall > Blocked, an extension's alert on its page.
+- **"Update available" on the overview opens System > Update**, not whichever pane System was last left on.
+- **Dialogs look like one piece** with the glass design: the box was a muddy grey with a lighter bar at its foot.
 
 ### 🛠️ Fixes
 - **Share links work again in Drive, Photos and Video Station.** Since 26.11.22 making or showing a link could fail, so Shared by me stayed empty once a link existed, and converting a video from Drive could not reach the server.
 - **A RAID 1 volume reads as mirrored on Storage.** It said "no protection against a drive failing", although it survives one drive failing.
 - **A phpMyAdmin website has its icon** on Web Station again.
+- **The browser no longer has to accept a new certificate after a restart.** When the network came up late at boot, Ignis issued its certificate again without the appliance's address, so the browser warned again and the restart page waited forever. The certificate now keeps every name and address it had.
 
 ## 26.12.01
 
