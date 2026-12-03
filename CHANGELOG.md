@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.03.1
+
+*2026-12-03*
 
 ### 🌐 Network
 - **Blocking from the Blocked tab works.** Blocking an address there answered "switch the firewall and unusual-traffic detection on first" even with both on.
