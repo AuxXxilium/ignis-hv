@@ -10,6 +10,10 @@ What each Ignis release brings, the newest first.
 - **Blocking from the Blocked tab works.** Blocking an address there answered "switch the firewall and unusual-traffic detection on first" even with both on.
 - **Unusual traffic works when you switch it on from the page.** Switched on in Network & Firewall, rather than already on when Ignis started, the detector could not see Ignis's own addresses, its gateway or its DNS servers until the next restart: connection floods against Ignis were not counted and nothing was blocked automatically. Neither it nor the firewall's watcher keeps your session's sign-in in its environment any more.
 
+### 🧩 Smaller fixes
+- Web Browser: Chromium 158.0.8127.107, the newest release.
+- Calendar & Contacts: the password library libpass 1.9.6.
+
 ## 26.12.03
 
 *2026-12-03*
