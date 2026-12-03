@@ -28,6 +28,7 @@ What each Ignis release brings, the newest first.
 - **Dialogs look like one piece** with the glass design: the box was a muddy grey with a lighter bar at its foot.
 
 ### 🛠️ Fixes
+- **Virtual machines on NAT start.** NAT is the network a new machine and an imported OVA (such as Home Assistant) get by default, but the machine stopped at once with "network backend 'user' is not compiled into this binary". NAT now works: the guest gets its address from Ignis and reaches the internet, and nothing from outside can reach it.
 - **Share links work again in Drive, Photos and Video Station.** Since 26.11.22 making or showing a link could fail, so Shared by me stayed empty once a link existed, and converting a video from Drive could not reach the server.
 - **A RAID 1 volume reads as mirrored on Storage.** It said "no protection against a drive failing", although it survives one drive failing.
 - **A phpMyAdmin website has its icon** on Web Station again.
