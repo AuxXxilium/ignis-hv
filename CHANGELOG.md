@@ -12,6 +12,9 @@ What each Ignis release brings, the newest first.
 - **Language and time format follow your region.** Both have a new choice, Automatic, which is now the default: the language of the country your device's time zone is in (English where Ignis does not speak it) and the 12- or 24-hour clock as that country writes it. In Germany that means German and 24 hours, even in an English browser. On the box's own screen it goes by the box's time zone. A language or time format you pick yourself stays. If your account was set to a language before, pick Automatic once under your name › Language.
 - **The box's time zone is set for you.** As long as nobody has chosen one, the first sign-in of an administrator sets the box to the time zone of their browser, instead of leaving it on London's time (UTC). The bell says so, and System › Time shows where it came from; choosing one there keeps yours.
 
+### 💻 Machines
+- **A physical disk can hand itself to the machine.** A disk you give a machine whole (Physical disks) now goes to it as itself on a SCSI bus, like a physical RDM on ESXi: the machine sees the disk's real model, serial number and firmware and reads its S.M.A.R.T. values and temperature, so a NAS system in the machine can watch its own disks. It is on for a newly added disk; switched off, the disk is emulated as before. NVMe disks are always emulated; to give one its own identity, pass its controller through as a PCI device.
+
 ### 🧩 Apps
 - **Web Runtime.** Chromium is now an extension of its own, the Web Runtime, shared by the Web Browser and the Local Desktop; the Local Desktop no longer needs the Web Browser app. An installed Web Browser brings the Web Runtime with its next update.
 
