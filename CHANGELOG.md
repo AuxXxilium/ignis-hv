@@ -5,12 +5,15 @@ What each Ignis release brings, the newest first.
 ## Next
 
 ### 🖥️ Interface
-- **Local Desktop: the Ignis desktop on a monitor at the box.** The new Local Desktop app (Apps) shows the desktop you know from the browser on a monitor plugged into the box itself, with a keyboard and mouse there. It starts on its own when a monitor is plugged in. You sign in every time; after the idle time you set it locks itself back to the sign-in, and it switches the monitor off. Its page sets the graphics card, resolution, size, keyboard layout and both times. Ctrl+Alt+F1 shows the text console, Ctrl+Alt+F7 the desktop again. It needs the Graphics Runtime and the Web Runtime.
+- **Local Desktop: the Ignis desktop on a monitor at the box.** The new Local Desktop app (Apps) shows the desktop you know from the browser on a monitor plugged into the box itself, with a keyboard and mouse there. It starts on its own when a monitor is plugged in. You sign in every time; after the idle time you set it locks itself back to the sign-in, and it switches the monitor off. Its page sets the graphics card, resolution, size, keyboard layout and both times. Ctrl+Alt+F1 shows the text console, Ctrl+Alt+F7 the desktop again. It needs the Display Runtime and the Web Runtime.
 - **Your desktop follows you.** The desktop layout's icons, their names and places, pinned apps and wallpaper, your own picture included, are now kept with your account on Ignis instead of only in one browser, so every browser and the box's own screen show the same desktop. Which windows are open stays with each browser.
 - Moving and resizing a window on the desktop costs less processor time: only the window moves, the pages in the other windows are no longer drawn again with every mouse movement.
 - Desktop windows keep their size when the page loads again. A window taller than 720 or wider than 1280 pixels came back smaller each time.
 - **Language and time format follow your region.** Both have a new choice, Automatic, which is now the default: the language of the country your device's time zone is in (English where Ignis does not speak it) and the 12- or 24-hour clock as that country writes it. In Germany that means German and 24 hours, even in an English browser. On the box's own screen it goes by the box's time zone. A language or time format you pick yourself stays. If your account was set to a language before, pick Automatic once under your name › Language.
 - **The box's time zone is set for you.** As long as nobody has chosen one, the first sign-in of an administrator sets the box to the time zone of their browser, instead of leaving it on London's time (UTC). The bell says so, and System › Time shows where it came from; choosing one there keeps yours.
+- **Settings sit where you look for them.** Many pages are simpler, and settings that belong together moved together: Storage has a Disks pane (spin-down included) and TRIM per volume beside compression and deduplication; System groups Name & access, Sign-in protection and CPU & memory; Schedules lists every timer of the box; fail2ban's bans moved out of Services; machine backups live in Backup & Sync; container routes in Web Station; app passwords of Calendar & Contacts and Audio Station in your profile.
+- App pages have one save bar: switches and buttons act at once, a settings view keeps your changes until you press Save or Discard. Their questions and messages appear in the interface's own dialog, also above an open dialog of the page.
+- Extensions: the page has no Stop button any more; a gear holds the daily automatic update and what happens after a system update.
 
 ### 🌐 Network
 - **Shares stay reachable and visible when the box's address changes.** SMB and the box's entry in the Windows and Mac Network now follow every address change, also when the network adapter's address moves to a bridged network for machines or back, when it comes late after the start, and when SMB is switched on later on Services. Before, SMB could stay reachable only from the box itself and the box was missing from the Network until a restart. A box already in that state repairs itself within five minutes of the update.
@@ -25,13 +28,18 @@ What each Ignis release brings, the newest first.
 - **The bell only tells each user what they may see.** Disk and storage warnings go to users with the storage permission, the firewall's self-check to network, scheduled tasks to schedule, extensions to extension, updates, certificates and the rest of the hardware to system, and what an app reports to those who can open that app. Before, everything went to administrators only, and other users saw nothing.
 - Remote Desktop sessions could reach any IPv6 address, the box's own services included, while IPv6 was on. They now reach only the computer they are for.
 - FTP and SFTP: a user switched off in the FTP settings could still sign in. Fixed.
+- **App passwords are stored encrypted.** The password an app password keeps for SMB and for music players (Subsonic) is now sealed with a key only the box can read, also the ones you made before. If that key is ever lost, the bell tells administrators and Users offers to reset it; SMB then needs the app password made again.
+- Network & Firewall: one Always allowed list, also used by fail2ban as its never-ban list. "From the internet › Extensions" in Zones became the adapter chips of each service; your choice is taken over the next time you save. The firewall's switch is on the Overview, its log beside the port scans.
 
 ### 💾 Storage
 - **Disks that come later are mounted.** A volume whose disks arrive after the start (a USB enclosure switched on later, a slow disk) is mounted when they arrive, instead of staying unmounted until the next restart.
 - Backups of machines and containers, scheduled exports, Surveillance and Live TV recordings are no longer written onto the system disk when their volume is not mounted. They are skipped with a message, and recording starts by itself once the volume is back. Photos looks again within ten minutes when a library folder was missing.
+- **SSD cache for a volume.** An SSD can speed up an ext4, XFS or Btrfs volume as a read cache, added and removed while the volume stays in use; on two or more SSDs in RAID 1 or 10 it can also cache writes. ZFS pools get the same through L2ARC and a mirrored log device. Only disks that are free can be picked; nothing on a disk in use is ever touched.
+- Making a volume suggests the redundancy that fits the number of disks you picked.
 
 ### 💻 Machines
 - **A physical disk can hand itself to the machine.** A disk you give a machine whole (Physical disks) now goes to it as itself on a SCSI bus, like a physical RDM on ESXi: the machine sees the disk's real model, serial number and firmware and reads its S.M.A.R.T. values and temperature, so a NAS system in the machine can watch its own disks. Switch it on per disk with "The disk itself"; the machine can then also update the disk's firmware, lock it with a password or erase it, so only do that for a machine you trust with the disk. Off, as before, the disk is emulated. NVMe disks are always emulated; to give one its own identity, pass its controller through as a PCI device.
+- **New machines start from the guest system.** Pick the guest system first and the machine is filled in for it (Windows 11: TPM, Secure Boot, 4 cores, 8 GB, a 64 GB disk), with its system disk made right away. Creating a machine with the name of an existing one no longer overwrites its disk. Docker pulls the image when you create the container, compose projects are grouped with Up, Down and Logs, and LXC containers look like machine cards.
 
 ### 🧩 Apps
 - **Web Runtime.** Chromium is now an extension of its own, the Web Runtime, shared by the Web Browser and the Local Desktop; the Local Desktop no longer needs the Web Browser app. An installed Web Browser brings the Web Runtime with its next update.
@@ -42,15 +50,18 @@ What each Ignis release brings, the newest first.
 - UPS: a UPS connected or switched on after the start is found within two minutes.
 - Antivirus watches the uploads to shares that were added or chosen after it started.
 - Webmail comes back by itself when it started before Web Station was ready.
-- Live TV uses a Graphics Runtime installed or removed later without a restart, and other players reach it on adapters that came up after the start.
+- Live TV uses a Display Runtime installed or removed later without a restart, and other players reach it on adapters that came up after the start.
 - Office Editor follows a new port of the interface.
 - The Local Desktop starts again by itself when the box's certificate is renewed or the interface moves to another port, instead of showing a certificate error.
 - SAN Manager starts targets whose disk or volume came up after it, within five minutes.
 - NVIDIA GPU: after a system update, Docker lost its NVIDIA runtime and the open driver its firmware until the next reinstall. Fixed, and a second NVIDIA card now gets its device too.
+- **One DLNA server for Video Station, Audio Station and Photos**, in the Media Runtime. It takes over the settings of the old servers of each app.
+- The Graphics Runtime is now called **Display Runtime**: one package for everything graphics, the screen at the box included.
+- Apps updated with this release need this system version or newer.
 
 ### 🎮 Graphics
-- **NVIDIA GPU Legacy: older NVIDIA cards work again.** The new extension NVIDIA GPU Legacy brings NVIDIA's driver 580 for the cards the current driver no longer supports: GeForce GTX 750 to GTX 1080 Ti, GT 1030, TITAN X, Xp and V, Quadro M and P. It does everything NVIDIA GPU does, for Docker, AI, the Graphics Runtime and 3D in machines; you install one of the two, and Driver Check names the right one for your card. Before, NVIDIA GPU started on these cards without error but could not use them; now it says which extension the card needs.
-- The Graphics Runtime draws on older Intel graphics too (Haswell, Broadwell and earlier, through Mesa's crocus), where it used the processor before.
+- **NVIDIA GPU Legacy: older NVIDIA cards work again.** The new extension NVIDIA GPU Legacy brings NVIDIA's driver 580 for the cards the current driver no longer supports: GeForce GTX 750 to GTX 1080 Ti, GT 1030, TITAN X, Xp and V, Quadro M and P. It does everything NVIDIA GPU does, for Docker, AI, the Display Runtime and 3D in machines; you install one of the two, and Driver Check names the right one for your card. Before, NVIDIA GPU started on these cards without error but could not use them; now it says which extension the card needs.
+- The Display Runtime draws on older Intel graphics too (Haswell, Broadwell and earlier, through Mesa's crocus), where it used the processor before.
 
 ### 🔧 Smaller fixes
 - Choosing a time zone overwrote the system's UTC time zone with the chosen one, so programs that ask for UTC got your local time. Fixed, and repaired on boxes where it happened at the next start.
