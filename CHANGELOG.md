@@ -21,6 +21,8 @@ What each Ignis release brings, the newest first.
 - Backup for computers: the certificate names only the box's network addresses, not Docker's, a VPN's or changing IPv6 privacy addresses, and a new certificate no longer interrupts a backup that is running.
 
 ### 🔒 Security
+- **Pick for each service which network adapters reach it.** Under Network & Firewall › Access, the list "Listening on this appliance" now shows every service with a chip for each network adapter: lit means the service can be reached through that adapter. Click a chip to switch it, for example SMB only on the adapter of your home network and not on the one for guests or cameras. The firewall closes the service on every other adapter, and SMB is then only offered and announced in the Windows and Mac Network where it can be reached. The adapter your browser comes through cannot be switched off for the web interface.
+- **The bell only tells each user what they may see.** Disk and storage warnings go to users with the storage permission, the firewall's self-check to network, scheduled tasks to schedule, extensions to extension, updates, certificates and the rest of the hardware to system, and what an app reports to those who can open that app. Before, everything went to administrators only, and other users saw nothing.
 - Remote Desktop sessions could reach any IPv6 address, the box's own services included, while IPv6 was on. They now reach only the computer they are for.
 - FTP and SFTP: a user switched off in the FTP settings could still sign in. Fixed.
 
