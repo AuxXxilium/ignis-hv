@@ -9,12 +9,17 @@ What each Ignis release brings, the newest first.
 - **Your desktop follows you.** The desktop layout's icons, their names and places, pinned apps and wallpaper, your own picture included, are now kept with your account on Ignis instead of only in one browser, so every browser and the box's own screen show the same desktop. Which windows are open stays with each browser.
 - Moving and resizing a window on the desktop costs less processor time: only the window moves, the pages in the other windows are no longer drawn again with every mouse movement.
 - Desktop windows keep their size when the page loads again. A window taller than 720 or wider than 1280 pixels came back smaller each time.
+- **Language and time format follow your region.** Both have a new choice, Automatic, which is now the default: the language of the country your device's time zone is in (English where Ignis does not speak it) and the 12- or 24-hour clock as that country writes it. In Germany that means German and 24 hours, even in an English browser. On the box's own screen it goes by the box's time zone. A language or time format you pick yourself stays. If your account was set to a language before, pick Automatic once under your name › Language.
+- **The box's time zone is set for you.** As long as nobody has chosen one, the first sign-in of an administrator sets the box to the time zone of their browser, instead of leaving it on London's time (UTC). The bell says so, and System › Time shows where it came from; choosing one there keeps yours.
 
 ### 🧩 Apps
 - **Web Runtime.** Chromium is now an extension of its own, the Web Runtime, shared by the Web Browser and the Local Desktop; the Local Desktop no longer needs the Web Browser app. An installed Web Browser brings the Web Runtime with its next update.
 
 ### 🎮 Graphics
 - The Graphics Runtime draws on older Intel graphics too (Haswell, Broadwell and earlier, through Mesa's crocus), where it used the processor before.
+
+### 🔧 Smaller fixes
+- Choosing a time zone overwrote the system's UTC time zone with the chosen one, so programs that ask for UTC got your local time. Fixed, and repaired on boxes where it happened at the next start.
 
 ## 26.12.03.1
 
