@@ -14,12 +14,37 @@ What each Ignis release brings, the newest first.
 
 ### 🌐 Network
 - **Shares stay reachable and visible when the box's address changes.** SMB and the box's entry in the Windows and Mac Network now follow every address change, also when the network adapter's address moves to a bridged network for machines or back, when it comes late after the start, and when SMB is switched on later on Services. Before, SMB could stay reachable only from the box itself and the box was missing from the Network until a restart. A box already in that state repairs itself within five minutes of the update.
+- **A bridged network keeps its address from the router.** When you build a bridged network for machines on an adapter that gets its address by DHCP, the bridge now renews that address with the router and follows the router if it hands out another one. Before, the address was never renewed after the bridge was made: once the router's lease ran out, it could give the address to another device.
+- **An adapter in a bridged network keeps its settings.** Firewall rules and opened ports, the DHCP server, network boot, AdGuard Home, the DNS server, Live TV for other players and the media servers (DLNA, Play on) now apply to the bridged network an adapter is in. Before, they stopped working on that adapter as soon as a bridged network was built on it.
+- More apps follow a new address of the box without a restart: calls in Chat & Calls, DLNA and Play on in Audio Station and Video Station, the IPv6 portals of SAN Manager, the fail2ban exception for your home IPv6 network, and app screens when IPv6 is switched on or off.
+- High availability: a linked host whose address changed is reached at its new address. Before, it showed online but moving and copying machines to it failed.
+- Backup for computers: the certificate names only the box's network addresses, not Docker's, a VPN's or changing IPv6 privacy addresses, and a new certificate no longer interrupts a backup that is running.
+
+### 🔒 Security
+- Remote Desktop sessions could reach any IPv6 address, the box's own services included, while IPv6 was on. They now reach only the computer they are for.
+- FTP and SFTP: a user switched off in the FTP settings could still sign in. Fixed.
+
+### 💾 Storage
+- **Disks that come later are mounted.** A volume whose disks arrive after the start (a USB enclosure switched on later, a slow disk) is mounted when they arrive, instead of staying unmounted until the next restart.
+- Backups of machines and containers, scheduled exports, Surveillance and Live TV recordings are no longer written onto the system disk when their volume is not mounted. They are skipped with a message, and recording starts by itself once the volume is back. Photos looks again within ten minutes when a library folder was missing.
 
 ### 💻 Machines
 - **A physical disk can hand itself to the machine.** A disk you give a machine whole (Physical disks) now goes to it as itself on a SCSI bus, like a physical RDM on ESXi: the machine sees the disk's real model, serial number and firmware and reads its S.M.A.R.T. values and temperature, so a NAS system in the machine can watch its own disks. Switch it on per disk with "The disk itself"; the machine can then also update the disk's firmware, lock it with a password or erase it, so only do that for a machine you trust with the disk. Off, as before, the disk is emulated. NVMe disks are always emulated; to give one its own identity, pass its controller through as a PCI device.
 
 ### 🧩 Apps
 - **Web Runtime.** Chromium is now an extension of its own, the Web Runtime, shared by the Web Browser and the Local Desktop; the Local Desktop no longer needs the Web Browser app. An installed Web Browser brings the Web Runtime with its next update.
+- Settings you switched off stayed on in several apps: online lyrics and the Subsonic server in Audio Station, DLNA and Play on in Audio and Video Station, sound and GPU motion detection in Surveillance, forced shutdown in UPS, PHP modules and proxy options of websites in Web Station, the app mode of Windows Apps and the block lists of AI. Fixed.
+- When an extension update fails, the previous version is started again instead of staying stopped. Extensions installed by the automatic update after a system update start even when the update takes long.
+- App Station opens the ports of its apps right at the start, not only once Docker is up; before, apps with host networking (Plex, Home Assistant) were unreachable after every restart.
+- Remote Desktop reaches computers given by their name again.
+- UPS: a UPS connected or switched on after the start is found within two minutes.
+- Antivirus watches the uploads to shares that were added or chosen after it started.
+- Webmail comes back by itself when it started before Web Station was ready.
+- Live TV uses a Graphics Runtime installed or removed later without a restart, and other players reach it on adapters that came up after the start.
+- Office Editor follows a new port of the interface.
+- The Local Desktop starts again by itself when the box's certificate is renewed or the interface moves to another port, instead of showing a certificate error.
+- SAN Manager starts targets whose disk or volume came up after it, within five minutes.
+- NVIDIA GPU: after a system update, Docker lost its NVIDIA runtime and the open driver its firmware until the next reinstall. Fixed, and a second NVIDIA card now gets its device too.
 
 ### 🎮 Graphics
 - **NVIDIA GPU Legacy: older NVIDIA cards work again.** The new extension NVIDIA GPU Legacy brings NVIDIA's driver 580 for the cards the current driver no longer supports: GeForce GTX 750 to GTX 1080 Ti, GT 1030, TITAN X, Xp and V, Quadro M and P. It does everything NVIDIA GPU does, for Docker, AI, the Graphics Runtime and 3D in machines; you install one of the two, and Driver Check names the right one for your card. Before, NVIDIA GPU started on these cards without error but could not use them; now it says which extension the card needs.
@@ -27,6 +52,8 @@ What each Ignis release brings, the newest first.
 
 ### 🔧 Smaller fixes
 - Choosing a time zone overwrote the system's UTC time zone with the chosen one, so programs that ask for UTC got your local time. Fixed, and repaired on boxes where it happened at the next start.
+- **The Let's Encrypt certificate renews itself**, 30 days before it ends and with all of its names. Before, only the box's own certificate did, and a Let's Encrypt one ran out after 90 days unless you asked for it again. When a renewal fails, the bell says so and it is tried again every 12 hours.
+- Your own time servers are used right after a system update, not only after the next restart.
 
 ## 26.12.03.1
 
