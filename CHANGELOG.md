@@ -7,6 +7,8 @@ What each Ignis release brings, the newest first.
 ### 🖥️ Interface
 - **Local Desktop: the Ignis desktop on a monitor at the box.** The new Local Desktop app (Apps) shows the desktop you know from the browser on a monitor plugged into the box itself, with a keyboard and mouse there. It starts on its own when a monitor is plugged in. You sign in every time; after the idle time you set it locks itself back to the sign-in, and it switches the monitor off. Its page sets the graphics card, resolution, size, keyboard layout and both times. Ctrl+Alt+F1 shows the text console, Ctrl+Alt+F7 the desktop again. It needs the Graphics Runtime and the Web Runtime.
 - **Your desktop follows you.** The desktop layout's icons, their names and places, pinned apps and wallpaper, your own picture included, are now kept with your account on Ignis instead of only in one browser, so every browser and the box's own screen show the same desktop. Which windows are open stays with each browser.
+- Moving and resizing a window on the desktop costs less processor time: only the window moves, the pages in the other windows are no longer drawn again with every mouse movement.
+- Desktop windows keep their size when the page loads again. A window taller than 720 or wider than 1280 pixels came back smaller each time.
 
 ### 🧩 Apps
 - **Web Runtime.** Chromium is now an extension of its own, the Web Runtime, shared by the Web Browser and the Local Desktop; the Local Desktop no longer needs the Web Browser app. An installed Web Browser brings the Web Runtime with its next update.
