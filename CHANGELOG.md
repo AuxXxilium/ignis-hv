@@ -96,6 +96,7 @@ What each Ignis release brings, the newest first.
 - Choosing a time zone overwrote the system's UTC time zone with the chosen one, so programs that ask for UTC got your local time. Fixed, and repaired on boxes where it happened at the next start.
 - **The Let's Encrypt certificate renews itself**, 30 days before it ends and with all of its names. Before, only the box's own certificate did, and a Let's Encrypt one ran out after 90 days unless you asked for it again. When a renewal fails, the bell says so and it is tried again every 12 hours.
 - Your own time servers are used right after a system update, not only after the next restart.
+- AI: the bar of a model download counts the whole model. It went back to zero for each of the model's small parts after the big one.
 
 ## 26.12.03.1
 
