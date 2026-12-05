@@ -40,6 +40,7 @@ What each Ignis release brings, the newest first.
 ### 💻 Machines
 - **A physical disk can hand itself to the machine.** A disk you give a machine whole (Physical disks) now goes to it as itself on a SCSI bus, like a physical RDM on ESXi: the machine sees the disk's real model, serial number and firmware and reads its S.M.A.R.T. values and temperature, so a NAS system in the machine can watch its own disks. Switch it on per disk with "The disk itself"; the machine can then also update the disk's firmware, lock it with a password or erase it, so only do that for a machine you trust with the disk. Off, as before, the disk is emulated. NVMe disks are always emulated; to give one its own identity, pass its controller through as a PCI device.
 - **New machines start from the guest system.** Pick the guest system first and the machine is filled in for it (Windows 11: TPM, Secure Boot, 4 cores, 8 GB, a 64 GB disk), with its system disk made right away. Creating a machine with the name of an existing one no longer overwrites its disk. Docker pulls the image when you create the container, compose projects are grouped with Up, Down and Logs, and LXC containers look like machine cards.
+- **3D in machines works on Intel and AMD graphics.** The check before starting a machine with VirtIO 3D looked for the Vulkan driver under a wrong name and always said it was missing.
 
 ### 🧩 Apps
 - **Web Runtime.** Chromium is now an extension of its own, the Web Runtime, shared by the Web Browser and the Local Desktop; the Local Desktop no longer needs the Web Browser app. An installed Web Browser brings the Web Runtime with its next update.
@@ -58,6 +59,8 @@ What each Ignis release brings, the newest first.
 - **One DLNA server for Video Station, Audio Station and Photos**, in the Media Runtime. It takes over the settings of the old servers of each app.
 - The Graphics Runtime is now called **Display Runtime**: one package for everything graphics, the screen at the box included.
 - Apps updated with this release need this system version or newer.
+- The Web Browser and the Local Desktop show Chromium's own menus and error pages in your language; they were always in English. The Web Runtime is about 185 MB smaller: it keeps the languages Ignis speaks.
+- Audio Station and Video Station are about 10 MB smaller each: their own DLNA server copies are gone, the one in the Media Runtime serves both.
 
 ### 🎮 Graphics
 - **NVIDIA GPU Legacy: older NVIDIA cards work again.** The new extension NVIDIA GPU Legacy brings NVIDIA's driver 580 for the cards the current driver no longer supports: GeForce GTX 750 to GTX 1080 Ti, GT 1030, TITAN X, Xp and V, Quadro M and P. It does everything NVIDIA GPU does, for Docker, AI, the Display Runtime and 3D in machines; you install one of the two, and Driver Check names the right one for your card. Before, NVIDIA GPU started on these cards without error but could not use them; now it says which extension the card needs.
