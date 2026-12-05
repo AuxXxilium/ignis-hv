@@ -5,6 +5,8 @@ What each Ignis release brings, the newest first.
 ## Next
 
 ### 🖥️ Interface
+- Dark wallpapers in light mode (Graphite, Northern lights, Mountains, Waves, Embers, Dusk) and light ones in dark mode (Dunes, Mist) are readable now. The page used to sit on a muddy grey with grey text on it; now the picture is toned towards the mode and the glass is denser.
+- Storage is in the Host section of the sidebar, beside Monitor: it holds the box's volumes, Storage Health and the Analyzer, not only what the machines use.
 - **Local Desktop: the Ignis desktop on a monitor at the box.** The new Local Desktop app (Apps) shows the desktop you know from the browser on a monitor plugged into the box itself, with a keyboard and mouse there. It starts on its own when a monitor is plugged in. You sign in every time; after the idle time you set it locks itself back to the sign-in, and it switches the monitor off. Its page sets the graphics card, resolution, size, keyboard layout and both times. Ctrl+Alt+F1 shows the text console, Ctrl+Alt+F7 the desktop again. It needs the Display Runtime and the Web Runtime.
 - **Your desktop follows you.** The desktop layout's icons, their names and places, pinned apps and wallpaper, your own picture included, are now kept with your account on Ignis instead of only in one browser, so every browser and the box's own screen show the same desktop. Which windows are open stays with each browser.
 - Moving and resizing a window on the desktop costs less processor time: only the window moves, the pages in the other windows are no longer drawn again with every mouse movement.
@@ -45,6 +47,7 @@ What each Ignis release brings, the newest first.
 - **3D in machines works on Intel and AMD graphics.** The check before starting a machine with VirtIO 3D looked for the Vulkan driver under a wrong name and always said it was missing.
 
 ### 🧩 Apps
+- NVIDIA GPU no longer says it works better with Docker. The driver lets containers use the graphics card when Docker is there, but it doesn't need Docker.
 - **Web Runtime.** Chromium is now an extension of its own, the Web Runtime, shared by the Web Browser and the Local Desktop; the Local Desktop no longer needs the Web Browser app. An installed Web Browser brings the Web Runtime with its next update.
 - Settings you switched off stayed on in several apps: online lyrics and the Subsonic server in Audio Station, DLNA and Play on in Audio and Video Station, sound and GPU motion detection in Surveillance, forced shutdown in UPS, PHP modules and proxy options of websites in Web Station, the app mode of Windows Apps and the block lists of AI. Fixed.
 - When an extension update fails, the previous version is started again instead of staying stopped. Extensions installed by the automatic update after a system update start even when the update takes long.
