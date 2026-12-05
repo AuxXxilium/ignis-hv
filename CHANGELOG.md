@@ -66,6 +66,7 @@ What each Ignis release brings, the newest first.
 - Drive: on the Conversions tab, Convert a folder and Add folder ask which folder, instead of using the one open under Files; a whole share can be converted too. In the share list, New share and Add a server are a + beside their headings, and a share's pencil sits in its row.
 - Antivirus can scan the system too: pick System beside the shares. What it finds there is reported and left in place, never moved to quarantine. The overview is tidier: the scan choices sit in one line, the virus definitions show their last and next update and their size, and their date appears in your language.
 - Windows Apps calls its bottles environments now: each program, or a few that belong together, runs in an environment of its own. The page says what it does instead of naming the software underneath (Windows settings, Version). Only the words changed; nothing to do.
+- Windows Apps no longer says "No program is open" over programs that are running. In programs-without-the-desktop mode the list of open windows stayed empty, so the page covered running programs and switching between them did nothing. The programs were never closed.
 - App pages show their texts in your language right after an app update. Changed texts of an app updated while the interface was open stayed in English until the browser was reloaded.
 
 ### 🎮 Graphics
