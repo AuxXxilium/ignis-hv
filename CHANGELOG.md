@@ -63,6 +63,7 @@ What each Ignis release brings, the newest first.
 - Audio Station and Video Station are about 10 MB smaller each: their own DLNA server copies are gone, the one in the Media Runtime serves both.
 - An app update no longer fails and goes back to the old version when one of the app's programs is still running at that moment (seen with the Display Runtime).
 - Drive: on the Conversions tab, Convert a folder and Add folder ask which folder, instead of using the one open under Files; a whole share can be converted too. In the share list, New share and Add a server are a + beside their headings, and a share's pencil sits in its row.
+- Antivirus can scan the system too: pick System beside the shares. What it finds there is reported and left in place, never moved to quarantine. The overview is tidier: the scan choices sit in one line, the virus definitions show their last and next update and their size, and their date appears in your language.
 - Windows Apps speaks of Windows environments instead of bottles: each program, or a few that belong together, runs in a Windows environment of its own. Only the name changed; nothing to do.
 
 ### 🎮 Graphics
