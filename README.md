@@ -2,7 +2,7 @@
 
 <img width="160" alt="Ignis" src="assets/ignis.svg">
 
-### Ignis — The all-in-one hypervisor for your own hardware
+### Ignis: the all-in-one hypervisor for your own hardware
 
 Run virtual machines, containers and apps on your own x86-64 PC or server.<br>
 Install it once, then manage everything from your browser.

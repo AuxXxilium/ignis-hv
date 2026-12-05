@@ -58,8 +58,6 @@ The last screen shows every answer again and the disks that will be erased. Noth
 After the restart, the screen of the PC shows the address of the web interface, for example:
 
 ```
- Ignis HV - KVM/QEMU hypervisor appliance
-
    Web interface:  https://192.168.1.10:8443   (enp3s0)
 ```
 
