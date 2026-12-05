@@ -49,7 +49,7 @@ A compose project is a folder with a compose file: an app and its database, for 
 
 <img alt="Containers › 1-Click: popular self-hosted apps to install, grouped by what they are for" src="../assets/guide/containers-1click.png" width="100%">
 
-**1-Click** (it was the App Station page before) lists popular self-hosted apps such as Jellyfin, Plex, Immich, Nextcloud, Paperless and Home Assistant. **Browse** shows the catalogue, with a search and groups such as Media, Photos and Home; **Install** sets one up, and **Options**, where an app has them, chooses its ports and folders first. **Installed** lists the apps you have, with **Open**, **Start**, **Stop** and **Remove**. What an app installs shows up as containers and compose projects on the other tabs, like anything else. Old links and bookmarks to App Station open this tab.
+**1-Click** (it was the App Station page before) lists popular self-hosted apps such as Jellyfin, Plex, Immich, Nextcloud, Paperless and Home Assistant. **Apps to install** shows the catalog, with a search and groups such as Media, Photos and Home; **Install** sets one up, and **Options**, where an app has them, chooses its ports and folders first. **Your apps** lists the apps you have, with **Open**, **Start**, **Stop** and **Remove**. What an app installs shows up as containers and compose projects on the other tabs, like anything else. Old links and bookmarks to App Station open this tab.
 
 ### Updating
 
