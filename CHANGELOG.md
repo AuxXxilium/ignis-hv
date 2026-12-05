@@ -6,7 +6,7 @@ What each Ignis release brings, the newest first.
 
 ### 🖥️ Interface
 - Appearance offers designs instead of a separate light/dark switch and wallpaper: each wallpaper comes with the mode it looks right in (Mist and Dunes light, Graphite, Northern lights and the other dark pictures dark), and Ignis comes as Ignis Light and Ignis Dark. A wallpaper chosen before brings its mode with it. Surface, layout and colour stay free.
-- The Overview shows the network cards and drives as one row of tiles with their address or model, instead of half-empty lines.
+- The Overview's "This appliance" is one set of tiles that fills the space beside and under the board picture: processor, board, BIOS, memory, kernel, graphics card, UPS, then each network card (with its driver, such as igc or atlantic) and each drive. A WiFi card opens WiFi, a wired one its adapter. What's running, System Health and Recent use the same lettering.
 - Passthrough moved from the sidebar to a gear on Virtual Machines.
 - Storage is in the Host section of the sidebar, beside Monitor: it holds the box's volumes, Storage Health and the Analyzer, not only what the machines use.
 - **Local Desktop: the Ignis desktop on a monitor at the box.** The new Local Desktop app (Apps) shows the desktop you know from the browser on a monitor plugged into the box itself, with a keyboard and mouse there. It starts on its own when a monitor is plugged in. You sign in every time; after the idle time you set it locks itself back to the sign-in, and it switches the monitor off. Its page sets the graphics card, resolution, size, keyboard layout and both times. Ctrl+Alt+F1 shows the text console, Ctrl+Alt+F7 the desktop again. It needs the Display Runtime and the Web Runtime.
