@@ -63,6 +63,7 @@ What each Ignis release brings, the newest first.
 - Audio Station and Video Station are about 10 MB smaller each: their own DLNA server copies are gone, the one in the Media Runtime serves both.
 - An app update no longer fails and goes back to the old version when one of the app's programs is still running at that moment (seen with the Display Runtime).
 - Drive: on the Conversions tab, Convert a folder and Add folder ask which folder, instead of using the one open under Files; a whole share can be converted too. In the share list, New share and Add a server are a + beside their headings, and a share's pencil sits in its row.
+- Windows Apps speaks of Windows environments instead of bottles: each program, or a few that belong together, runs in a Windows environment of its own. Only the name changed; nothing to do.
 
 ### 🎮 Graphics
 - **NVIDIA GPU Legacy: older NVIDIA cards work again.** The new extension NVIDIA GPU Legacy brings NVIDIA's driver 580 for the cards the current driver no longer supports: GeForce GTX 750 to GTX 1080 Ti, GT 1030, TITAN X, Xp and V, Quadro M and P. It does everything NVIDIA GPU does, for Docker, AI, the Display Runtime and 3D in machines; you install one of the two, and Driver Check names the right one for your card. Before, NVIDIA GPU started on these cards without error but could not use them; now it says which extension the card needs.
