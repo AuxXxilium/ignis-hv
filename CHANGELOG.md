@@ -7,7 +7,7 @@ What each Ignis release brings, the newest first.
 ### 🖥️ Interface
 - Appearance offers designs instead of a separate light/dark switch and wallpaper: each wallpaper comes with the mode it looks right in (Mist and Dunes light, Graphite, Northern lights and the other dark pictures dark), and Ignis comes as Ignis Light and Ignis Dark. A wallpaper chosen before brings its mode with it. Surface, layout and colour stay free.
 - The Overview's "This appliance" names the Ignis version and its update state under its title. The board picture fills the left and grows with the space; on the right, tiles for processor, board, BIOS, memory, kernel, graphics card and UPS in two columns, and under them a Network and a Drives section: each network card with its driver (such as igc or atlantic), each drive with its type and size. On a narrow screen the picture moves under the tiles. What's running, System Health and Recent use the same lettering, and System Health no longer grows tall on smaller screens.
-- In the light designs the cards' title bars and the boxes inside the cards take on the picture's colour, as they do in the dark ones, instead of a cold grey.
+- In the light designs the cards' title bars, the boxes inside the cards and the numbers under a page's title take on the picture's colour, as they do in the dark ones, instead of a cold grey or white. The numbers' names are no longer in capitals.
 - Ignis Dark is the design a new browser starts with. A design you picked stays.
 - Passthrough moved from the sidebar to a gear on Virtual Machines.
 - Storage is in the Host section of the sidebar, beside Monitor: it holds the box's volumes, Storage Health and the Analyzer, not only what the machines use.
