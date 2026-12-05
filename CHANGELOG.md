@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.05
+
+*2026-12-05*
 
 ### 🖥️ Interface
 - Appearance offers designs instead of a separate light/dark switch and wallpaper: each wallpaper comes with the mode it looks right in (Mist and Dunes light, Graphite, Northern lights and the other dark pictures dark), and Ignis comes as Ignis Light and Ignis Dark. A wallpaper chosen before brings its mode with it. Surface, layout and colour stay free.
