@@ -65,6 +65,8 @@ What each Ignis release brings, the newest first.
 ### 🎮 Graphics
 - **NVIDIA GPU Legacy: older NVIDIA cards work again.** The new extension NVIDIA GPU Legacy brings NVIDIA's driver 580 for the cards the current driver no longer supports: GeForce GTX 750 to GTX 1080 Ti, GT 1030, TITAN X, Xp and V, Quadro M and P. It does everything NVIDIA GPU does, for Docker, AI, the Display Runtime and 3D in machines; you install one of the two, and Driver Check names the right one for your card. Before, NVIDIA GPU started on these cards without error but could not use them; now it says which extension the card needs.
 - The Display Runtime draws on older Intel graphics too (Haswell, Broadwell and earlier, through Mesa's crocus), where it used the processor before.
+- **One FFmpeg for everything.** Ignis now has a single FFmpeg, Jellyfin's 8.1.3 with its patches, in the Media Runtime 1.1.0. Video Station, Live TV, Surveillance, Drive, DLNA and the app screens all use it, with Quick Sync and VAAPI on Intel, NVENC on NVIDIA, Jellyfin's HDR tone mapping and AV1 encoding (SVT-AV1, libaom). The choice between two FFmpegs on the Display Runtime's page is gone. The Display Runtime 1.6.0 is about 227 MB smaller to download and about 550 MB smaller installed; it needs the Media Runtime 1.1.0.
+- Subtitles burned into a video are visible; they had no font.
 
 ### 🔧 Smaller fixes
 - Choosing a time zone overwrote the system's UTC time zone with the chosen one, so programs that ask for UTC got your local time. Fixed, and repaired on boxes where it happened at the next start.
