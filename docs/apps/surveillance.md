@@ -8,10 +8,8 @@ Surveillance records your IP cameras on your Ignis box, without a cloud subscrip
 
 Install Surveillance from the [Extensions](../apps.md) page.
 
-- **Requires:** the [Media Runtime](media-runtime.md), for recording, motion detection, stills and exports. It is installed with Surveillance.
-- **Works better with:**
-  - the [Vision Runtime](vision.md), for recognising people, vehicles, faces and number plates;
-  - the [Graphics Runtime](graphics-runtime.md), which decodes and converts video on the graphics card instead of the processor.
+- **Requires:** the [Media Runtime](media-runtime.md), for recording, motion detection, stills and exports, on the graphics card instead of the processor when there is one. It is installed with Surveillance.
+- **Works better with:** the [Vision Runtime](vision.md), for recognising people, vehicles, faces and number plates.
 
 You need IP cameras that send RTSP (most do), MJPEG, HLS or snapshot pictures over HTTP. ONVIF cameras are found on the network by themselves. Plan disk space for the recordings: the **Recordings folder** can put them on a share or volume of your choice.
 

@@ -38,7 +38,7 @@ The **?** on the page has the full help.
 
 ## Adding disks later
 
-Whole physical disks are added afterwards on the [Virtual Machines](../machines.md) page: open the machine's **Edit** and add them as passthrough disks.
+Whole physical disks are added afterwards on the [Virtual Machines](../machines.md) page: open the machine's **Edit** and add them with **Physical disk**. Switch on **The disk itself (model, serial, S.M.A.R.T.)** for each, so DSM sees the disk's real model and serial number and reads its S.M.A.R.T. values and temperature, and can watch its own disks as on a real Synology. NVMe disks are always emulated.
 
 ## Good to know
 

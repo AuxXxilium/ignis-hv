@@ -6,7 +6,7 @@ Run Android apps on your Ignis box and use them in your browser: as a whole Andr
 
 ## Installing
 
-Install **Android Apps** from the [Extensions](../apps.md) page. It requires the [Graphics Runtime](graphics-runtime.md), the screen Android runs on; the Extensions page installs it with Android Apps.
+Install **Android Apps** from the [Extensions](../apps.md) page. It requires the [Display Runtime](display-runtime.md), the screen Android runs on; the Extensions page installs it with Android Apps.
 
 Android draws on an Intel or AMD graphics card when one is free. With an NVIDIA card or none, it draws on the processor: it works, just more slowly.
 
@@ -35,6 +35,8 @@ The screen. Above it are Android's own keys, **Back**, **Home** and **Recent app
 - **Full screen** shows Android alone.
 - **Stop Android** closes its apps as at shutdown. Anything not saved is lost, and everyone who has it open is disconnected.
 - **Take control** shows when the same Android is open in another tab or window: only one of them types and clicks at a time.
+
+If you open Android in a second tab or window of your own, the first one steps aside: it says **Android is open in another tab or window** and waits until you press **Reconnect** there.
 
 ### Apps
 

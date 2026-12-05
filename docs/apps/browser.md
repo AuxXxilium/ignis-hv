@@ -1,12 +1,12 @@
 # 🌍 Web Browser
 
-A web browser that runs on your Ignis box and shows inside the Ignis page, with tabs. Use it to open your router, printer or camera from anywhere, to visit a site you would rather not open on your own computer, and to save downloads straight onto a share. It is Chromium (the ungoogled-chromium build), and you decide on its page what it may reach.
+A web browser that runs on your Ignis box and shows inside the Ignis page, with tabs. Use it to open your router, printer or camera from anywhere, to visit a site you would rather not open on your own computer, and to save downloads straight onto a share. It is Chromium, from the [Web Runtime](web-runtime.md), and you decide on its page what it may reach.
 
 <img alt="Web Browser: Status and log, with who watches and controls the browser, and its log" src="../../assets/screenshots/apps/browser.png" width="100%">
 
 ## Installing
 
-Install **Web Browser** from the [Extensions](../apps.md) page. It requires the [Graphics Runtime](graphics-runtime.md): the screen the browser runs on and the graphics card it draws with. The Extensions page installs it with the browser.
+Install **Web Browser** from the [Extensions](../apps.md) page. It requires the [Display Runtime](display-runtime.md), the screen the browser runs on and the graphics card it draws with, and the [Web Runtime](web-runtime.md), which is Chromium itself. The Extensions page installs both with the browser. An older Web Browser brings the Web Runtime with its next update.
 
 The browser draws on a free graphics card when there is one (Intel, AMD or NVIDIA), and otherwise on the processor. An NVIDIA card also needs the [NVIDIA GPU](nvidia.md) app.
 
@@ -45,7 +45,7 @@ The browser follows the device that opened it last.
 - **Network**: **Internet** lets the browser reach websites. **Local network** lets it reach your Ignis box and the devices at home. With both off it reaches nothing. Both apply at once, even to a running browser.
 - **Screen**: **Screen size** (**Follows this page** or a fixed size), **Picture quality**, **Graphics card**, **Keyboard layout** (the one you type on) and **Stop unused sessions after** (minutes; 0 keeps it running).
 
-Press **Save**. The start page, the downloads folder, the screen size, the graphics card, the keyboard and WebGPU apply from the next start: choose **Stop the browser** in **More**, then start it again.
+Press **Save** in the bar at the bottom (or **Discard**). The start page, the downloads folder, the screen size, the graphics card, the keyboard and WebGPU apply from the next start: choose **Stop the browser** in **More**, then start it again.
 
 ### Status and log
 
@@ -63,7 +63,7 @@ If you open the browser again in a second tab or window, the new one takes over 
 
 With **Local network** on, the browser opens pages that only your home network sees: your router at `192.168.1.1`, a printer's settings page, a camera or a machine's web interface. Because the browser runs on the box, this also works when you are away and signed in to Ignis from outside.
 
-The screen reaches your own browser as a video stream on its own port (6172 unless you change it). To use it from outside your home network, see [Graphics Runtime](graphics-runtime.md).
+The screen reaches your own browser as a video stream on its own port (6172 unless you change it). To use it from outside your home network, see [Display Runtime](display-runtime.md).
 
 ## Good to know
 
@@ -73,7 +73,8 @@ The screen reaches your own browser as a video stream on its own port (6172 unle
 - **New tab** and **Close tab** are there because your own browser keeps Ctrl+T and Ctrl+W for itself.
 - If the firewall blocks outgoing connections by default, the browser is let out by itself while **Internet** is on.
 - The screen opens only inside the Ignis interface. Opened on its own in a browser tab, the page says so.
-- A newer Chromium comes with an update of the app on the Extensions page.
+- Chromium's own menus and error pages are in your language.
+- A newer Chromium comes with an update of the Web Runtime on the Extensions page.
 - The settings, the profile and the browser's own downloads stay when you stop, update or uninstall the app, and reinstalling picks them up again.
 - Downloads you send to a share belong to that share, so back them up with it (see [Backup & Sync](backup-sync.md)).
 

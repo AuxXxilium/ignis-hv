@@ -10,10 +10,13 @@ Each machine is a card: its name and description, its state, what it has (cores 
 
 1. Put the installer ISO of your operating system on Ignis: **Storage › ISOs**, then **Upload** (see [Storage](storage.md))
 2. On **Virtual Machines**, press **+** (**New machine**) in the page header
-3. Fill in the editor: a name, cores, memory and a disk. The editor makes the disk with the machine, so a new machine needs only the ISO
-4. **Save**, then **Start** it and open its screen with **Display**
+3. Pick the **Guest OS** first: **Windows 11**, **Windows 10**, **Older Windows (7, 8.1)**, **Windows Server**, **Linux** or **Other / not set**. The machine is filled in for that system, for example Windows 11 with a TPM 2.0, Secure Boot, 4 cores, 8 GB of memory and a 64 GB disk
+4. Give it a name, and pick the installer ISO on **Storage & Boot**. The editor makes the system disk with the machine, so a new machine needs only the ISO
+5. **Save**, then **Start** it and open its screen with **Display**
 
-Nothing has to be right the first time. Every setting can be changed later, while the machine is stopped.
+<img alt="A new machine: the Guest OS picked first, with cores, memory and firmware filled in for it" src="../assets/guide/vm-new.png" width="100%">
+
+Nothing has to be right the first time. Change anything the guest system filled in, and every setting can be changed later, while the machine is stopped. A new machine never overwrites the disk of an existing one with the same name.
 
 Every machine keeps its files in a folder of its own, named after it: its disks, its UEFI settings and its TPM. On the **Storage** page these folders are marked **Machine folder**.
 
@@ -25,10 +28,10 @@ The editor has these tabs:
 
 | Tab | What you set there |
 | :-- | :-- |
-| **General** | Name and description, **Architecture**, **Cores**, **CPU** model, **Memory (MB)**, **Firmware** (BIOS or UEFI), **TPM**, **Secure Boot**; with **Extended settings** on also **Guest OS**, **Chipset** and **System UUID** |
-| **Storage** | The disks: a new disk image, an **Existing image** or a whole **Physical disk**, each with its **Interface**, **Format** and size |
+| **General** | **Guest OS**, name and description, **Architecture**, **Cores**, **CPU** model, **Memory (MB)**, **Firmware** (BIOS or UEFI), **TPM**, **Secure Boot**; with **Extended settings** on also **Chipset** and **System UUID** |
+| **Storage & Boot** | The disks: a new disk image, an **Existing image** or a whole **Physical disk**, each with its **Interface**, **Format** and size. Also the **CD/DVD drives** (**Add drive** adds another one, for example for the Windows drivers) and what to **Boot from** |
 | **Network** | Network adapters: the **Network** they are on, the **Model**, the **MAC address** and a **VLAN** |
-| **Display & Boot** | The **Display adapter**, the **CD/DVD drives** (**Add drive** adds another one, for example for the Windows drivers), what to **Boot from**, and the **Serial console** |
+| **Display** | The **Display adapter** and the **Serial console** |
 | **Passthrough** | Real PCI devices and USB devices for this machine |
 | **Access** | Who may reach this machine (see [Users](users.md#who-reaches-which-machine)) |
 
@@ -64,7 +67,7 @@ Two more settings sit beside it with **Extended settings** on:
 * **Reservation**: **None** shares the host's memory with every other machine; the host hands it out as the guest uses it. **Reserve** claims all of it before the guest starts, and refuses to start the machine if the host cannot cover it. **Reserve and lock** also keeps it from ever being swapped out. A reserved machine takes a little longer to start
 * **Return freed memory**: memory the guest frees (after a large copy or a build, for example) goes back to the host while the machine runs. **Automatic** does this for Linux guests; **On** and **Off** decide it for this machine. A Windows guest needs the virtio balloon driver for it. It is never used with a reservation or with a passed-through PCI device; the hint under the field says what applies to this machine
 
-How the host itself makes its memory go further (compressed swap, and merging identical memory of several machines) is on **System › Host › Memory**. See [System › Host](system.md#host).
+How the host itself makes its memory go further (compressed swap, and merging identical memory of several machines) is on **System › CPU & memory**. See [System › CPU & memory](system.md#cpu--memory).
 
 ### BIOS or UEFI
 
@@ -77,7 +80,7 @@ Windows 11 installs without any workaround:
 1. Set **Firmware** to **UEFI (OVMF)**
 2. Set **TPM** to **TPM 2.0**. The TPM is kept with the machine, so what Windows stores in it (BitLocker keys, for example) survives a restart
 3. Optionally set **Secure Boot** to **On (Microsoft keys)**: only signed boot loaders start then, which means Windows and the Linux systems that boot through shim (Ubuntu, Debian, Fedora, openSUSE and most others). It needs the **q35** chipset
-4. With **Extended settings** on, check that **Guest OS** says **Windows**. This is the one setting that makes Windows noticeably faster in a machine
+4. Check that **Guest OS** on **General** says **Windows**. This is the one setting that makes Windows noticeably faster in a machine. A new machine with **Windows 11** picked gets all of this filled in for you
 
 > [!TIP]
 > Keep your BitLocker recovery key somewhere else. A disk sealed to the machine's TPM needs that TPM to open.
@@ -87,11 +90,11 @@ Windows 11 installs without any workaround:
 A new machine gets fast virtio devices, and Windows has no drivers for them. The Windows installer then shows **no disk to install to**. That is not a fault:
 
 1. Download the virtio-win ISO (the **?** of the editor links to it) and upload it to **Storage › ISOs**
-2. Add it as a second drive with **Add drive** on **Display & Boot**
+2. Add it as a second drive with **Add drive** on **Storage & Boot**
 3. In the Windows installer choose **Load driver** and pick `vioscsi` from that drive for the disk
 4. After the installation, install everything on the drive: the network driver, the balloon driver and the guest agent
 
-Alternatively, give the disk the **SATA** or **NVMe** interface and the network card the **e1000** model: Windows has drivers for those built in, at some cost in speed.
+A new machine with a Windows **Guest OS** starts with exactly that: its disk on **SATA** and its network card an **e1000**, which Windows has drivers for built in. Switch them to virtio once the drivers are in, for more speed.
 
 ## Installing an operating system
 
@@ -123,7 +126,7 @@ The buttons on a card show their icon; rest the pointer on one to see its name.
 
 **Power off** is like pulling the cord and **Reset** like pressing the reset button: both lose unsaved data in the guest.
 
-**Live stats** in the page header shows each running machine's CPU, disk and network use until you press it again.
+**Live stats** in the page header is a switch: while it is on, each running machine's card shows its CPU, disk and network use.
 
 ### Start automatically
 
@@ -176,17 +179,26 @@ A machine can drive a real device directly:
 * **A graphics card** for gaming, video work or a desktop with full speed. It needs **UEFI**, and VT-d or AMD-Vi turned on in the BIOS. A card and its own HDMI audio belong together: give both to the same machine. **Display** on the Passthrough tab decides whether the browser console stays as well
 * **Other PCI devices**: a network card, a disk controller, a TV card
 * **USB devices**: a Zigbee stick, a licence dongle, a keyboard receiver. They are picked by their id and move to the machine while it runs
-* **A whole disk**: on the **Storage** tab of the editor, as a **Physical disk**. The guest formats it as its own, so anything on it is lost
+* **A whole disk**: on the **Storage & Boot** tab of the editor, as a **Physical disk**. The guest formats it as its own, so anything on it is lost. See [The disk itself](#a-whole-disk-the-disk-itself) below
 
 A device you pass through is taken from Ignis while the machine runs and given back when it stops. Do not pass through the disk controller that holds Ignis's own disks.
 
-The **Passthrough** page (in the **Virtual** group of the sidebar) lists every device of the host with its group and its state, and shows which devices can be given to a machine on their own (**Isolatable**) and which only together with others (**Shared group**). **Use in VM** and **Return to host** let you test that a device can be taken, without starting a machine. A device that can split itself (SR-IOV, for example some Intel graphics) has **VFs** to set how many parts it makes, each for a different machine.
+**Passthrough**, behind the **gear** in the header of **Virtual Machines** (press it again to get back to your machines), lists every device of the host with its group and its state, and shows which devices can be given to a machine on their own (**Isolatable**) and which only together with others (**Shared group**). **Use in VM** and **Return to host** let you test that a device can be taken, without starting a machine. A device that can split itself (SR-IOV, for example some Intel graphics) has **VFs** to set how many parts it makes, each for a different machine.
 
-<img alt="The Passthrough page: the PCI devices of the host with their groups" src="../assets/guide/passthrough.png" width="100%">
+<img alt="Passthrough, behind the gear of Virtual Machines: the PCI devices of the host with their groups" src="../assets/guide/passthrough.png" width="100%">
+
+### A whole disk: the disk itself
+
+A disk you give a machine whole (**Physical disk** on **Storage & Boot**) is emulated unless you say otherwise: the machine sees a plain virtual disk. Switch on **The disk itself (model, serial, S.M.A.R.T.)** on that disk, and it goes to the machine as itself on a SCSI bus, like a physical RDM on ESXi. The machine then sees the disk's real model, serial number and firmware, and reads its S.M.A.R.T. values and temperature, so a NAS system in the machine (Synology DSM, TrueNAS, Unraid) can watch its own disks.
+
+> [!WARNING]
+> With **The disk itself** on, the machine can also update the disk's firmware, lock it with a password or erase it. Only switch it on for a machine you trust with that disk.
+
+An NVMe disk is always emulated. To give an NVMe disk its own identity, pass its controller through as a PCI device instead.
 
 ### 3D for Linux machines without passthrough
 
-With the **Graphics Runtime** app installed, **Display adapter** offers **VirtIO GPU (3D)**: a Linux guest then draws its 3D graphics on the host's Intel, AMD or NVIDIA graphics card, and you still see it in the browser. Windows has no driver for it. See [Graphics Runtime](apps/graphics-runtime.md).
+With the **Media Runtime** app installed (most apps that need graphics bring it), **Display adapter** on the **Display** tab offers **VirtIO GPU (3D)**: a Linux guest then draws its 3D graphics on the host's Intel, AMD or NVIDIA graphics card, and you still see it in the browser. Windows has no driver for it. See [Media Runtime](apps/media-runtime.md).
 
 ## Deleting a machine
 

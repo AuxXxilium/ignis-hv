@@ -8,10 +8,8 @@ Live TV brings your TV channels to Ignis. Watch them in the browser, record prog
 
 Install Live TV from the [Extensions](../apps.md) page.
 
-- **Requires:** the [Media Runtime](media-runtime.md), for watching in the browser and for DVB channels. It is installed with Live TV.
-- **Works better with:**
-  - the [Graphics Runtime](graphics-runtime.md), which converts channels that are not sent as H.264 (for example MPEG-2 from DVB), on the graphics card when there is one;
-  - [Video Station](video.md), whose library then shows your recordings.
+- **Requires:** the [Media Runtime](media-runtime.md), for watching in the browser, converting channels that are not sent as H.264 (for example MPEG-2 from DVB, on the graphics card when there is one) and DVB channels. It is installed with Live TV.
+- **Works better with:** [Video Station](video.md), whose library then shows your recordings.
 
 You need at least one source of channels:
 

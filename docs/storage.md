@@ -1,6 +1,6 @@
 # 🗄️ Storage
 
-Everything about disks and space is on the **Storage** page (in the **Virtual** group of the sidebar). It has three tabs: **Storage**, **Health** and **Analyzer**.
+Everything about disks and space is on the **Storage** page (in the **Host** group of the sidebar, beside **Monitor**). It has four tabs: **Storage** (your files: disk images, ISOs and machine folders), **Disks** (volumes, drives and adding storage), **Health** and **Analyzer**.
 
 ## Where your data lives
 
@@ -30,11 +30,13 @@ A right-click on a file, a folder or the list offers the same.
 * **qcow2** grows as the guest writes, so the size you choose is a ceiling, and it can hold snapshots. **raw** is slightly faster but takes its full size at once. Choose qcow2 unless you have a reason not to
 * A folder marked **Machine folder** belongs to the machine of that name: its disks, its UEFI settings and its TPM. It cannot be renamed
 * A disk or ISO that a machine still uses cannot be deleted. Remove it from the machine first
-* The largest file you can upload is 4 GB unless you change it under **System › Host › Uploads**. An upload that breaks off halfway leaves the old file untouched
+* The largest file you can upload is 4 GB unless you change it under **System › Name & access › Uploads**. An upload that breaks off halfway leaves the old file untouched
 
-### Volumes and disks
+## The Disks tab
 
-The **Volumes and disks** card lists your storage volumes and every drive in the box.
+<img alt="Storage › Disks: the volumes with their layout and settings, and the drives in the box" src="../assets/guide/storage-disks.png" width="100%">
+
+**Disks** lists your storage volumes and every drive in the box.
 
 **+** (**Add storage**) turns disks that Ignis does not use into a new volume. Only free disks are offered: anything Ignis runs from, or that holds a mounted volume or an array, is never listed.
 
@@ -55,12 +57,34 @@ You choose a filesystem (ext4, XFS, btrfs or ZFS) and how the disks work togethe
 | ZFS **raidz3** | Survives three disks failing (5 disks or more) |
 | **raid10** | Striped mirrors: speed and redundancy, with an even number of disks (4 or more) |
 
+When you pick the disks, the dialog suggests the layout that fits their number.
+
 * **Look for existing storage** finds arrays and pools that an earlier installation left on the drives, and **Reclaim** mounts one again without erasing anything
 * Removing a volume only unmounts it and stops listing it. It does not erase the disks. A volume a machine still uses cannot be removed
+* A volume whose disks come late (a USB enclosure switched on after the start, a slow disk) is mounted as soon as they arrive
 
-Machines, containers and backups can use any volume: a machine's disks go into its folder on the volume you pick.
+Machines, containers and backups can use any volume: a machine's disks go into its folder on the volume you pick. When a volume is not mounted, backups, exports and recordings meant for it are skipped with a message instead of filling the system disk.
 
-### Shares
+### Settings of a volume
+
+You choose these when you make a volume, and change them later with **Settings** in the volume's menu. Each is offered only where the volume's filesystem and disks can do it:
+
+* **TRIM** (on SSDs): **Trim weekly (Sunday 03:00)** tells the SSDs which blocks are free, so they stay fast. **Trim now** in a volume's menu trims every volume whose TRIM is on, at once
+* **Compression** and **Deduplication**: **Deduplicate now** runs deduplication at once, and its timer shows up on the **Schedules** page
+* **Spin down when idle** stops a spinning disk after a time without use. It suits a disk of backups or media; a disk that holds a running machine is never idle long enough
+
+### SSD cache
+
+An **SSD cache** keeps the blocks a volume reads and writes most on fast SSDs. The volume stays on its disks, and the cache is added (**Add cache**) and removed (**Remove cache**) while the volume is in use. Only SSDs that are free are offered; nothing on a disk in use is ever touched. The SSDs you pick are erased.
+
+| Kind | What it does |
+| :-- | :-- |
+| **Read cache** | One SSD or more. Writes go to the disks and the cache at the same time, so losing a cache SSD loses nothing |
+| **Read-write cache** | Writes land on the SSDs first and reach the disks later, so it is always mirrored: 2 SSDs, or 4, 6 or 8 as RAID 10. Removing it writes everything back first |
+
+It works on ext4, XFS and btrfs volumes. On a ZFS volume the SSDs join the pool instead: a read cache becomes an L2ARC, a read-write cache a mirrored log device (SLOG), which only speeds up synchronous writes such as databases and NFS.
+
+## Shares
 
 Shared folders for your computers (SMB like a NAS, SFTP, FTPS) and Drive in the browser come with the **Drive & Shares** app. See [Drive & Shares](apps/drive-shares.md).
 
@@ -85,10 +109,7 @@ A mirror or a RAID 5 keeps a second copy of everything, but only the copy that i
 * **Cable errors** usually mean a cable or a port, not the disk
 * **Self-test**: a short one takes minutes, a long one most of a day. **Surface scan** reads every sector from Ignis and names the ranges it could not read
 
-### Spin-down and trim
-
-* **Spin down when idle** stops a spinning disk after a time without use. It suits a disk of backups or media; a disk that holds a running machine is never idle long enough
-* **Trim weekly** tells your SSDs every Sunday at 03:00 which blocks are free, so they stay fast. **Trim now** does it at once
+Spin-down and TRIM are set on the **Disks** tab (see [Settings of a volume](#settings-of-a-volume)).
 
 A failing disk, an array missing a disk, filesystem errors and unreadable sectors also appear under the bell, and by email if you set that up (see [System › Email & notifications](system.md#email--notifications)).
 

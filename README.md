@@ -33,25 +33,26 @@ Ignis turns a PC or server into a small, dedicated host for virtual machines, co
 
 ### 🖥️ Virtual machines
 
-* **Windows and Linux**: create, edit, clone and run Windows, Windows Server and Linux machines. Each machine can have its own TPM 2.0 and Secure Boot with Microsoft's keys, so Windows 11 installs without workarounds
+* **Windows and Linux**: create, edit, clone and run Windows, Windows Server and Linux machines. Pick the guest system first and the machine is filled in for it. Each machine can have its own TPM 2.0 and Secure Boot with Microsoft's keys, so Windows 11 installs without workarounds
 * **Screen in the browser**: open a machine's display in a window of its own, and shut it down, reset it or power it off from there. Change its CD/DVD while it runs, from the machine's menu (**CD/DVD drives**)
 * **Snapshots and backups**: save a machine's state and go back to it. Back it up on a timetable, and old snapshots are cleaned up for you
 * **Schedules for everything**: plan machine tasks, container updates and the tasks of your apps, such as nightly website and mail backups, in one place
 * **Import and export**: bring in machines from ESXi, Hyper-V, VirtualBox or an `.ova` file, and export them as `.ova` for other systems
 * **Your choice of CPU**: give a machine the host's own processor, or a fixed generation it keeps when you move it to other hardware
-* **Passthrough**: give a machine a real graphics card, network card, disk controller, USB device or a whole disk
+* **Passthrough**: give a machine a real graphics card, network card, disk controller, USB device or a whole disk. A whole disk can go to the machine as **the disk itself**, with its real model, serial number and S.M.A.R.T. values, so a NAS system in the machine can watch its own disks
 * **Start at boot**: choose which machines start with the host, and in what order
 
 ### 📦 Containers
 
-* **Docker in the browser**: create and run containers and compose projects, see their logs and live usage, and manage their networks and volumes
+* **Docker in the browser**: create and run containers and compose projects, see their logs and live usage, and manage their networks and volumes. **1-Click** sets up popular self-hosted apps such as Jellyfin, Immich and Nextcloud
 * **Easy updates**: update by hand or on a timetable. If an update fails, the old version comes back
 * **Linux containers (LXC)**: whole Linux systems that start in seconds, on their own page. Pick Debian, Ubuntu, Alpine and many more from a list of ready images, or bring your own. Each one gets a console in the browser, CPU and memory limits, your machines' networks and the shared folders you choose, with snapshots, backups and clones. They are kept apart from the host by default
 
 ### 🗄️ Storage and the host
 
 * **Disks your way**: the system on one disk or a mirror, your data on one disk or software RAID. Add more disks later as extra volumes
-* **Storage Health**: see disk errors, run disk tests, check your data for hidden damage once a month, and let idle disks spin down
+* **Storage Health**: see disk errors, run disk tests and check your data for hidden damage once a month. Idle disks can spin down
+* **SSD cache**: let an SSD speed up a volume of hard disks, added and removed while the volume stays in use
 * **Storage Analyzer**: what uses the space, folder by folder in a map, by kind of file and by age, with the biggest files and folders, duplicates, empty folders, files nobody changed for three years, and how the used space grows. It scans at night, at the lowest priority
 * **Monitor and History**: what the host and every machine are doing right now, and over the last hour, day, week or month. Live readings refresh every few seconds, and you can switch that off
 * **Several hosts as one**: link your Ignis hosts and run their machines from one interface. A machine can have a standby copy on a second host, ready if the first one fails
@@ -59,8 +60,8 @@ Ignis turns a PC or server into a small, dedicated host for virtual machines, co
 
 ### 🌐 Network
 
-* **Networks for your machines**: private networks, bridges that put machines straight on your network, or a VLAN from your switch for them. Ignis's own VLANs and bonded network cards are set up under Network & Firewall
-* **Network & Firewall**: Ignis's own addresses, a firewall that decides who reaches which service, blocklists, countries and port scans, port forwards, and a **router**: one network card to the internet, the others as local networks. Each local network can reach the internet or stay local only, may or may not reach the other local networks, and gets its own DHCP range if you switch it on. A device list shows who is connected, with names of your own and fixed addresses
+* **One card per network**: every network card, WiFi card and network for your machines is a card under **Network & Firewall › Networks**, with its address, zone, router role and who is attached. Make private networks, bridges that put machines straight on your network, or a VLAN from your switch for them
+* **Network & Firewall**: Ignis's own addresses, a firewall in plain words that decides who reaches which service (and through which network card), blocklists, countries and port scans, port forwards, and a **router**: one network card to the internet, the others as local networks. Each local network can reach the internet or stay local only, may or may not reach the other local networks, and gets its own DHCP range if you switch it on. A device list shows who is connected, with names of your own and fixed addresses
 * **Network boot**: Ignis can start the computers on your network over the network, BIOS and UEFI alike: Ignis Recovery, ISOs from Storage, or netboot.xyz's menu. One switch turns it on
 * **HTTPS**: with your own certificate or a free one from Let's Encrypt
 
@@ -69,12 +70,13 @@ Ignis turns a PC or server into a small, dedicated host for virtual machines, co
 * **Users and roles**: admin, operator and viewer accounts, each limited to the machines and pages you choose. Every permission says what it allows, and which of your apps it opens
 * **Two-factor sign-in**: with an authenticator app, recovery codes for emergencies and codes by email. A browser you trust can skip the code for 30 days
 * **Screen lock**: Ignis locks itself after the time you choose, and you unlock it with your password
+* **The bell by permission**: each person is told what they may see, disk warnings those who look after storage, updates those who look after the system
 
 ### 🧩 Apps
 
 Add apps from the **Extensions** tab. Install only the ones you need; each one is updated on its own, apart from Ignis. In the sidebar your apps sit right under the machines, grouped into **Files**, **Media**, **Web & Mail**, **Network**, **Apps**, **Runtimes** and **Misc**, and each group can be folded away. When an app requires another one, the tab tells you and installs it with a click, and apps you have switched on start by themselves when Ignis starts.
 
-Apps that belong together come as one package: **Web & Mail**, **Drive & Shares**, **Backup & Sync**, the **Graphics Runtime**, and **Docker** with App Station. One switch turns the whole package on or off, updates and removes it. If you had one of the parts installed on its own before, it moves into its package with everything it holds.
+Apps that belong together come as one package: **Web & Mail**, **Drive & Shares**, **Backup & Sync**, and **Docker** with 1-Click. One switch turns the whole package on or off, updates and removes it. If you had one of the parts installed on its own before, it moves into its package with everything it holds.
 
 <sub>Each screenshot shows the app's own page, with sample data. Under each app, **Use it for** names what people typically do with it.</sub>
 
@@ -240,7 +242,7 @@ Measures your internet connection with Ookla's servers and keeps a history.
 
 #### 📶 WiFi
 
-Turns a WiFi card into an access point, or connects Ignis to a WiFi network. It has no page of its own: you set it up under **Network & Firewall**.
+Turns a WiFi card into an access point, or connects Ignis to a WiFi network. It has no page of its own: you set it up under **Network & Firewall › Networks**, where your WiFi card shows up like any other network card.
 
 **Use it for:** Ignis as your home router with WiFi; a guest network of its own; a box without a network cable.
 
@@ -254,7 +256,7 @@ Messages, pictures and files between the people who have an account on your Igni
 
 #### 🐳 Docker
 
-Runs containers on the **Containers** page. With **App Station**: self-hosted apps such as Jellyfin, Immich, Nextcloud and Home Assistant in one click.
+Runs containers on the **Containers** page. Its **1-Click** tab sets up self-hosted apps such as Jellyfin, Plex, Immich, Nextcloud and Home Assistant in one click.
 
 **Use it for:** Home Assistant for your smart home; any self-hosted app that comes as a container; compose projects you already have.
 
@@ -278,7 +280,7 @@ Runs language models on your own GPU, beside online services such as OpenAI, Ant
 
 #### 🌍 Web Browser
 
-A browser on Ignis, inside the page, with tabs. Open your router and other devices at home from anywhere, and save downloads straight to a share. Requires the Graphics Runtime.
+A browser on Ignis, inside the page, with tabs. Open your router and other devices at home from anywhere, and save downloads straight to a share. Requires the Display Runtime and the Web Runtime.
 
 **Use it for:** your router's or printer's settings from outside; downloads that go straight onto the NAS.
 
@@ -286,7 +288,7 @@ A browser on Ignis, inside the page, with tabs. Open your router and other devic
 
 #### 🖥️ Remote Desktop
 
-Reach the PCs, servers and machines on your network in the browser over RDP, VNC and SSH, with saved connections and wake-on-LAN. Requires the Graphics Runtime.
+Reach the PCs, servers and machines on your network in the browser over RDP, VNC and SSH, with saved connections and wake-on-LAN. Requires the Display Runtime.
 
 **Use it for:** helping your parents on their PC; your office desktop from a tablet; a server's console without installing anything.
 
@@ -294,7 +296,7 @@ Reach the PCs, servers and machines on your network in the browser over RDP, VNC
 
 #### 🪟 Windows Apps
 
-Runs Windows programs in your browser without a Windows licence. Each set of programs has its own Windows, and sees only the folders and networks you allow. Requires the Graphics Runtime.
+Runs Windows programs in your browser without a Windows licence. Each environment has its own Windows, and sees only the folders and networks you allow. Requires the Display Runtime.
 
 **Use it for:** an old Windows program you still need, from any device; a tool that should only see one folder.
 
@@ -302,11 +304,19 @@ Runs Windows programs in your browser without a Windows licence. Each set of pro
 
 #### 📱 Android Apps
 
-Runs Android apps in your browser, as a whole Android screen or each app in its own window, with Google's apps or without. Requires the Graphics Runtime.
+Runs Android apps in your browser, as a whole Android screen or each app in its own window, with Google's apps or without. Requires the Display Runtime.
 
 **Use it for:** the app of a device that has no web page (a heating system, a camera, a robot vacuum); Android apps on a PC.
 
 <img alt="Android Apps: the installed apps" src="assets/screenshots/apps/android.png" width="100%">
+
+#### 🖥️ Local Desktop
+
+The Ignis desktop you know from the browser, on a monitor plugged into the box itself, with a keyboard and mouse there. It starts by itself when a monitor is plugged in, asks you to sign in every time and locks itself after the idle time you set. Requires the Display Runtime and the Web Runtime.
+
+**Use it for:** a box in the living room or the office that you use right where it stands; checking on Ignis without another computer.
+
+<img alt="Local Desktop: the graphics card, resolution and keyboard layout for the monitor at the box" src="assets/screenshots/apps/localdesktop.png" width="100%">
 
 ### 🧰 Runtimes
 
@@ -314,23 +324,35 @@ What other apps run on. An app that needs one installs it with itself.
 
 #### 🎛️ Media Runtime
 
-One copy of FFmpeg and the media libraries for every app that plays, converts or reads pictures, music and video. Installed by itself with the apps that need it. It has no page of its own.
+One copy of FFmpeg (Jellyfin's, with Quick Sync, VAAPI and NVENC), the graphics drivers and the media libraries for every app that plays, converts or reads pictures, music and video. It also gives Linux machines 3D graphics on your graphics card (VirtIO GPU), and runs the one DLNA server for Video Station, Audio Station and Photos. Its page shows what each graphics card can do for video.
 
-**Use it for:** you do not add it yourself: Photos, Video Station, Audio Station, Live TV, Surveillance, Documents, Web & Mail and the Graphics Runtime bring it.
+**Use it for:** you do not add it yourself: Photos, Video Station, Audio Station, Live TV, Surveillance, Documents, Drive, Web & Mail and the Display Runtime bring it.
 
-#### 🎨 Graphics Runtime
+#### 🎨 Display Runtime
 
-The screen the Web Browser, Windows Apps, Android Apps and Remote Desktop run on (**Display Runtime**), and GPU video conversion and 3D graphics for Linux machines (**Video Compute Runtime**). Installed by itself with the apps that need it.
+The screen the Web Browser, Windows Apps, Android Apps, Remote Desktop and the Local Desktop run on. It was called the Graphics Runtime before. Installed by itself with the apps that need it.
 
-**Use it for:** you rarely add it yourself; it lets the apps above use your graphics card, and gives Linux VMs 3D graphics.
+**Use it for:** you rarely add it yourself; it lets the apps above draw their screens, on your graphics card where there is one.
 
-<p><img alt="Display Runtime: the graphics cards and the running sessions" src="assets/screenshots/apps/display.png" width="49%"> <img alt="Video Compute Runtime: the FFmpeg builds" src="assets/screenshots/apps/vcrt.png" width="49%"></p>
+<p><img alt="Display Runtime: the graphics cards and the running sessions" src="assets/screenshots/apps/display.png" width="49%"> <img alt="Media Runtime: FFmpeg's hardware paths and the graphics cards" src="assets/screenshots/apps/media.png" width="49%"></p>
+
+#### 🌐 Web Runtime
+
+Chromium, shared by the Web Browser and the Local Desktop. It has no page of its own and comes with the apps that need it.
+
+**Use it for:** you do not add it yourself: the Web Browser and the Local Desktop bring it.
 
 #### 🟩 NVIDIA GPU
 
-The NVIDIA driver, so containers can use the GPU. It has no page of its own.
+The NVIDIA driver, so containers, AI, the Display Runtime and 3D in machines can use the card. It has no page of its own.
 
 **Use it for:** Jellyfin or Plex transcoding, AI and other containers on an NVIDIA card.
+
+#### 🟩 NVIDIA GPU Legacy
+
+NVIDIA's driver 580 for older cards the current driver no longer supports: GeForce GTX 750 to GTX 1080 Ti, GT 1030, TITAN X, Xp and V, Quadro M and P. It does everything NVIDIA GPU does; you install one of the two, and **Info › Driver Check** names the right one for your card.
+
+**Use it for:** an older NVIDIA card you already have.
 
 ### ⚙️ Misc
 
@@ -385,23 +407,21 @@ Ignis keeps two things apart: **the system**, which each update replaces as a wh
 | Page | What you do there |
 | :-- | :-- |
 | **Overview** | The whole box at a glance: its hardware, what runs, the latest messages and every app, with Getting started for a new box |
-| **Virtual Machines** | Create, start, stop and edit machines, open their display, take snapshots, clone, import and export |
+| **Virtual Machines** | Create, start, stop and edit machines, open their display, take snapshots, clone, import and export. The gear opens **Passthrough**: graphics cards, PCI and USB devices your machines can use |
 | **LXC** | Linux containers from ready images: start, stop, console, snapshots, backups and clones |
-| **Containers** | Run containers and compose projects, see their logs and usage, update and clean up |
-| **Virtual Networks** | The networks your machines and containers use: private networks, bridges that put them straight on your network, or a VLAN from your switch for them |
-| **Storage** | Disk images, ISOs, uploads, extra volumes and the drives in your box, shown like a file manager, with **Storage Health** and the **Storage Analyzer**: what uses the space. You choose how large an upload may be (4 GB unless you change it) |
-| **Schedules** | Timed start, shutdown, snapshot, backup, container and data check tasks, and the tasks your apps offer: website and mail backups, WordPress updates, downloads only at night, cameras on and off, and more |
-| **Passthrough** | Graphics cards, PCI and USB devices your machines can use |
+| **Containers** | Run containers and compose projects, see their logs and usage, update and clean up, and install apps from **1-Click** |
 | **Monitor** | The host right now, its **History** over time, its **Processes**, and a **Benchmark** of the disks, processor and graphics card |
+| **Storage** | Disk images, ISOs, uploads and extra volumes, shown like a file manager; **Disks** with the drives in your box, new volumes, SSD cache and spin-down; **Health** and the **Analyzer**: what uses the space. You choose how large an upload may be (4 GB unless you change it) |
 | **Users** | Accounts, roles and their permissions, and who sees which machines and pages |
-| **Network & Firewall** | Ignis's own network cards and addresses, VLANs and bonded network cards, the router with its local networks, DHCP and connected devices, and the firewall: access, zones, protection, outgoing traffic, port forwards and what was blocked |
-| **System** | The host's name, time, CPU (governor, turbo and clock limits) and fans, linked hosts, the smart home interface, email, services, updates, a terminal, and **shortlinks**: short addresses of your own, such as `https://<ip>:8443/download`, that open a page straight away |
-| **Extensions** | Install, update, turn on, restart and remove apps, see which apps need each other and what each package includes |
+| **Network & Firewall** | **Overview**: a map of your networks with the firewall's switch. **Networks**: a card for every network card, WiFi card and network of your machines, each with its address, zone, router and DHCP, members and links. **Firewall**: access, protection, outgoing traffic, port forwards and what was blocked. **Network boot** |
+| **System** | The host's name, web ports, certificate and **shortlinks** (short addresses of your own, such as `https://<ip>:8443/download`, that open a page straight away), time, services, sign-in protection, CPU and memory, fans, email, the smart home interface, linked hosts, updates and a terminal |
+| **Schedules** | Timed start, shutdown, snapshot, backup, container and data check tasks, and the tasks your apps offer: website and mail backups, WordPress updates, downloads only at night, cameras on and off, and more. Every other timer of the box is listed too |
+| **Extensions** | Install, update, turn on and off, restart and remove apps, see which apps need each other and what each package includes. The gear switches on the daily automatic update |
 | **Info** | What this host supports, and a report to copy into a bug report |
 
 Every page has a **?** button with help for that page, and a page with settings has a gear button right beside it.
 
-Pick the look you like from the account menu: a light or dark mode, an accent colour, a wallpaper (northern lights, mountains, waves, dunes and more, or a picture of your own) and either the classic layout with a sidebar or a **desktop** where every page opens in a window of its own, with a taskbar. Both layouts share one top bar, and the layout looks the same whether you choose solid or glass boxes. Each group in the sidebar has its own colour, pages show their key numbers at the top, and whatever runs has a coloured edge for its state, with live CPU and memory rings for machines and containers. Your language and a 12- or 24-hour clock are saved with your account. The account menu is also where you restart or shut down Ignis, if your account may. Settings are switches, and a short note at the bottom of the screen confirms what you saved. The address bar shows just Ignis's address, whatever page you are on.
+Pick the look you like from the account menu: a design (Ignis Light, Ignis Dark, which a new browser starts with, or a wallpaper such as northern lights, mountains, waves or dunes, each with the light or dark look it suits, or a picture of your own), an accent colour, and either the classic layout with a sidebar or a **desktop** where every page opens in a window of its own, with a taskbar. Both layouts share one top bar, and the layout looks the same whether you choose solid or glass boxes. Each group in the sidebar has its own colour, pages show their key numbers at the top, and whatever runs has a coloured edge for its state, with live CPU and memory rings for machines and containers. Language and clock are **Automatic** unless you pick them: the language of the country your time zone is in, and its 12- or 24-hour clock. Your choice and your desktop's icons and wallpaper are saved with your account, so every browser shows the same. The account menu is also where you restart or shut down Ignis, if your account may. Settings are switches, and a short note at the bottom of the screen confirms what you saved. The address bar shows just Ignis's address, whatever page you are on.
 
 ### 📸 A look inside
 
@@ -416,7 +436,7 @@ Pick the look you like from the account menu: a light or dark mode, an accent co
   </tr>
   <tr>
     <td width="50%"><img alt="Extensions: apps to download and the ones installed" src="assets/screenshots/extensions.png"><br><sub><b>Extensions</b>: install the apps you want, each updated on its own</sub></td>
-    <td width="50%"><img alt="Network &amp; Firewall on its Access tab: the ports always open and the ones opened for apps" src="assets/screenshots/network-firewall.png"><br><sub><b>Network &amp; Firewall</b>: addresses, router, DHCP and the firewall in one place; your apps grouped in the sidebar</sub></td>
+    <td width="50%"><img alt="Network &amp; Firewall on its Networks tab: a card for each network card and each network of the machines" src="assets/screenshots/network-firewall.png"><br><sub><b>Network &amp; Firewall</b>: one card per network, with its address, zone, router and who is on it</sub></td>
   </tr>
   <tr>
     <td colspan="2"><img alt="The desktop layout: Virtual Machines, Monitor and Containers in windows of their own" src="assets/screenshots/desktop.png"><br><sub><b>Desktop</b>: every page in a window of its own, with a taskbar and your wallpaper</sub></td>
@@ -465,9 +485,9 @@ With several disks, every disk can start Ignis, so the machine still boots if on
 
 ## ⬆️ Updates
 
-Ignis checks for new releases by itself and tells you through the bell at the top. You install them under **System → Update**: **Download and stage** fetches the new version and checks it, and your machines keep running meanwhile. **Apply** asks once more and restarts into the new version; the page waits for Ignis to come back and then reloads by itself.
+Ignis checks for new releases by itself and tells you through the bell at the top. You install them under **System › Update**: **Download and stage** fetches the new version and checks it, and your machines keep running meanwhile. **Apply and reboot** asks once more and restarts into the new version; the page waits for Ignis to come back and then reloads by itself.
 
-Apps are updated on their own, on the **Extensions** tab.
+Apps are updated on their own, on the **Extensions** page. Its gear can update them every day by itself, and right after a system update.
 
 Your settings, passwords and certificates are kept. Machines, disk images, containers, networks, users and app data are never touched by an update.
 

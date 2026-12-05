@@ -31,7 +31,7 @@ Websites need ports 80 and 443. An Ignis installed since November 2026 already h
 
 ### The tabs
 
-- **Websites**: each website is a box with its buttons: **Open site**, **Files**, **Databases** and **PHP settings**, **Request certificate** or **Renew certificate**, **Logs**, **Back up now**, **Add subdomain**, **Edit**, **Turn off** and **Delete**. A WordPress website also has **WordPress dashboard** and **Update WordPress**. **Scheduled tasks** on a website runs a command or fetches an address on a schedule.
+- **Websites**: each website is a box with its buttons: **Open site**, **Files**, **Databases** and **PHP settings**, **Request certificate** or **Renew certificate**, **Logs**, **Back up now**, **Add subdomain**, **Edit**, **Turn off** and **Delete**. A WordPress website also has **WordPress dashboard** and **Update WordPress**. **Scheduled tasks** on a website runs a command or fetches an address on a schedule. Below the websites, **Containers under a path** lists the containers the **Containers** page serves under a path of your box's address; **Open Containers** goes there to change them.
 - **Databases**: MariaDB databases and users. **Create** makes a database and a user of the same name; the password is shown only once. Each database has **Browse**, **Export and import**, **New password** and **Delete**. **Install phpMyAdmin** adds phpMyAdmin as a website of its own.
 - **PHP**: the three included PHP versions, the **Default PHP version** and limits for every PHP website. Each website can choose its own version under **Edit**.
 - **Web server**: compression, HTTP/2 and timeouts.
@@ -44,7 +44,7 @@ The settings behind the gear hold the **Webspace root** (where websites and data
 ### Kinds of websites
 
 - **Static pages** and **PHP**: the website's folder is Web Station's own folder or a folder in a network share, so you can edit the files from your computer or in Drive. Each PHP website runs on its own account and can open only its own files.
-- **Reverse proxy**: passes a domain on to a container, a virtual machine or another device, for example **Forward to** `http://192.168.1.20:8123` for Home Assistant, with HTTPS in front.
+- **Reverse proxy**: passes a domain on to a container, a virtual machine or another device, for example **Forward to** `http://192.168.1.20:8123` for Home Assistant, with HTTPS in front. This is also the way to give a container a web address of its own name.
 - **Python** and **Node.js** apps: switch them on in the settings first. Web Station starts your app, restarts it if it stops, and puts HTTPS in front of it.
 
 ### DNS server
@@ -53,7 +53,7 @@ The settings behind the gear hold the **Webspace root** (where websites and data
 
 On the **DNS** tab, tick **Run the DNS server for this appliance's domains** and choose the network cards under **Answers on**. The server answers only for your own domains and resolves nothing else. Zones for your websites' and mail domains are made by themselves and kept up to date; **Edit** on a zone shows what to give your domain registrar and lets you add records of your own. A zone matters only once your registrar names this server as the domain's name server.
 
-Web Station's DNS server and [AdGuard Home](adguard.md) can run side by side, each on its own network card: for example the DNS server on the card that faces the internet, and AdGuard Home on your home network's. **Give to Web Station DNS** hands a card over from AdGuard Home.
+Web Station's DNS server and [AdGuard Home](adguard.md) can run side by side, each on its own network card: for example the DNS server on the card that faces the internet, and AdGuard Home on your home network's. **Give to Web Station DNS** hands a card over from AdGuard Home. The DNS server's network cards are chosen here, not with the adapter chips under **Network & Firewall**.
 
 ## Mail Server
 
@@ -121,6 +121,7 @@ Each part's page has its own **?** button that explains every part in more detai
 - Turn on HSTS only once HTTPS works for every name: browsers then refuse plain HTTP to that website for a year.
 - Mail sent from here lands in spam elsewhere? Set every record marked ✗ in the domain's DNS check, especially SPF, DKIM, DMARC and the PTR. The PTR is set by your internet provider, not in your domain's DNS.
 - Databases are reachable only from the websites on the box (host `localhost`), never over the network.
+- Settings views keep your changes until you press **Save** or **Discard** in the bar at the bottom; switches and buttons act at once.
 - The firewall opens 80 and 443 while websites are served, the mail ports while Mail Server runs, and port 53 only on the network cards the DNS server answers on. Repeated wrong passwords at mail logins, WordPress logins and password-protected websites can get an address banned.
 - Webmail signs users out after 30 minutes without use, and allows three sign-in attempts a minute.
 - On the **Schedules** page, the package offers **Dump the databases**, **Back up a website** (its files and databases as one `.tar.gz` into a folder you choose), **Update WordPress** and **Back up the mailboxes**. **Back up now** on a website does the same at once.

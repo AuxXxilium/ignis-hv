@@ -1,15 +1,46 @@
 # 🌐 Network
 
-Two pages are about networks:
+Everything about networks is on one page: **Network & Firewall**, in the **Host** group of the sidebar. It has four tabs:
 
-* **Virtual Networks** (in the **Virtual** group): the networks your machines and LXC containers are on
-* **Network & Firewall** (in the **Host** group): Ignis's own addresses, the router with its DHCP and connected devices, network boot, and the firewall
+| Tab | What it is for |
+| :-- | :-- |
+| **Overview** | A map of the internet, Ignis and your networks with their devices, and the firewall's switch |
+| **Networks** | A card for every network card, WiFi card and network of your machines, each with all its settings |
+| **Firewall** | Who may reach Ignis, and what it turns away: **Access**, **Protection**, **Outgoing**, **Port forwards** and **Blocked** |
+| **Network boot** | Computers on your network can start from Ignis |
 
-## Virtual networks
+The router and the firewall have help of their own, behind the **?** of their tabs.
 
-<img alt="Virtual Networks: a bridge to the home network, a private network with internet, and a VLAN" src="../assets/guide/virtual-networks.png" width="100%">
+## Overview
 
-There are three kinds of network:
+<img alt="Network &amp; Firewall › Overview: the internet, Ignis and the local networks with their devices on a map" src="../assets/guide/network-overview.png" width="100%">
+
+The **Overview** draws your network: the internet, Ignis with its firewall, and every network as a card with its address range, DHCP and the devices on it. **List** shows the same as a list. A click on a network opens its settings under **Networks**; a right-click (or **⋯**) opens a quick menu, for example to give a device a name or always the same address.
+
+**Firewall on**, at the top of the Overview, switches the firewall on or off.
+
+## Networks: one card per network
+
+<img alt="Network &amp; Firewall › Networks: a card for each network card, with the bridged network of the machines inside it" src="../assets/guide/network-networks.png" width="100%">
+
+**Networks** shows every network card (adapter), WiFi card and network for your machines as a card: its kind, its address, its zone (while the firewall is on), whether the router uses it, and who is attached: virtual machines, LXC containers and Docker networks. **this browser** marks the card your browser reaches Ignis through. A network for your machines that is bridged to a network card, or a VLAN on it, is shown inside that card; a click on it opens it.
+
+**Edit**, or a click on a card, opens its settings in one place, in sections shown only where they apply:
+
+| Section | What you set there |
+| :-- | :-- |
+| **Address** | DHCP, a fixed address or IPv4 off, IPv6 (while it is on) and the default route |
+| **Zone** | **Home** or **Internet**, while the firewall is on |
+| **Router & DHCP** | Ignis as the router: the connection to the internet, or a local network with its DHCP range and its devices |
+| **Members** | The machines and containers on it. A machine or container joins a network in its own settings |
+| **Links** | Filtered traffic between this network card and another one, while the firewall is on |
+| **WiFi** | For a WiFi card, with the [WiFi](apps/wifi.md) app: the WiFis it serves, or the one it joins |
+
+The **gear** on Networks holds what belongs to no single network: the DNS servers, IPv6, VLANs and bonds, and the WiFi country.
+
+### Networks for your machines
+
+**+** (**New network**) makes a network for your machines and containers. There are three kinds:
 
 | Kind | What the machines get |
 | :-- | :-- |
@@ -17,83 +48,82 @@ There are three kinds of network:
 | **Isolated** | A private network behind Ignis. Machines on it reach each other and Ignis; with **NAT** switched on they also reach the internet through Ignis, but nothing from outside reaches them |
 | **VLAN** | One tagged VLAN from your switch, on a bridge of its own: every machine on it is in that VLAN |
 
-With no network yet, the page offers four starting points: **Bridge to your LAN**, **Private network with internet**, **Isolated network** and **VLAN**. Afterwards **+** (**New network**) in the page header makes another.
+The starting points are **Bridge to your LAN**, **Private network with internet**, **Isolated network** and **VLAN**. **Remove** in a network's settings deletes it once no running machine is attached.
 
-Each network is a card with its kind, its **Uplink** (the network card it is bridged to), its addresses, and the machines and containers on it under **Used by**. **Remove** deletes a network once no running machine is attached.
-
-Below the networks, **Host interfaces** shows each network card of the host: whether it has a link, its speed, its address, and which networks it carries. **this browser** marks the card your browser reaches Ignis through.
-
-* **Without any network**: a machine's adapter left on **NAT** needs no virtual network at all. The machine reaches out to the internet; nothing reaches in. This is the simplest choice for a test machine
-* **Bridging the card Ignis itself is on** moves Ignis's address onto the new bridge. Ignis is briefly unreachable while that happens, and the old settings come back if it fails. A spare network card avoids that, and is offered first when there is one
+* **Without any network**: a machine's adapter left on **NAT** needs no network at all. The machine reaches out to the internet; nothing reaches in. This is the simplest choice for a test machine
+* **Bridging the card Ignis itself is on** moves Ignis's address onto the new bridge. Ignis is briefly unreachable while that happens, and the old settings come back if it fails. A spare network card avoids that, and is offered first when there is one. A bridged network keeps renewing its address with your router
+* **A network card in a bridged network keeps its settings**: firewall rules, opened ports, DHCP, network boot and the apps that serve on it carry on, on the bridge
 * **VLANs for single machines**: instead of a VLAN network, a machine's adapter can have its own **VLAN** in the machine editor, or **Trunk VLANs** for a router or firewall machine. The switch port then has to carry those VLANs tagged
-* An isolated network has no DHCP server of its own, apart from NAT. Give its machines fixed addresses, or use the router of Network & Firewall (below)
+* An isolated network has no DHCP server of its own, apart from NAT. Give its machines fixed addresses, or make it a local network of the router (below)
 
-## Network & Firewall
+### Ignis's own addresses
 
-<img alt="Network &amp; Firewall on its Adapters tab: a fixed address on one card, DHCP on the other" src="../assets/guide/network-adapters.png" width="100%">
-
-**Network & Firewall** has these tabs:
-
-| Tab | What it is for |
-| :-- | :-- |
-| **Overview** | A map of the internet, Ignis and your networks with their devices. Click one for its details |
-| **Adapters** | Ignis's own addresses: IPv4 and IPv6 for each network card, VLANs and bonds |
-| **WiFi** | Only with the [WiFi](apps/wifi.md) app: access points and joining a WiFi |
-| **Router** | Ignis as the router of your local networks, with DHCP and the device list |
-| **Access**, **Zones**, **Protection**, **Outgoing**, **Forwarding**, **Blocked** | The firewall |
-| **Network boot** | Computers on your network can start from Ignis |
-
-The router and the firewall have help of their own, behind the **?** of their tabs.
-
-### Ignis's own addresses (Adapters)
-
-Each network card has a row: **DHCP**, a fixed address, or IPv4 off, and its IPv6 setting while IPv6 is on. One card carries the default route. Below are the DNS servers.
+**Address** in a network card's settings gives it **DHCP**, a fixed address, or IPv4 off, and its IPv6 setting while IPv6 is on. One card carries the default route.
 
 A change to the card your browser uses, or to the default route, has to be confirmed with **Keep these settings** within 90 seconds. If your browser cannot reach Ignis anymore and you cannot confirm it, the previous settings come back by themselves.
+
+Behind the gear on **Networks**:
 
 * **VLAN**: a tagged network on top of a card, so Ignis itself sits on that VLAN. The switch port has to carry the tag
 * **Bond**: two or more cards grouped, so Ignis stays reachable when one loses its cable. The first card is the primary one. The card your browser uses cannot join a bond: build the bond from the spare cards, then move the address to it
 
 ### IPv6
 
-IPv6 is **off** until you switch it on, with **Turn IPv6 on** in its card. Then each card takes its IPv6 address from your router (SLAAC, and DHCPv6 when the router asks for it), from DHCPv6 only, or a fixed one you enter, and the web interface and the apps answer on IPv6 as well.
+IPv6 is **off** until you switch it on, behind the gear on **Networks**. Then each card takes its IPv6 address from your router (SLAAC, and DHCPv6 when the router asks for it), from DHCPv6 only, or a fixed one you enter, and the web interface and the apps answer on IPv6 as well.
 
-Machines on a bridged or VLAN network pass IPv6 between themselves and your home network either way. An isolated network can be given IPv6 of its own with **Turn IPv6 on** on its card.
+Machines on a bridged or VLAN network pass IPv6 between themselves and your home network either way. An isolated network can be given IPv6 of its own in its settings.
 
 ### Router and DHCP
 
-Ignis can be the router of your home or office: one network card to the internet, the others as local networks. Switch on **Use this appliance as the router of its local networks** on the **Router** tab.
+Ignis can be the router of your home or office: one network card to the internet, the others as local networks. Open a network's **Router & DHCP** and switch on **Use this appliance as the router of its local networks** (the same switch in every network).
 
-* **Adapter to the internet** gets its address from your provider by DHCP, and is closed from the outside except for your port forwards
+* **This network is the router's connection to the internet** makes that card the **adapter to the internet**. It gets its address from your provider by DHCP, and is closed from the outside except for your port forwards, while the firewall is on
 * Every other card can be a **Local network** with the **Address of this appliance** on it (for example `192.168.10.1/24`) and, with **DHCP server** on, a range of addresses for its devices (**DHCP: first address**, **DHCP: last address**). The DHCP server is off until you switch it on
 * **Internet** lets a network's devices out to the internet. **May reach** lets them open connections to another local network. A network with neither is on its own, which suits cameras and smart-home devices
-* **Devices** lists every device on the local networks. Give one a **name** of your own, and **Always the same address** to keep its address fixed
+* **Devices** lists every device on the network. Give one a **name** of your own, and **Always the same address** to keep its address fixed
 
 The [AdGuard Home](apps/adguard.md) app can answer the DNS of your local networks and filter ads for them.
 
-### The firewall
+## The firewall
 
-The firewall decides which services of Ignis can be reached, and from where. It is **off on a new installation**: switch it on with **Firewall on** at the top of its tabs once you have looked at the rules.
+The firewall decides which services of Ignis can be reached, and from where. It is **off on a new installation**: switch it on with **Firewall on** on the **Overview** once you have looked at the settings. While it is off, the **Firewall** tab says so in one line.
 
-* **Access**: what is always open on home adapters, which addresses may reach Ignis at all, every service that listens on Ignis with whether it is reachable, and your own **Rules** (checked from the top; the first that matches decides). **Add a rule…** offers ready rules such as SMB, DNS or a web server
-* **Zones**: each network card is **Home** (the default) or **Internet**. On an Internet card everything is closed unless you open it; **From the internet** decides what is
-* **Protection**: blocklists (Spamhaus DROP and FireHOL level 1), whole countries, and blocking addresses that scan for open ports
+### Access, in plain words
+
+<img alt="Firewall › Access: who may reach this appliance, and each app or service with Home network, Internet, Everywhere or Off" src="../assets/guide/firewall-access.png" width="100%">
+
+**Access** opens on the plain view:
+
+* **Who may reach this appliance**: **My networks** (every network a service is open on), **Only my home network** (the network this browser is in) or **Only these addresses…** (the addresses or networks you type, such as `192.168.1.0/24`; your own has to be among them)
+* **Apps and services**: each app or service by its name, with **Home network**, **Internet** (only the network cards facing the internet), **Everywhere** or **Off**. The web interface can neither be switched off nor limited to the internet
+
+The **gear** opens the **Advanced settings**: every port, the rules, ping and trust. There you find:
+
+* **Listening on this appliance**: every service with a **chip for each network card**. A lit chip means the service can be reached through that card (amber for a card facing the internet). Click a chip to switch it, for example SMB only on the card of your home network and not on the one for guests or cameras. SMB is then also only announced in the Windows and Mac network where it can be reached. The card your browser comes through cannot be switched off for the web interface
+* **Always allowed**: addresses that are never blocked, also not by the protection against wrong passwords
+* **Rules**, checked from the top; the first that matches decides. **Add a rule…** offers ready rules such as SMB, DNS or a web server
+
+Changes wait in one bar at the bottom of the page; **Save and apply** saves them all together. On home network cards the web interface, SSH (while it is on) and the consoles in the browser always stay open, so no rule can lock you out of the interface from your home network.
+
+### The other firewall tabs
+
+* **Protection**: blocklists (Spamhaus DROP and FireHOL level 1), whole countries, blocking addresses that scan for open ports with the firewall's log beside them, and **Unusual traffic**, which learns what is normal on your network and tells you what is not. With the [AI](apps/ai.md) app installed, **Explain** describes a finding in plain words; the page offers the small model made for it (about 3 GB, no graphics card needed)
 * **Outgoing**: what Ignis itself, and the networks of your machines and containers, may reach
-* **Forwarding**: traffic between two network cards, and **port forwards** from the internet to a device or machine
+* **Port forwards**: connections from the internet sent on to a device or machine behind Ignis (**Add a port forward**)
 * **Blocked**: what was turned away, and the addresses blocked right now
 
-Each tab has **Save and apply**; it saves all tabs together. On home adapters the web interface, SSH (while it is on) and the consoles in the browser always stay open, so no rule can lock you out of the interface from your home network.
+Each network card's **Zone** (**Home**, the default, or **Internet**) and its **Links** to other cards are in that card's settings under **Networks**.
 
 > [!NOTE]
 > Machines on a bridged network sit on your home network directly; the firewall of Ignis does not filter them. Give them their own firewall.
 
-Repeated wrong passwords are handled apart from the firewall, under **System › Protection** (see [System](system.md#protection)).
+Repeated wrong passwords are handled apart from the firewall, under **System › Sign-in protection** (see [System](system.md#sign-in-protection)).
 
-### Network boot
+## Network boot
 
 **Network boot** lets the computers on the networks you tick start from Ignis instead of their own disk: choose the network card in the computer's boot menu (often F12, F11 or F8). Ignis then offers **Ignis Recovery** (to bring a computer back from its backup in [Backup & Sync](apps/backup-sync.md)), the ISO images you pick from Storage, and **netboot.xyz** with installers and tools from the internet.
 
-On a network where your router hands out the addresses, Ignis only answers computers that ask to start from the network. Network boot works through the firewall's DHCP service, so the firewall has to be on. Most Linux live ISOs start this way; Windows installers usually do not (use a USB stick for those). Secure Boot has to be off on the computer.
+On a network where your router hands out the addresses, Ignis only answers computers that ask to start from the network. Network boot works whether the firewall is on or off. Most Linux live ISOs start this way; Windows installers usually do not (use a USB stick for those). Secure Boot has to be off on the computer.
 
 ## Passthrough of network cards
 

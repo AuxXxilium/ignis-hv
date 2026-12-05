@@ -12,8 +12,8 @@ It works better with the Mail Server from [Web & Mail](web-mail.md): mailboxes c
 
 ## First steps
 
-1. Open **Calendar & Contacts** in the sidebar and click the gear button beside the **?**.
-2. Under **App passwords**, type a name such as `Phone` and press **Create**. The password is shown only once: type it into the device straight away.
+1. Make an app password for the device in your profile: your name at the top right › **My profile**, a name such as `Phone`, and its switch for **Calendar & Contacts** on. The password is shown only once: type it into the device straight away. See [Users](../users.md) for app passwords.
+2. Open **Calendar & Contacts** in the sidebar and click the gear button beside the **?**.
 3. Set up the device with the **Server** address and **User name** shown under **Connect your devices** (see below).
 
 Your first calendar and address book (**Calendar** and **Contacts**) are made when you first sign in from a device. Under **Your calendars and address books** you can add more with **New calendar** and **New address book**.
@@ -43,7 +43,7 @@ The contacts of all your address books, with a letter index and a search for nam
 ### Settings (behind the gear)
 
 - **Connect your devices**: the **Server** address and your **User name**, each with **Copy**, and steps for iPhone, iPad and Mac, Android, Thunderbird and Outlook on Windows.
-- **App passwords**: one per device. **Revoke** stops only that device.
+- **Open your profile**: your app passwords, one per device, live in your profile. Revoking one there stops only that device.
 - **Google account**: keeping in step with Google (see below).
 - **Your calendars and address books**: **Rename**, **Delete**, **Import** and **Export** for each.
 
@@ -51,7 +51,7 @@ The **?** button on the page explains every part in more detail.
 
 ## Connecting devices and apps
 
-The server address is your box's address with `/dav/`, for example `https://192.168.1.10:8443/dav/`. Most apps also find the calendars from the box's address alone. Sign in with your Ignis user name (for example `alex`) and an app password, never your own password.
+The server address is your box's address with `/dav/`, for example `https://192.168.1.10:8443/dav/`. Most apps also find the calendars from the box's address alone. Sign in with your Ignis user name (for example `alex`) and an app password. Your profile says whether calendar apps may also use your own Ignis password.
 
 - **iPhone, iPad and Mac:** Settings › Calendar › Accounts › Add Account › Other › **Add CalDAV Account**, with the server address, your user name and an app password. Do the same with **Add CardDAV Account** for the contacts.
 - **Android:** install DAVx⁵ (from F-Droid or Google Play), add an account with **Log in with URL and user name**, and choose the calendars and address books to sync.
@@ -69,7 +69,7 @@ After that it syncs every 15 minutes. **Sync now** runs at once, and **Disconnec
 ## Good to know
 
 - No extra port is opened: devices reach Calendar & Contacts on the same ports as the Ignis interface, with its certificate.
-- Calendar apps cannot answer a second sign-in step, which is why they always use an app password. An app password opens your calendars and contacts and nothing else.
+- Calendar apps cannot answer a second sign-in step, which is why they use an app password. An app password made for Calendar & Contacts opens your calendars and contacts and only what else you switch on for it. App passwords made on this page before moved to your profile and keep working.
 - When the same entry changed on both Ignis and Google, the later change is kept.
 - Times are shown in your browser's time zone.
 - Updates and uninstalling keep calendars, contacts, app passwords and Google sign-ins.

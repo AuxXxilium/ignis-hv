@@ -11,7 +11,7 @@ Both share the host's kernel instead of emulating a computer, so they are much l
 
 ### Installing Docker
 
-Docker is an app. Install **Docker** on the **Extensions** page (in the **Apps** group); it starts by itself, and the **Containers** page appears in the sidebar. The package includes **App Station**, a catalogue of popular self-hosted apps (Jellyfin, Immich, Nextcloud, Home Assistant and many more) that sets one up in one click. See [Docker](apps/docker.md).
+Docker is an app. Install **Docker** on the **Extensions** page (in the **Apps** group); it starts by itself, and the **Containers** page appears in the sidebar. It comes with **1-Click**, a tab of the Containers page with popular self-hosted apps (Jellyfin, Plex, Immich, Nextcloud, Home Assistant and many more) that sets one up in one click. See [Docker](apps/docker.md).
 
 Disabling Docker stops it and leaves everything in place: images, containers, volumes and compose projects are all back when you enable it again.
 
@@ -21,8 +21,9 @@ The page has these tabs:
 
 | Tab | What is there |
 | :-- | :-- |
-| **Containers** | Every container with its state, image, ports and buttons: **Logs**, start or stop, and a menu with **Details**, **Update**, **Run a command…**, **Serve under a path…** and removing it |
+| **Containers** | Every container with its state, image, ports and buttons: **Logs**, start or stop, and a menu with **Details**, **Update**, **Run a command…**, **Serve under a path…** and removing it. The containers of a compose project are grouped under it, with **Up**, **Down** and **Logs** for the whole project |
 | **Compose** | Compose projects: **Up**, **Down**, **Update**, **Pull only**, **Logs**, and the compose file to edit |
+| **1-Click** | Popular self-hosted apps to install in one click (see below) |
 | **Images** | The images on Ignis, and **Pull** for new ones, with a search on Docker Hub and the list of a repository's versions |
 | **Volumes** | Docker's named volumes and which containers use them; **Measure sizes** finds out what each holds |
 | **Networks** | Docker's own networks between containers |
@@ -34,7 +35,7 @@ The **gear** holds the **Image store** (where Docker keeps its images, which you
 
 **+** (**New container**) on the Containers card makes one container without a compose file: an image, a name, its ports, folders and volumes, its environment, and under **Advanced** its network, limits, command, devices and permissions. **Fill in from a docker run command or a compose file** reads the command an app's instructions give you into the form, and lists anything it could not carry over.
 
-The image has to be on Ignis first: **Pull** beside it fetches it. A folder you give a container has to be inside a storage volume, at least one level down.
+An image that is not on Ignis yet is pulled when you press **Create**, and the container is made once it is there. **Pull** beside the image fetches it (or a newer one under the same tag) without creating anything. A folder you give a container has to be inside a storage volume, at least one level down.
 
 ### Compose projects
 
@@ -43,6 +44,12 @@ A compose project is a folder with a compose file: an app and its database, for 
 * **New project** makes one, and **Up** brings it up the first time
 * Editing the compose file does not restart anything: press **Up** afterwards. A file that does not parse is not saved, so a typo cannot take a running service down
 * **Down** removes the project's containers (its data in volumes stays); **Up** makes them again
+
+### 1-Click apps
+
+<img alt="Containers › 1-Click: popular self-hosted apps to install, grouped by what they are for" src="../assets/guide/containers-1click.png" width="100%">
+
+**1-Click** (it was the App Station page before) lists popular self-hosted apps such as Jellyfin, Plex, Immich, Nextcloud, Paperless and Home Assistant. **Browse** shows the catalogue, with a search and groups such as Media, Photos and Home; **Install** sets one up, and **Options**, where an app has them, chooses its ports and folders first. **Installed** lists the apps you have, with **Open**, **Start**, **Stop** and **Remove**. What an app installs shows up as containers and compose projects on the other tabs, like anything else. Old links and bookmarks to App Station open this tab.
 
 ### Updating
 
@@ -62,7 +69,7 @@ Removing a container or deleting a project leaves its volumes and folders where 
 
 * Only accounts with the permission for extensions and containers may start, stop or change containers; others see what runs
 * Environment variables that look like secrets (passwords, tokens, keys) are hidden in **Details**
-* **Serve under a path…** makes a container reachable under your Ignis address, such as `https://192.168.1.10:8443/app/`. An app that does not know about its path is better reached on its own port
+* **Serve under a path…** makes a container reachable under your Ignis address, such as `https://192.168.1.10:8443/app/`. An app that does not know about its path is better reached on its own port. With [Web & Mail](apps/web-mail.md) installed, **Web Station** lists these paths beside your websites, and can also give a container a website of its own
 * After a restart of Ignis, containers set to restart come back by themselves; one you stopped yourself stays stopped
 * The firewall treats Docker's ports like any other service; see [Network](network.md)
 
@@ -76,6 +83,8 @@ An LXC container is a whole Linux system (its own init, services, users and netw
 
 1. **Images** in the page header lists what the official LXC image server offers: Debian, Ubuntu, Alpine, Fedora, Arch and many more, in a **default** and a **cloud** variant (cloud has cloud-init). **Download** fetches one, and it is checked before it is kept. **Own image** uploads a root filesystem archive of your own
 2. **+** (**New container**) makes a container from a downloaded image: its name, the image, the volume for its files, its resources, networks and shares
+
+Each container is a card like a machine's: its state, what it has, and its buttons.
 
 ### Unprivileged or privileged
 

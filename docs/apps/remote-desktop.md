@@ -6,7 +6,7 @@ Reach the PCs, servers and virtual machines on your network in the browser, over
 
 ## Installing
 
-Install **Remote Desktop** from the [Extensions](../apps.md) page. It requires the [Graphics Runtime](graphics-runtime.md), the screen the connections run on; the Extensions page installs it with Remote Desktop.
+Install **Remote Desktop** from the [Extensions](../apps.md) page. It requires the [Display Runtime](display-runtime.md), the screen the connections run on; the Extensions page installs it with Remote Desktop.
 
 To use Remote Desktop, an account needs the **Graphical console** permission (see [Users](../users.md)).
 
@@ -14,7 +14,7 @@ To use Remote Desktop, an account needs the **Graphical console** permission (se
 
 1. Open **Remote Desktop** in the sidebar, under **Apps**.
 2. Press **New connection**.
-3. Give it a **Name** (for example "Office PC"), pick the **Protocol** (**RDP**, **VNC** or **SSH**) and type the **Address**, for example `192.168.1.20`. Leave **Port** empty for the usual one: 3389 for RDP, 5900 for VNC, 22 for SSH.
+3. Give it a **Name** (for example "Office PC"), pick the **Protocol** (**RDP**, **VNC** or **SSH**) and type the **Address**, for example `192.168.1.20` or the computer's name. Leave **Port** empty for the usual one: 3389 for RDP, 5900 for VNC, 22 for SSH.
 4. Fill in the **User name** (for example `alex`) and, for RDP, the **Domain** if the PC has one.
 5. Choose how the **Password** is handled, then **Save**.
 6. Press **Connect** on the connection's card.
@@ -61,14 +61,14 @@ The **?** on the page has the full help.
 - **Wake-on-LAN**: enter the computer's MAC address in the connection, and a **Wake** button appears. It sends a wake-up packet on every network of your Ignis box, so a PC that is off can be started before you connect. Wake-on-LAN must be switched on in that PC's firmware (BIOS/UEFI), and the PC can take a minute to start.
 - **Your Ignis machines** need no connection here: their console is on the [Virtual Machines](../machines.md) page.
 
-The remote computer is reached from your Ignis box, not from your browser. So when you are away and signed in to Ignis, you can still reach the "Office PC" at home. The screen comes to your browser on its own port (6176 unless you change it); for use from outside your home network, see [Graphics Runtime](graphics-runtime.md).
+The remote computer is reached from your Ignis box, not from your browser. So when you are away and signed in to Ignis, you can still reach the "Office PC" at home. The screen comes to your browser on its own port (6176 unless you change it); for use from outside your home network, see [Display Runtime](display-runtime.md).
 
 ## Good to know
 
 - A connection that nobody has watched for the idle time ends by itself. So does one whose program ends, for example when you sign out of Windows.
-- A connection can only reach its own computer and port, nothing else on your network.
+- A connection can only reach its own computer and port, nothing else on your network (also over IPv6).
 - Opening the same connection again in a second tab takes over your earlier one.
-- If the page says Remote Desktop runs on the Graphics Runtime, install or start the Graphics Runtime on the Extensions page.
+- If the page says Remote Desktop runs on the Display Runtime, install or start the Display Runtime on the Extensions page.
 - Saved passwords and keys are stored encrypted. Your connections and the app's settings stay when you uninstall the app.
 
 [All apps](README.md) · [Extensions page](../apps.md)

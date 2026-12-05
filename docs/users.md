@@ -28,7 +28,7 @@ The editor has, from top to bottom:
 
 ### Roles
 
-A role is a preset that fills in the permissions; you can change any of them afterwards. The **Roles** tab of the Users page says what each one holds.
+A role is a preset that fills in the permissions; you can change any of them afterwards. A line under the role picker in the editor says what each one holds, and the **?** of the Users page explains them in full.
 
 | Role | Meant for |
 | :-- | :-- |
@@ -59,8 +59,8 @@ Every permission says what it allows, and under it which of your apps it opens. 
 | Permission | Allows |
 | :-- | :-- |
 | **Storage, disks and RAID** | The Storage page: volumes, disk images, ISOs |
-| **Networks, the host's name, addresses and time** | Virtual networks, and Ignis's own name, addresses and clock |
-| **Device passthrough, and the CPU page** | Passthrough, and the processor settings under System |
+| **Networks, the host's name, addresses and time** | **Network & Firewall › Networks**, and Ignis's own name, addresses and clock |
+| **Device passthrough, and the CPU page** | **Passthrough** (the gear on Virtual Machines), and **System › CPU & memory** |
 | **Extensions, and Docker's containers** | Installing and managing apps, and the Containers page |
 | **Schedules** | The Schedules page |
 | **System: updates, email, API, protection, restart and shut down** | The System pages |
@@ -69,6 +69,8 @@ Every permission says what it allows, and under it which of your apps it opens. 
 | **Manage accounts** | The Users page |
 | **Network boot** | Offering Ignis Recovery and boot images to computers on the network |
 | **FTP, FTPS and SFTP** | Signing in over FTP, FTPS and SFTP to the shares the account may use |
+
+The permissions also decide what the bell tells an account: disk and storage warnings go to accounts with the storage permission, the firewall's self-check to network, scheduled tasks to schedules, extensions to extensions, updates, certificates and the rest of the hardware to system, and what an app reports to those who can open that app.
 
 Every action on Ignis checks these permissions itself, whatever the browser shows.
 
@@ -80,7 +82,7 @@ You can set the same thing from the other side, on a machine's **Access** tab in
 
 ### Which pages each account sees
 
-**Tabs** at the end of the editor hides pages from an account, to keep its sidebar tidy. It is not security: hiding a page does not take away the permission. Use the permissions for that. **Virtual Machines** and **Info** cannot be hidden.
+**Tabs** at the end of the editor hides pages from an account, to keep its sidebar tidy, also single parts such as **System › Terminal** or **Virtual Machines › Passthrough**. It is not security: hiding a page does not take away the permission. Use the permissions for that. **Virtual Machines** and **Info** cannot be hidden.
 
 ### What Ignis refuses
 
@@ -110,7 +112,7 @@ With two-factor sign-in, Ignis asks for a code from an app on your phone after t
 4. Keep the **eight recovery codes** somewhere safe. Each signs you in once without the app
 
 * **Don't ask again on this device for 30 days**, ticked at the code step, skips the code in a browser you trust. **Trusted devices** in the same dialog lists those browsers and forgets them. A new password, new recovery codes or turning two-factor off forgets them all
-* **Code by email**: with email set up (**System › Email & notifications**) and an email address in **My profile**, you can also accept a code sent by email
+* **Code by email**: with email set up (**System › Email & notifications**) and an email address in **My profile**, you can also sign in with a code sent by email
 * Lost your phone and your recovery codes? An administrator presses **Turn off two-factor sign-in** on your row. You then sign in with your password alone and can set it up again
 
 Signing in over SSH does not ask for the second factor. Switch SSH on only while you need it (**System › Services**).
@@ -129,7 +131,9 @@ Some apps sign in to Ignis on their own: a file manager over SMB, an FTP or SFTP
 * **Allow my Ignis password**: the app takes your normal password (and any app passwords too)
 * or only **app passwords**: a password of its own for each device, made with **Make an app password** (at least 12 characters, or one made for you). **Revoke** ends one without changing your real password
 
-The kinds are **Network shares (SMB)**, **FTP, FTPS and SFTP**, **Calendar & Contacts**, **Chat apps (Element, FluffyChat …)**, **Music apps (Subsonic)** and **Video apps (Jellyfin, Infuse)**, each shown once its app is installed.
+The kinds are **Network shares (SMB)**, **FTP, FTPS and SFTP**, **Calendar & Contacts**, **Chat apps (Element, FluffyChat …)**, **Music apps (Subsonic)** and **Video apps (Jellyfin, Infuse)**, each shown once its app is installed. All of them are here in your profile, also the ones Calendar & Contacts and Audio Station had on their own pages before.
+
+The password an app password keeps for SMB and for music players is stored encrypted, with a key only your Ignis can read. If that key is ever lost, the bell tells the administrators and **Users** offers to reset it; SMB then needs its app passwords made again.
 
 ### Screen lock and signing out
 
@@ -141,7 +145,7 @@ Home Assistant, Prometheus and similar programs read Ignis's readings through th
 
 ## Protection against guessing
 
-An address that fails to sign in too often is blocked for a while, at the sign-in page and over SSH. The limits and the blocked addresses are on **System › Protection**; see [System](system.md#protection).
+An address that fails to sign in too often is blocked for a while, at the sign-in page and over SSH. The limits and the blocked addresses are on **System › Sign-in protection**; see [System](system.md#sign-in-protection).
 
 ---
 

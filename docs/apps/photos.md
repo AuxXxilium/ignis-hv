@@ -21,7 +21,7 @@ Photos reads JPEG, PNG, WebP, GIF, HEIC, AVIF, TIFF, BMP, the common camera RAW 
 2. Under **Library folders**, pick a folder from the list (your network shares and storage volumes) or choose **Another folder…** to type one, then press **Add**. Add as many folders as you like, but none may lie inside another.
 3. Choose how often to **Look for new photos**: **Every hour**, **Every 6 hours**, **Once a day** or **Only when I ask**.
 4. If the Vision Runtime is installed, switch on **Find faces and group them into people** and **Recognise things in photos (dogs, cars, food…)**.
-5. Save. Photos starts looking through the folders at once. The **Scan now** button in the header looks again whenever you want.
+5. Press **Save** in the bar at the bottom. Photos starts looking through the folders at once. The **Scan now** button in the header looks again whenever you want.
 
 The badge in the header shows **Running**, **Scanning** or **Stopped**.
 
@@ -37,6 +37,7 @@ The list on the left:
 - **Things**: pictures grouped by what was recognised in them.
 - **Search**: by name, folder or place, date range, camera, person, place, thing and kind, combined.
 - **Shared links**: the links you made from Photos, with **Copy link**, **Manage in Drive** and **Stop sharing**.
+- **TV and players**: which library folders TVs and players see (see below).
 
 Right-click a photo, a tile or a row (or press and hold it on a touch screen) for its actions.
 
@@ -62,6 +63,7 @@ The **?** button on the page explains every part in more detail.
 ## Connecting devices and apps
 
 - **Your phone:** the Ignis app's **Photo backup** sends new photos and videos from a phone or tablet to a folder in a share, on WiFi only if you want. Add that folder to the **Library folders** and Photos shows them.
+- **TVs and players (DLNA):** Photos offers your pictures through the one DLNA server in the [Media Runtime](media-runtime.md), which Video Station and Audio Station use too. On the **TV and players** view, tick the folders TVs should see under **Offer to TV and players** and press **Save**. Photos offers none until you tick one. The **Server** settings (name, network, devices) are the same in all three apps.
 - **Sharing with people without an account:** with [Drive](drive-shares.md) installed, **Share** on an album or a selection opens Drive's link form (password, expiry and limits), and **Create link** makes the link. Anyone with the link can open it without signing in. **Stop sharing** ends a link at once.
 
 ## Good to know

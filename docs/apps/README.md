@@ -42,13 +42,13 @@ Each app's page in Ignis also has its own help behind the **?** in its header.
 | [🔐 VPN](vpn.md) | Reach your home network from anywhere with WireGuard, OpenVPN, IPsec or Tailscale, or send machines through a VPN |
 | [🚫 AdGuard Home](adguard.md) | Blocks ads and trackers for the whole network as its DNS server |
 | [⚡ Speedtest](speedtest.md) | Measures your internet connection and keeps a history |
-| [📶 WiFi](wifi.md) | A WiFi card as an access point, or Ignis on a WiFi network. Set up under **Network & Firewall** |
+| [📶 WiFi](wifi.md) | A WiFi card as an access point, or Ignis on a WiFi network. Set up under **Network & Firewall › Networks** |
 
 ## 🧩 Apps
 
 | App | What it does |
 | :-- | :-- |
-| [🐳 Docker](docker.md) | Docker for the **Containers** page, with **App Station**: self-hosted apps in one click |
+| [🐳 Docker](docker.md) | Docker for the **Containers** page, with its **1-Click** tab: self-hosted apps in one click |
 | [🎮 Game Servers](games.md) | Servers for Minecraft, Valheim, Factorio and many more games. Requires Docker |
 | [🤖 AI](ai.md) | Language models on your own graphics card, beside online services, in one chat |
 | [💬 Chat & Calls](chat.md) | End-to-end encrypted messages and voice and video calls between the people on your Ignis |
@@ -56,6 +56,7 @@ Each app's page in Ignis also has its own help behind the **?** in its header.
 | [🖥️ Remote Desktop](remote-desktop.md) | The PCs and servers on your network in the browser, over RDP, VNC and SSH |
 | [🪟 Windows Apps](windows-apps.md) | Windows programs in your browser, without a Windows licence |
 | [📱 Android Apps](android.md) | Android apps in your browser |
+| [🖥️ Local Desktop](local-desktop.md) | The Ignis desktop on a monitor plugged into the box itself, with keyboard and mouse there |
 
 ## 🧰 Runtimes
 
@@ -63,9 +64,11 @@ What other apps run on. They install themselves with the apps that need them.
 
 | App | What it does |
 | :-- | :-- |
-| [🎛️ Media Runtime](media-runtime.md) | One copy of FFmpeg and the media libraries for every app |
-| [🎨 Graphics Runtime](graphics-runtime.md) | The screen the Web Browser, Windows Apps, Android Apps and Remote Desktop run on, and GPU video and 3D for Linux machines. Includes the **Video Compute Runtime** |
-| [🟩 NVIDIA GPU](nvidia.md) | The NVIDIA driver, for containers and apps on an NVIDIA card |
+| [🎛️ Media Runtime](media-runtime.md) | The one FFmpeg, the graphics drivers, 3D for Linux machines and the one DLNA server, for every app |
+| [🎨 Display Runtime](display-runtime.md) | The screen the Web Browser, Windows Apps, Android Apps, Remote Desktop and the Local Desktop run on. Called the Graphics Runtime before |
+| [🌐 Web Runtime](web-runtime.md) | Chromium, once, for the Web Browser and the Local Desktop. No page of its own |
+| [🟩 NVIDIA GPU](nvidia.md) | The NVIDIA driver, for containers and apps on an NVIDIA card (GeForce GTX 16, RTX 20 and newer) |
+| [🟩 NVIDIA GPU Legacy](nvidia.md#nvidia-gpu-legacy) | NVIDIA's driver 580 for older cards, from GeForce GTX 750 to GTX 1080 Ti and Quadro M and P |
 
 ## ⚙️ Misc
 

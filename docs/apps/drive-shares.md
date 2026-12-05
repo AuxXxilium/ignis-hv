@@ -11,14 +11,14 @@ Install **Drive & Shares** from the [Extensions](../apps.md) page. It is a packa
 It works better with:
 
 * [Office Editor](office.md): edit Word, Excel and PowerPoint files right in Drive's viewer.
-* The [Graphics Runtime](graphics-runtime.md): converting videos, music and pictures, and thumbnails of videos and large pictures.
+* The [Media Runtime](media-runtime.md): converting videos, music and pictures, and thumbnails of videos and large pictures.
 
-The network shares use Ignis's own SMB server. If shares do not show up, check that **SMB** is on under **System › Services** (see [System](../system.md)).
+The network shares use Ignis's own SMB server. If shares do not show up, check that **SMB** is on under **System › Services** (see [System](../system.md)), and, with the firewall on, that its adapter chip is lit under **Network & Firewall › Firewall › Access** (the gear there, **Advanced settings**).
 
 ## First steps
 
 1. Open **Drive & Shares** from the sidebar (under **Files**).
-2. Press **New share** under the shares on the left. Give it a **Name** (for example `Family`) and pick a **Folder** with **Browse**. It can be on the data volume or another storage volume. A folder that does not exist yet is made when you save.
+2. Press the **+** beside the **Shares** heading on the left (**New share**). Give it a **Name** (for example `Family`) and pick a **Folder** with **Browse**. It can be on the data volume or another storage volume. A folder that does not exist yet is made when you save.
 3. Under **Who may use it**, set the access twice: **On the network (SMB, FTP and SFTP)** and **In Drive**. Each Ignis user gets **No access**, **Read only** or **Read and write**. In Drive, **Everyone else** sets the default and you can set single users apart from it.
 4. **Save**. The share appears on the left, and on the network.
 
@@ -28,12 +28,12 @@ People sign in to the shares with their **Ignis user** and its password, the sam
 
 The page has four tabs. Its settings sit behind the gear, and the **?** next to it opens the full help.
 
-* **Files**: your shares on the left, each with **Read and write** or **Read only** and its free space. Open folders with a double-click; switch between **List** and **Grid**. **New folder** and **Upload** add things (you can also drop files and whole folders on the list). Select items to get **Download**, **Share**, **Move**, **Copy**, **Convert**, **Rename**, **Properties** and **Delete**; a right-click offers the same. **Search this folder** searches the folder and everything below it by name.
+* **Files**: your shares on the left, each with **Read and write** or **Read only** and its free space, and its pencil in its row to change it. Open folders with a double-click; switch between **List** and **Grid**. **New folder** and **Upload** add things (you can also drop files and whole folders on the list). Select items to get **Download**, **Share**, **Move**, **Copy**, **Convert**, **Rename**, **Properties** and **Delete**; a right-click offers the same. **Search this folder** searches the folder and everything below it by name.
 * **Shared by me**: every link you made, also the links of Photos and Video Station, with how often it was opened and downloaded. **Copy**, **QR code**, **Open**, **Edit**, **Pause** / **Resume**, **Log** and **Delete**.
 * **Recycle bin**: what was deleted in Drive. **Restore** puts items back where they were, **Delete for good** removes them, **Empty** clears the bin.
-* **Conversions**: what is waiting, being converted and done, with **Cancel** and **Try again**.
+* **Conversions**: what is waiting, being converted and done, with **Cancel** and **Try again**. **Convert a folder** and **Add folder** (convert new files in a folder) ask which folder; a whole share can be converted too.
 
-Below the shares on the left, **Remote servers** lets you open your own FTP, FTPS and SFTP servers next to your shares. **Add a server** asks for its address, user name and password (or a private key for SFTP). You can browse, upload, download, rename and delete there, and move or copy files between a server and your shares.
+Below the shares on the left, **Remote servers** lets you open your own FTP, FTPS and SFTP servers next to your shares. The **+** beside its heading (**Add a server**) asks for its address, user name and password (or a private key for SFTP). You can browse, upload, download, rename and delete there, and move or copy files between a server and your shares.
 
 ### Previews and editing
 
@@ -54,7 +54,7 @@ If you may write to the share, **Edit** opens text, Markdown, code and CSV files
 
 ### Converting
 
-**Convert** turns videos into H.264 in MP4 (or H.265 / AV1), music into AAC or MP3, and HEIC, TIFF, WebP and BMP pictures into JPEG. The new file goes beside the original or into another folder. **Convert new files here…** on a folder converts everything new that arrives there. Converting needs the [Graphics Runtime](graphics-runtime.md) and uses the graphics card when it can.
+**Convert** turns videos into H.264 in MP4 (or H.265 / AV1), music into AAC or MP3, and HEIC, TIFF, WebP and BMP pictures into JPEG. The new file goes beside the original or into another folder. **Convert new files here…** on a folder converts everything new that arrives there. Converting needs the [Media Runtime](media-runtime.md) and uses the graphics card when it can.
 
 ### Settings (the gear)
 
@@ -66,6 +66,8 @@ Only accounts with the storage permission see the gear:
 * **Who signs in to the shares**: the Ignis users, how many shares each may use, and whether they may use FTP and SFTP.
 * **Storage**: where shares can live, with the space left.
 
+Changes wait in the bar at the bottom until you press **Save** or **Discard**.
+
 ## Connecting devices and apps
 
 * **Windows**: in File Explorer type `\\ignis\Family` or `\\192.168.1.10\Family`. With **Show this appliance in the network** on, Ignis also shows up under **Network**.
@@ -76,11 +78,11 @@ Only accounts with the storage permission see the gear:
 * **Share links**: `https://192.168.1.10/s/...`. They work wherever the web interface can be reached; from the internet only if you open the interface (or Web Station) to it.
 * **The Ignis app** for Windows, macOS and Linux opens Drive too (see [Tools](../../tools/README.md)).
 
-FTP, FTPS and SFTP also need the user's **FTP, FTPS and SFTP** permission on the [Users](../users.md) page. SMB follows each share's list alone. While shares are offered, the firewall opens SMB (445) and NetBIOS (137 to 139), and the FTP and SFTP ports while those run.
+FTP, FTPS and SFTP also need the user's **FTP, FTPS and SFTP** permission on the [Users](../users.md) page. SMB follows each share's list alone. While shares are offered, the firewall opens SMB (445) and NetBIOS (137 to 139), and the FTP and SFTP ports while those run. Under **Network & Firewall › Firewall › Access**, behind the gear, the adapter chips switch SMB off for single network adapters, for example the one for guests; Ignis then shows up in the Windows and Mac network only where SMB can be reached.
 
 ## Good to know
 
-* SMB, FTP and SFTP cannot ask for a second factor: a user with two-factor sign-in opens the shares with the password alone. You can also make app passwords for the shares in your profile.
+* SMB, FTP and SFTP cannot ask for a second factor: a user with two-factor sign-in opens the shares with the password alone. You can also make app passwords for the shares in your profile (your name at the top right › **My profile**).
 * A share that shows **no one has access** is offered, but nobody can open it.
 * A changed password or access list applies to new connections. On Windows, sign out or restart to force a new connection.
 * If the address by name does not work, use the address by IP shown under **How to connect**.

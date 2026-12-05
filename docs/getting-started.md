@@ -68,17 +68,19 @@ Open that address in a browser on another computer. A new Ignis answers on these
 | **8443** | The web interface, over HTTPS |
 | **8080** | Plain HTTP. It only sends your browser on to HTTPS |
 
-You can change both later under **System › Host › Web interface ports**.
+You can change both later under **System › Name & access › Web interface ports**.
 
 ### The certificate warning
 
-Ignis makes its own certificate on the first start, signed by a small certificate authority of its own. Your browser does not know that authority yet, so it warns you the first time. You can continue past the warning, or install the authority once on each device: download it under **System › Host › Certificate**, and the **?** help of that page says how for Windows, macOS, iPhone, Android, Linux and Firefox. Afterwards the browser trusts your Ignis without a warning, also after the certificate is renewed.
+Ignis makes its own certificate on the first start, signed by a small certificate authority of its own. Your browser does not know that authority yet, so it warns you the first time. You can continue past the warning, or install the authority once on each device: download it under **System › Name & access › Certificate**, and the **?** help of that page says how for Windows, macOS, iPhone, Android, Linux and Firefox. Afterwards the browser trusts your Ignis without a warning, also after the certificate is renewed.
 
 ## 6. Sign in
 
 <img alt="The sign-in page" src="../assets/guide/sign-in.png" width="420">
 
-Sign in as **root** with the password you set in the installer. The language and the light or dark look can be picked right on the sign-in page.
+Type **root** as the user (the field starts empty; your browser can fill in a saved sign-in) and the password you set in the installer. The language and the light or dark look can be picked right on the sign-in page.
+
+On the first sign-in of an administrator, Ignis takes the time zone of your browser for the box, as long as nobody has chosen one. The bell tells you, and **System › Time** shows where it came from.
 
 `root` is the account of the host itself: the same password works on the console and over SSH. For daily use, make an account of your own on the **Users** page and give it the **Administrator** role (see [Users and sign-in](users.md)). The **Getting started** box on the Overview reminds you of this.
 
@@ -99,6 +101,8 @@ A new Ignis opens on the **Overview** with a **Getting started** box. Each step 
 
 <img alt="The Overview: the hardware, the network cards, the drives and what runs" src="../assets/guide/overview.png" width="100%">
 
+The **Overview** is the box at a glance: its key numbers at the top, then **This appliance** with the Ignis version and whether an update is out, a picture of the board, tiles for the processor, board, BIOS, memory, kernel, graphics card and UPS, and every network card (with its driver) and drive (with its type and size). Below are **What's running**, **System Health** and **Recent**, and the apps on this appliance.
+
 ### The sidebar
 
 The sidebar on the left has every page, in groups. Each group can be folded away.
@@ -107,14 +111,15 @@ The sidebar on the left has every page, in groups. Each group can be folded away
 | :-- | :-- |
 | (top) | **Overview**, **Virtual Machines**, **LXC**, **Containers** (once Docker is installed) |
 | Your apps | **Files**, **Media**, **Web & Mail**, **Network**, **Apps**, **Runtimes** and **Misc**: one entry per installed app with a page of its own |
-| **Virtual** | **Virtual Networks**, **Storage**, **Schedules**, **Passthrough** |
-| **Host** | **Monitor**, **Users**, **Network & Firewall**, **System**, **Extensions**, **Info** |
+| **Host** | **Monitor**, **Storage**, **Users**, **Network & Firewall**, **System**, **Schedules**, **Extensions**, **Info** |
+
+**Passthrough** is behind the gear of **Virtual Machines**, and the networks of your machines are cards under **Network & Firewall › Networks**.
 
 Which pages you see depends on your permissions: someone who may only use their machines sees only those pages.
 
 ### The page header
 
-Every page starts with a header: its name, a line about what it is for, and its key numbers. On the right are the page's buttons. Two of them are on almost every page:
+Every page starts with a header: its name, a line about what it is for, and its key numbers. Pages with several parts (System, Storage, Monitor, Network & Firewall) switch between them with the tabs under the header. On the right are the page's buttons. Two of them are on almost every page:
 
 * **?** opens the help for this page. The explanations live there, so the page itself can show your data
 * the **gear** (on pages that have settings) opens the page's settings. It sits right before the **?**
@@ -123,17 +128,22 @@ Buttons that are a plain action show only their icon; rest the pointer on one to
 
 ### The top bar
 
-* **The bell** shows Ignis's messages: an update, a finished backup, a disk that reports errors. See [System › Notifications and the bell](system.md#notifications-and-the-bell)
+* **The bell** shows Ignis's messages: an update, a finished backup, a disk that reports errors. Each person sees what their permissions cover. See [System › Notifications and the bell](system.md#notifications-and-the-bell)
 * **The layout switch** picks the sidebar with names, the sidebar with icons only, or the **desktop**
 * **Your name** opens the account menu
 
 <img alt="The account menu" src="../assets/guide/account-menu.png" width="300">
 
-The account menu has **Appearance** (light or dark, an accent colour, a wallpaper, solid or glass boxes), **Screen lock**, **Language**, **Time format**, **App screens**, **My profile**, **Change password**, **Two-factor sign-in**, **Restart this appliance**, **Shut down this appliance** (if your account may) and **Sign out**. Your language and time format are saved with your account.
+The account menu has **Appearance**, **Screen lock**, **Language & region**, **App screens**, **My profile**, **Change password**, **Two-factor sign-in**, **Restart this appliance**, **Shut down this appliance** (if your account may) and **Sign out**.
+
+* **Appearance** picks a **Design**: **Ignis Light**, **Ignis Dark** (what a new browser starts with), or a wallpaper that comes with the light or dark look it suits, such as Mist or Dunes (light) and Graphite or Northern lights (dark), or a picture of your own. **Surface** (solid or glass boxes), **Layout** (classic or desktop) and **Color** stay free to choose
+* **Language & region** sets the language and the 12- or 24-hour clock. Both start on **Automatic**: the language of the country your device's time zone is in (English where Ignis does not speak it) and the clock as that country writes it. In Germany that means German and 24 hours, even in an English browser. A choice of your own is saved with your account
 
 ### The desktop
 
-The desktop layout opens every page in a window of its own, with a taskbar, so you can keep the Monitor next to a machine's settings. Drag a window by its title bar, drag an edge to resize it, and let go at a screen edge to snap it. The logo button opens the launcher with every page; type to search. The desktop needs a screen at least 900 pixels wide; on a smaller one the classic layout is used. The **?** of a window is in its title bar.
+The desktop layout opens every page in a window of its own, with a taskbar, so you can keep the Monitor next to a machine's settings. Its icons, their names and places, pinned apps and the wallpaper are kept with your account, so every browser shows the same desktop; which windows are open stays with each browser. Drag a window by its title bar, drag an edge to resize it, and let go at a screen edge to snap it. The logo button opens the launcher with every page; type to search. The desktop needs a screen at least 900 pixels wide; on a smaller one the classic layout is used. The **?** of a window is in its title bar.
+
+With a monitor, keyboard and mouse plugged into the box itself, the [Local Desktop](apps/local-desktop.md) app shows this same desktop right there.
 
 ## Updating Ignis
 
@@ -144,7 +154,7 @@ Ignis checks for new releases by itself and tells you through the bell. You inst
 
 Your settings, passwords and certificates are kept. Machines, disk images, containers, networks, users and app data are never touched by an update. The previous version is kept: **Go back to this version** on the same page, or the boot menu, takes you back to it.
 
-Apps are updated on their own, on the **Extensions** page. With **Update the extensions after a system update** switched on (under **System › Update**), they update themselves right after a system update. See [System › Update](system.md#update).
+Apps are updated on their own, on the **Extensions** page. Its gear has **Update extensions automatically** (every day) and **Update the extensions after a system update**. See [Apps](apps.md#updates-of-apps).
 
 ---
 

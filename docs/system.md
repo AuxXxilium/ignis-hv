@@ -4,50 +4,47 @@ The settings of Ignis itself, and the pages that show what the host is doing: **
 
 ## The System page
 
-**System** (in the **Host** group) has these tabs, from left to right: **Host**, **Time**, **Services**, **Protection**, **CPU**, **Fans**, **Email & notifications**, **API**, **Link**, **Update** and **Terminal**. Which of them an account sees follows its permissions. Ignis's own network addresses are under **Network & Firewall** (see [Network](network.md)).
+**System** (in the **Host** group) has these tabs, from left to right: **Name & access**, **Time**, **Services**, **Sign-in protection**, **CPU & memory**, **Fans**, **Email & notifications**, **API**, **Link**, **Update** and **Terminal**. Which of them an account sees follows its permissions. Ignis's own network addresses are under **Network & Firewall** (see [Network](network.md)).
 
-### Host
+### Name & access
 
-<img alt="System › Host: hostname, uploads, web interface ports, virtualisation and the Memory card" src="../assets/guide/system-host.png" width="100%">
+<img alt="System › Name &amp; access: the hostname, the web interface ports, uploads, shortlinks, Dynamic DNS and the certificate" src="../assets/guide/system-host.png" width="100%">
+
+What this appliance is called, and where its interface answers:
 
 * **Hostname**: the name Ignis answers to on your network. **Change the hostname** applies it at once
 * **Web interface ports**: **HTTP port** (8080 on a new install; it only sends the browser on to HTTPS) and **HTTPS port** (8443). A changed port is used a moment after saving, and the card says where to reconnect
 * **Uploads**: **Largest upload**, the biggest single file the interface takes (an ISO, a system update, an app package). 4 GB unless you choose otherwise
-* **Virtualisation**: **Ignore unknown MSRs**. A guest on a processor newer than the host's kernel knows can crash (Windows with the stop code 0x3D); with this on, it does not. It holds for every machine
-* **Memory**: how the host makes its memory go further, for every machine at once:
-  * **Compressed swap in memory** (on unless you turn it off): when memory runs short, the pages used least are compressed, typically to a third, instead of the host ending a machine to free memory. It takes nothing until it is needed, and up to a quarter of the memory (at most 16 GB) can be swapped into it. The line under it says what it holds now, for example *1.2 GB swapped, held in 410 MB (12 GB at most)*
-  * **Merge identical memory of the machines** (off unless you turn it on): pages that are the same in several machines, such as two Windows or two DSM machines, are kept only once. The line under it says how much that saves, for example *Saves 2.4 GB*. It is off by default because the search costs some processor time all the time (at most a quarter of one core), and because a machine can learn a little about another machine's memory this way
 * **Shortlinks**: short addresses of your own that open a page straight away: a name such as `photos` after your Ignis address (`https://192.168.1.10:8443/photos`) opens Photos, `/download` could open Download Station. **+** adds one
 * **Dynamic DNS**: a host name that always points at your public internet address, even when your provider changes it. Pick the provider (ArcDNS.tech is free for Ignis, and DuckDNS, No-IP, Dynu, deSEC, Cloudflare, Namecheap and others are ready to pick), enter the name and its password or token. Your router still has to forward the ports
-* **Certificate**: the web interface's certificate, made by Ignis's own certificate authority. Download the authority (the download button on the card) and install it once on each device, and the browser trusts Ignis without a warning. The **?** says how for Windows, macOS, iPhone and iPad, Android, Linux and Firefox. This authority can only vouch for private addresses and local names, never for a website on the internet
-
-How much memory a single machine gets, and whether it gives freed memory back, is set in the machine editor; see [Machines › Memory](machines.md#memory).
+* **Certificate**: the web interface's certificate, made by Ignis's own certificate authority. Download the authority (the download button on the card) and install it once on each device, and the browser trusts Ignis without a warning. The **?** says how for Windows, macOS, iPhone and iPad, Android, Linux and Firefox. This authority can only vouch for private addresses and local names, never for a website on the internet. A certificate from Let's Encrypt renews itself 30 days before it ends; when a renewal fails, the bell says so and it is tried again every 12 hours
 
 ### Time
 
 The clock matters more than it looks: certificates, logs and scheduled tasks depend on it. **Automatically, from time servers** keeps it right; **Sync now** asks the servers at once. The **Timezone** only changes how the time is shown.
+
+As long as nobody has chosen a time zone, the first sign-in of an administrator sets the box to the time zone of their browser, and the page says it was taken from there. Choosing one here keeps yours.
 
 ### Services
 
 The services Ignis runs, each with **Log**, **Restart**, **Stop** or **Start**, so you can restart one without a console. The web server itself is not listed.
 
 * **SSH** is a switch: **Switch on** starts it now and at every start and opens port 22; **Switch off** stops it and closes the port. A new install has it **off**. Signing in over SSH does not ask for the second factor, so switch it on only while you need it
-* Below the services, the addresses that were blocked for wrong passwords, with **Unban** and **Unban everything**
 
-### Protection
+### Sign-in protection
 
 An address that fails to sign in too often is blocked, on the ports of that service, for the ban time. There is a box for **SSH**, the **Ignis sign-in**, and every installed app with sign-ins of its own (websites, mail, FTP and SFTP, share links).
 
 * The defaults at the top: **Attempts** within the **Time window**, then the **Ban time**. **Longer bans for repeat offenders** doubles the ban each time the same address returns, up to the **Longest ban**
-* **Never ban the home network** keeps private addresses out of it; **Never ban** adds addresses of your own, such as your office
+* **Never ban the home network** keeps private addresses out of it. Addresses of your own that should never be banned, such as your office, go on the firewall's **Always allowed** list (**Network & Firewall › Firewall › Access**, behind the gear), which this page uses too
 * Each box lists its blocked addresses, with **Unban** and **Unban all**. A ban is also shown under the bell
 
 > [!TIP]
 > Blocked yourself? Sign in from another address (your phone on mobile data, for example) and unban yours, or use the console of the box.
 
-### CPU
+### CPU & memory
 
-How the processor chooses its clock speed, for the whole host. Only an administrator can change it.
+How the processor chooses its clock speed, and how the host uses its memory, for the whole host.
 
 * **Governor**: the rule for the clock. `schedutil` is what Ignis asks for and suits a hypervisor; `performance` always runs at the highest clock; `powersave` at the lowest (except on Intel's own driver, where it is a sensible full-range choice)
 * **Scaling driver**: the processor's own driver (the default) or the generic one, from the next restart
@@ -55,6 +52,12 @@ How the processor chooses its clock speed, for the whole host. Only an administr
 * **Cores**: a tile per processor thread, marked **P** or **E** on processors with performance and efficiency cores. **Park** takes one out of use
 * **Frequency statistics**: how long each group of cores ran at each clock
 * **Reset to default** puts everything back as after installing
+* **Virtualisation**: **Ignore unknown MSRs**. A guest on a processor newer than the host's kernel knows can crash (Windows with the stop code 0x3D); with this on, it does not. It holds for every machine
+* **Memory**: how the host makes its memory go further, for every machine at once:
+  * **Compressed swap in memory** (on unless you turn it off): when memory runs short, the pages used least are compressed, typically to a third, instead of the host ending a machine to free memory. It takes nothing until it is needed, and up to a quarter of the memory (at most 16 GB) can be swapped into it. The line under it says what it holds now, for example *1.2 GB swapped, held in 410 MB (12 GB at most)*
+  * **Merge identical memory of the machines** (off unless you turn it on): pages that are the same in several machines, such as two Windows or two DSM machines, are kept only once. The line under it says how much that saves, for example *Saves 2.4 GB*. It is off by default because the search costs some processor time all the time (at most a quarter of one core), and because a machine can learn a little about another machine's memory this way
+
+How much memory a single machine gets, and whether it gives freed memory back, is set in the machine editor; see [Machines › Memory](machines.md#memory).
 
 ### Fans
 
@@ -98,7 +101,7 @@ The clocks of the hosts must agree within five minutes (keep **Time** on automat
 * **Published updates** says whether a newer Ignis is out. **Download and stage** fetches it with a progress bar, checks it and unpacks it beside the running system. Your machines keep running, and you can still **Discard** it
 * **Apply and reboot** restarts Ignis into the new version. It becomes the default only if it comes all the way up; if it does not, the next restart brings back the old one
 * **Check automatically** asks for new releases every few hours up to once a week and tells you under the bell. Nothing is installed without you
-* **Update the extensions after a system update**: each app with a newer package is updated by itself once the new system has been kept, and then they all start
+* Whether the apps are updated after a system update is set in the gear of the **Extensions** page (see [Apps](apps.md#updates-of-apps))
 * **Go back to this version** restarts into the previous system, which is kept for one update. Once you are happy with an update you can remove it to free the space
 * **Install an update** takes an update file from your computer or from an address instead
 
@@ -131,11 +134,11 @@ Your settings, passwords, SSH keys and the host name are carried over. Machines,
 
 <img alt="Schedules: a nightly backup, a weekly snapshot, a disabled shutdown, the monthly data check and a compose update" src="../assets/guide/schedules.png" width="100%">
 
-**Schedules** (in the **Virtual** group) runs tasks at set times. **+** adds a task; **Templates** in the header has ready ones (**Snapshot each night**, **Back up each week**, **Check the data each month**). A task can:
+**Schedules** (in the **Host** group) runs tasks at set times. **+** adds a task; **Templates** in the header has ready ones (**Snapshot each night**, **Back up each week**, **Check the data each month**). A task can:
 
 * **Start** a machine, **shut it down**, **take a snapshot** or **back it up as an OVA** into a folder you pick
 * start, shut down, snapshot or back up an **LXC container**
-* **Check all data on the volumes** (see [Storage Health](storage.md#storage-health))
+* **Check all data on the volumes** (see [Storage Health](storage.md#storage-health)) or **deduplicate a volume**
 * **update a compose project** or **a container**, bring a project **up** or **down**, start or stop a container
 * run your apps' own tasks, each app in its own group: website and database backups, WordPress updates, mailbox backups, download speed limits, cameras on and off, library rescans, game server restarts and backups, and more
 
@@ -146,11 +149,13 @@ Each task card shows when it runs, what it does and its last run. **Run now** ru
 * Snapshot and backup tasks keep the newest few and delete older ones: by count (**Keep**), by age (**Keep for** days) and, for backups, by size (**At most … GB**). The newest backup always stays
 * A task whose machine was deleted is kept, so you can point it at another machine
 
+The page also lists every other timer of the box, read-only, so everything that runs on a clock is in one place: the Storage Analyzer's nightly scan, TRIM of each volume, the WiFi timers, the tasks of Backup & Sync, Web Station's website tasks and the game servers' own schedules. **Open** goes to where each is changed.
+
 ## Notifications and the bell
 
 The bell in the top bar collects Ignis's messages: an update that is out, a machine that started by itself, a finished upload or backup, a disk with errors, an address that was blocked. A number on the bell says how many are new. **Dismiss** removes one, **Clear all notifications** every one.
 
-Administrators see everything; other accounts see only what concerns them. Where messages also go by email or to a webhook is set on **System › Email & notifications** (above).
+Each account is told what its permissions cover: disk and storage warnings go to accounts with the storage permission, the firewall's self-check to network, scheduled tasks to schedules, extensions to extensions, updates, certificates and the rest of the hardware to system, and what an app reports to those who can open that app. Where messages also go by email or to a webhook is set on **System › Email & notifications** (above).
 
 ## Info
 

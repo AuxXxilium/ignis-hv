@@ -9,7 +9,7 @@ AI runs language models on your own Ignis, on its graphics card where it has one
 Install **AI** from the [Extensions](../apps.md) page. It needs no other app. Its page is for accounts with the System permission.
 
 * **A graphics card** makes local models many times faster. AI uses NVIDIA, Intel (from Skylake on) and AMD cards. Without one, models run on the CPU: that works, but slower.
-* **NVIDIA cards** need the [NVIDIA](nvidia.md) app. AI recommends it on the Extensions page and works without it.
+* **NVIDIA cards** need the [NVIDIA GPU](nvidia.md) app (or NVIDIA GPU Legacy for an older card). AI recommends it on the Extensions page and works without it.
 * **Online providers** need only an API key of your own from that provider.
 
 The engine that runs local models (Ollama) is not part of the app. You download it from the page, and only the parts your hardware can use are kept.
@@ -19,7 +19,7 @@ The engine that runs local models (Ollama) is not part of the app. You download 
 Until everything is set up, the **Overview** tab shows **Getting started** with these steps:
 
 1. **Install the engine** on the **Engine** tab.
-2. **Set up GPU acceleration** on **Engine › Acceleration**, if a graphics card was found. For NVIDIA, that means enabling the NVIDIA app.
+2. **Set up GPU acceleration** on **Engine › Acceleration**, if a graphics card was found. For NVIDIA, that means enabling the NVIDIA GPU app.
 3. **Pull a model** on the **Models** tab. `llama3.2:3b` is a good first one on a CPU.
 4. If you like, **Connect an online provider** on the **Providers** tab.
 
@@ -46,7 +46,7 @@ The **?** on the page opens its help. **New chat** in the page header starts a c
 * **The Ignis app**: on a computer (Windows, macOS, Linux), the Ignis app has an **AI** tab with the same chat and conversations, for accounts with the System permission.
 * **Other apps** (Open WebUI, Home Assistant, code editors, scripts) use every model here through the **Universal API**, without ever holding a provider's key. Switch it on on the **API** tab and create a token under **Access tokens**. An OpenAI app gets the `/v1` address, for example `http://192.168.1.10:11480/v1`, as its base URL and the token as its API key; an Ollama app gets the Ollama address shown there. **Using it** shows ready-made examples.
 * Models are named like `local/llama3.2:3b` or `anthropic/…`. **Can use** limits a token to **Everything** or **Only these** providers, and **Delete** locks that app out at once.
-* The API listens on port 11480. Without **Reachable from the network**, only programs on Ignis itself can reach it.
+* The API listens on port 11480. Without **Reachable from the network**, only programs on Ignis itself can reach it. This is set here, not with the adapter chips of the firewall.
 
 > [!WARNING]
 > A token is shown once: copy it then. The API speaks plain HTTP, and anyone with a token can use it and spend your providers' credit. Keep it on a network you trust, open port 11480 in the firewall only from where it is used, and give each app its own token.
@@ -59,6 +59,7 @@ The **?** on the page opens its help. **New chat** in the page header starts a c
 * What you send an online provider is covered by its terms and billed to your account with it.
 * With web search on, what you type goes to the search engine, also when the chat uses a local model.
 * A graphics card given to a virtual machine (passthrough) cannot be used by AI at the same time.
+* With AI installed, the firewall's **Unusual traffic** check (**Network & Firewall › Firewall › Protection**) can explain what it finds with a local model, and offers to download the small one made for it (gemma3:4b, about 3 GB, no graphics card needed).
 * Integrated graphics are left out by **Automatic**, because on many CPUs they are slower than the CPU. To try them, choose Vulkan as the **Compute backend**.
 * A conversation with a local model never leaves your Ignis. Every account allowed to open the page sees the same conversations, from any browser. Provider keys are never sent back to the browser.
 * Updates keep everything. Uninstalling AI removes the engine, SearXNG, the conversations, the provider keys, the API tokens and the settings. Only the models are kept, so installing AI again finds them.

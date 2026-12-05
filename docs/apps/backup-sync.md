@@ -24,7 +24,7 @@ Some backups take space on your Ignis itself: backups from another computer over
 
 The page has four tabs. The **?** on the page opens the full help. Right-click a row (or press and hold it on a touch screen) for its actions.
 
-* **Tasks**: your backup tasks, and below them the **Sync tasks** of Cloud Sync. Each backup task has **Back up now** (or **Stop**), **Restore**, **Edit**, **Log** and **Delete**.
+* **Tasks**: your backup tasks, and below them the **Sync tasks** of Cloud Sync. Each backup task has **Back up now** (or **Stop**), **Restore**, **Edit**, **Log** and **Delete**. **Machine backups in Schedules** lists the backups of your Ignis machines (as an OVA) and LXC containers that run as tasks on the **Schedules** page; **Open Schedules** goes there to change them.
 * **Destinations**: where backups go, and below them the **Cloud connections** of Cloud Sync. **Check** reads back part of a backup and tells you whether it is in order.
 * **VM hosts**: your VMware ESXi or vCenter and Hyper-V hosts.
 * **Computers**: computers that send their own backups, their system backups, and the **Ignis Recovery** downloads.
