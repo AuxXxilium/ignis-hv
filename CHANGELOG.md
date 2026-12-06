@@ -17,6 +17,9 @@ What each Ignis release brings, the newest first.
 - **Adapter names stay put across updates.** eth0, eth1 and so on stay tied to their network cards after a system update. Before, the names were given anew in the order the new kernel found the cards, and two could swap under the router, the firewall and AdGuard Home.
 - The network map and the router list show the DHCP range with whole addresses (10.0.4.1 - 10.0.5.254), not only their last part.
 - On the network map, "+ 22 more" under a network opens the list of all its devices, the online ones first; Show fewer folds it again.
+- On the network map, a click on a network that hands out addresses opens its devices on Router & DHCP, the list filtered to that network; a network without DHCP opens its settings as before.
+- **All DNS through AdGuard Home.** A new switch in AdGuard Home's settings answers every DNS lookup from the networks it filters itself, also from devices set to another DNS server such as 8.8.8.8. Beside it, DNS over TLS (port 853) can be blocked, so devices fall back to plain DNS. Both work on networks Ignis is the router of, are off by default, and stop when AdGuard Home stops.
+- **AdGuard Home keeps its program up to date.** Once a week (or daily, or only when you press Check now) it looks for a new AdGuard Home release, checks the download against AdGuard's published checksums and switches over, keeping its settings. If the new version does not start within a minute, the one before comes back.
 
 ### 🖥️ Interface
 - Pages load much faster: the interface asks the box several things at once instead of one after another, and asks only once when several parts of a page want the same answer. The Overview is ready in about a second and a half instead of almost four.
@@ -29,6 +32,8 @@ What each Ignis release brings, the newest first.
 - Shortcuts where a card only said where to go: the blocked port scanners and sign-in bans, Explain without the AI running, the graphics card and UPS tiles on the Overview, each app under Sign-in protection, VPN's notes on access and networks, and the NVIDIA hints in Media and AI.
 - When Ignis cannot be reached, one message at the top says so, instead of "Failed to fetch" beside every card on the page.
 - Firewall: with the router on, its adapter to the internet counts as an Internet adapter, so Protection no longer warns that the blocklists match nothing.
+- The browser's Back and Forward buttons now move between Ignis's pages and between the panes of Network & Firewall (not in the desktop layout).
+- Overview: lines under Recent can be marked read, one by one or all at once. What you marked belongs to your account, so every browser you sign in from shows the same.
 
 ### 🧩 Apps
 - AI: Providers, API and the engine moved behind the gear beside the ?, together with Acceleration and the engine log. The page's own tabs are Overview, Chat and Models.
@@ -36,6 +41,7 @@ What each Ignis release brings, the newest first.
 - AI: the hint about integrated graphics says plainly that they are often slower than the processor cores themselves.
 - AI: Getting started can be hidden until the next sign-in, or for good for your account, as on the Overview.
 - AI: the Discard and Save buttons under the engine settings have their usual size again.
+- App Station: Stirling-PDF gets a folder for automatic processing, on a volume or in a share. Files put in it are processed by its pipeline and the results land beside them. An installed app's folders can now be changed under Options; Apply installs it again with the new folders and keeps everything else.
 
 ## 26.12.05
 
