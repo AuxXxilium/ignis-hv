@@ -22,7 +22,7 @@ What each Ignis release brings, the newest first.
 - **All DNS through AdGuard Home.** A new switch in AdGuard Home's settings answers every DNS lookup from the networks it filters itself, also from devices set to another DNS server such as 8.8.8.8. Beside it, DNS over TLS (port 853) can be blocked, so devices fall back to plain DNS. Both work on networks Ignis is the router of, are off by default, and stop when AdGuard Home stops.
 - **AdGuard Home keeps its program up to date.** Once a week (or daily, or only when you press Check now) it looks for a new AdGuard Home release, checks the download against AdGuard's published checksums and switches over, keeping its settings. If the new version does not start within a minute, the one before comes back.
 - Firewall: Blocked is easier to search. Pick **All**, **From the internet** or **From your network**, or type an address, a country, a port, a service such as NTP, an adapter or a reason, and all three lists follow. Each list sits in its own box with how many it shows; how often is a bar, ports carry their service's name, a port scan or blocklist hit stands out in colour, and times are in your language.
-- Unusual traffic lists the Always allowed addresses under Trusted devices, since those are never flagged or blocked either.
+- Firewall, Protection: the Always allowed list moved into the Unusual traffic card, right below Trusted devices, with its field to add addresses. It was a card of its own further down.
 
 ### 🖥️ Interface
 - Pages load much faster: the interface asks the box several things at once instead of one after another, and asks only once when several parts of a page want the same answer. The Overview is ready in about a second and a half instead of almost four.
