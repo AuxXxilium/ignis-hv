@@ -9,6 +9,11 @@ What each Ignis release brings, the newest first.
 - **The internet side can have a fixed address.** Router & DHCP takes a fixed address for the adapter to the internet, with its gateway and DNS servers, for example when Ignis sits behind another router. Until now it always asked the provider by DHCP.
 - **DNS servers beside a fixed address.** A network card set to a fixed address now shows the DNS servers right there, and fills in the gateway when the field is empty. A warning says so when no adapter gets a DNS server at all, because then Ignis cannot look up names.
 
+### 🖥️ Interface
+- Pages load much faster: the interface asks the box several things at once instead of one after another, and asks only once when several parts of a page want the same answer. The Overview is ready in about a second and a half instead of almost four.
+- System Health answers in half the time: the driver check reads every app's details in one go.
+- No thin edge around boxes in the light designs either: the current page in the sidebar, dialogs, menus, messages, widgets, windows and tab bars are set apart by their shadow alone, as in the dark ones.
+
 ### 🧩 Apps
 - AI: Providers, API and the engine moved behind the gear beside the ?, together with Acceleration and the engine log. The page's own tabs are Overview, Chat and Models.
 - AI: the ROCm card said "Not ready" with ROCm installed, since Ollama names its ROCm part by version now (rocm_v7_2).
