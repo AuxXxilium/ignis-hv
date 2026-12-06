@@ -2,6 +2,14 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+### 🌐 Network
+- Ignis sends its name with every DHCP request, also for a bridged network, so your router lists it by name ("ignis", or the name you gave it) instead of without one.
+
+### 🧩 Extensions
+- Updating or reinstalling an extension first stops the running extensions that build on it and starts them again afterwards. Reinstalling the Display Runtime or the Chromium runtime left the Local Desktop running on the old files: its browser crashed and was started again over and over until the Local Desktop was restarted by hand.
+
 ## 26.12.06
 
 *2026-12-06*
