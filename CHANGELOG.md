@@ -36,6 +36,7 @@ What each Ignis release brings, the newest first.
 - The browser's Back and Forward buttons now move between Ignis's pages and between the panes of Network & Firewall (not in the desktop layout).
 - Overview: lines under Recent can be marked read, one by one or all at once. What you marked belongs to your account, so every browser you sign in from shows the same.
 - **A clearer dialog for scheduled tasks.** New task and Edit are in three parts: what the task does (with its own settings right below), when (every day, on some days or once a month, then the time) and an optional name last. A line under the time says in words when the task runs and when it runs next.
+- Schedules: the choices of an app's task, such as what Antivirus scans, are shown in your language, in the dialog and in the task's settings line (which showed the bare value, for example "all").
 
 ### 🧩 Apps
 - AI: Providers, API and the engine moved behind the gear beside the ?, together with Acceleration and the engine log. The page's own tabs are Overview, Chat and Models.
