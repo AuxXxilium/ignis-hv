@@ -13,6 +13,8 @@ What each Ignis release brings, the newest first.
 - "Turned away" counts since the firewall started and shows the same number on the Overview and on Blocked. It went back to 0 after every save, and the Overview kept the number from when the page opened.
 - The Overview of Network & Firewall shows AdGuard Home beside the firewall while it runs: filtering on or off, its share of lookups blocked, the number of lookups and the networks it filters. Each card has a button that opens its settings.
 - With the internet side and a local network in one address range (for example the provider's router at 10.0.10.1 and the local network 10.0.0.1/16), devices on the network reach the provider's router again.
+- **Adapter names stay put across updates.** eth0, eth1 and so on stay tied to their network cards after a system update. Before, the names were given anew in the order the new kernel found the cards, and two could swap under the router, the firewall and AdGuard Home.
+- The network map and the router list show the DHCP range with whole addresses (10.0.4.1 - 10.0.5.254), not only their last part.
 
 ### 🖥️ Interface
 - Pages load much faster: the interface asks the box several things at once instead of one after another, and asks only once when several parts of a page want the same answer. The Overview is ready in about a second and a half instead of almost four.
@@ -21,12 +23,15 @@ What each Ignis release brings, the newest first.
 - Confirmations show as a short message at the top middle, over the header, for five seconds, several below each other, on every page: also in AdGuard Home, AI, Sync and the two-factor settings, where they were a box inside the page. Errors stay beside what failed.
 - Times follow the 12 or 24-hour clock of your profile everywhere: AdGuard Home's query log and lists, 21 more apps, the Firewall page, app tokens, deduplication and WiFi.
 - Monitor: a single graphics card is named once, in its card's header, with its figures right in the card.
+- When Ignis cannot be reached, one message at the top says so, instead of "Failed to fetch" beside every card on the page.
 - Firewall: with the router on, its adapter to the internet counts as an Internet adapter, so Protection no longer warns that the blocklists match nothing.
 
 ### 🧩 Apps
 - AI: Providers, API and the engine moved behind the gear beside the ?, together with Acceleration and the engine log. The page's own tabs are Overview, Chat and Models.
 - AI: the ROCm card said "Not ready" with ROCm installed, since Ollama names its ROCm part by version now (rocm_v7_2).
 - AI: the hint about integrated graphics says plainly that they are often slower than the processor cores themselves.
+- AI: Getting started can be hidden until the next sign-in, or for good for your account, as on the Overview.
+- AI: the Discard and Save buttons under the engine settings have their usual size again.
 
 ## 26.12.05
 
