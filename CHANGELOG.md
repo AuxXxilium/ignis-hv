@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.06
+
+*2026-12-06*
 
 ### 🌐 Network
 - **The router is set up in one place again.** Network & Firewall has its Router & DHCP pane back: the internet connection and every local network with its address, DHCP range and devices, on one page instead of spread over each network's card.
