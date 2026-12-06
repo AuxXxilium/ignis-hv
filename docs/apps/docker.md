@@ -32,6 +32,7 @@ The **1-Click** tab shows two lists. The **?** in the page header opens its help
   * **Open** opens the app in a new browser tab, on its own port. It shows only while the app runs.
   * **Start** and **Stop** start and stop all of the app's containers.
   * **Update** downloads the newest version and restarts the app with it. Its data, ports, folders and passwords stay.
+  * **Options**, on an app with folders, chooses other folders; **Apply** installs the app again with them and keeps the rest. What is in the old folder stays there. Stirling-PDF has one, for automatic processing: put it on a volume or in a share, and its pipeline processes the files you drop into the folders it watches there.
   * **Remove** takes the app away. Its data stays unless you tick **Also delete its data**.
   * A **GPU:** line names the graphics card the app is given: Intel or AMD, or NVIDIA when the NVIDIA GPU app runs. Whether the app uses it (hardware transcoding in Jellyfin or Plex, for example) you switch on in the app's own settings.
 

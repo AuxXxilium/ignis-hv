@@ -101,7 +101,7 @@ A new Ignis opens on the **Overview** with a **Getting started** box. Each step 
 
 <img alt="The Overview: the hardware, the network cards, the drives and what runs" src="../assets/guide/overview.png" width="100%">
 
-The **Overview** is the box at a glance: its key numbers at the top, then **This appliance** with the Ignis version and whether an update is out, a picture of the board, tiles for the processor, board, BIOS, memory, kernel, graphics card and UPS, and every network card (with its driver) and drive (with its type and size). Below are **What's running**, **System Health** and **Recent**, and the apps on this appliance.
+The **Overview** is the box at a glance: its key numbers at the top, then **This appliance** with the Ignis version and whether an update is out, a picture of the board, tiles for the processor, board, BIOS, memory, kernel, graphics card and UPS, and every network card (with its driver) and drive (with its type and size). Below are **What's running**, **System Health** and **Recent**, and the apps on this appliance. A line under **Recent** can be marked read with the check beside it, or all at once with **Mark all as read**; it then leaves the card in every browser you sign in from, while the bell keeps it.
 
 ### The sidebar
 
@@ -116,6 +116,8 @@ The sidebar on the left has every page, in groups. Each group can be folded away
 **Passthrough** is behind the gear of **Virtual Machines**, and the networks of your machines are cards under **Network & Firewall › Networks**.
 
 Which pages you see depends on your permissions: someone who may only use their machines sees only those pages.
+
+The browser's **Back** and **Forward** buttons move between the pages you opened (in the classic layout; the desktop layout leaves them to the browser).
 
 ### The page header
 

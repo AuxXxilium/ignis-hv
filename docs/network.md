@@ -1,11 +1,12 @@
 # 🌐 Network
 
-Everything about networks is on one page: **Network & Firewall**, in the **Host** group of the sidebar. It has four tabs:
+Everything about networks is on one page: **Network & Firewall**, in the **Host** group of the sidebar. It has five tabs:
 
 | Tab | What it is for |
 | :-- | :-- |
 | **Overview** | A map of the internet, Ignis and your networks with their devices, and the firewall's switch |
 | **Networks** | A card for every network card, WiFi card and network of your machines, each with all its settings |
+| **Router & DHCP** | Ignis as the router: the internet connection, your local networks, the addresses handed out on them and every device |
 | **Firewall** | Who may reach Ignis, and what it turns away: **Access**, **Protection**, **Outgoing**, **Port forwards** and **Blocked** |
 | **Network boot** | Computers on your network can start from Ignis |
 
@@ -15,7 +16,9 @@ The router and the firewall have help of their own, behind the **?** of their ta
 
 <img alt="Network &amp; Firewall › Overview: the internet, Ignis and the local networks with their devices on a map" src="../assets/guide/network-overview.png" width="100%">
 
-The **Overview** draws your network: the internet, Ignis with its firewall, and every network as a card with its address range, DHCP and the devices on it. **List** shows the same as a list. A click on a network opens its settings under **Networks**; a right-click (or **⋯**) opens a quick menu, for example to give a device a name or always the same address.
+The **Overview** draws your network: the internet, Ignis with its firewall, and every network as a card with its address range, DHCP and the devices on it. **List** shows the same as a list. A click on a network that hands out addresses opens its devices under **Router & DHCP**, the list filtered to that network; a network without DHCP opens its settings under **Networks**. A right-click (or **⋯**) opens a quick menu, for example to give a device a name or always the same address. Under a network with many devices, **+ 22 more** (or however many there are) shows all of them, the online ones first. While [AdGuard Home](apps/adguard.md) runs, its card sits beside the firewall's, with its share of blocked lookups and **Open AdGuard Home**.
+
+The browser's **Back** and **Forward** buttons move between the tabs of Network & Firewall, as they do between the pages of Ignis.
 
 **Firewall on**, at the top of the Overview, switches the firewall on or off.
 
@@ -75,14 +78,14 @@ Machines on a bridged or VLAN network pass IPv6 between themselves and your home
 
 ### Router and DHCP
 
-Ignis can be the router of your home or office: one network card to the internet, the others as local networks. Open a network's **Router & DHCP** and switch on **Use this appliance as the router of its local networks** (the same switch in every network).
+Ignis can be the router of your home or office: one network card to the internet, the others as local networks. Open the **Router & DHCP** tab (or a network's own **Router & DHCP** section) and switch on **Use this appliance as the router of its local networks**.
 
-* **This network is the router's connection to the internet** makes that card the **adapter to the internet**. It gets its address from your provider by DHCP, and is closed from the outside except for your port forwards, while the firewall is on
+* **This network is the router's connection to the internet** makes that card the **adapter to the internet**. It gets its address **From the provider (DHCP)**, or a **Fixed address** with its **Gateway** and **DNS servers**, for example when Ignis sits behind another router. It is closed from the outside except for your port forwards, while the firewall is on
 * Every other card can be a **Local network** with the **Address of this appliance** on it (for example `192.168.10.1/24`) and, with **DHCP server** on, a range of addresses for its devices (**DHCP: first address**, **DHCP: last address**). The DHCP server is off until you switch it on
 * **Internet** lets a network's devices out to the internet. **May reach** lets them open connections to another local network. A network with neither is on its own, which suits cameras and smart-home devices
 * **Devices** lists every device on the network. Give one a **name** of your own, and **Always the same address** to keep its address fixed
 
-The [AdGuard Home](apps/adguard.md) app can answer the DNS of your local networks and filter ads for them.
+The [AdGuard Home](apps/adguard.md) app can answer the DNS of your local networks and filter ads for them, also for devices that are set to another DNS server (**Send all DNS through AdGuard Home** in its settings).
 
 ## The firewall
 
@@ -107,10 +110,10 @@ Changes wait in one bar at the bottom of the page; **Save and apply** saves them
 
 ### The other firewall tabs
 
-* **Protection**: blocklists (Spamhaus DROP and FireHOL level 1), whole countries, blocking addresses that scan for open ports with the firewall's log beside them, and **Unusual traffic**, which learns what is normal on your network and tells you what is not. With the [AI](apps/ai.md) app installed, **Explain** describes a finding in plain words; the page offers the small model made for it (about 3 GB, no graphics card needed)
+* **Protection**: blocklists (Spamhaus DROP and FireHOL level 1) and whole countries, updated every hour, 6 or 12 hours, day or week, or only by hand; blocking addresses that scan for open ports, with the firewall's log beside them; and **Unusual traffic**, which learns what is normal on your network and tells you what is not. **Block** on a finding asks for how long; findings about addresses you always allow go to a list of their own. With the [AI](apps/ai.md) app installed, **Explain** describes a finding in plain words, and **Review by AI** can judge new findings on a timer and, if you let it, block attackers from the internet. The page offers the small model made for it (about 3 GB, no graphics card needed)
 * **Outgoing**: what Ignis itself, and the networks of your machines and containers, may reach
 * **Port forwards**: connections from the internet sent on to a device or machine behind Ignis (**Add a port forward**)
-* **Blocked**: what was turned away, and the addresses blocked right now
+* **Blocked**: what was turned away, and the addresses blocked right now. Each address shows the country it is registered in (its name on hover), or **your network** for your own devices. Ignis looks this up itself, from the address lists the internet registries publish; no address is sent anywhere
 
 Each network card's **Zone** (**Home**, the default, or **Internet**) and its **Links** to other cards are in that card's settings under **Networks**.
 

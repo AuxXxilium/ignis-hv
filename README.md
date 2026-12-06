@@ -61,7 +61,7 @@ Ignis turns a PC or server into a small, dedicated host for virtual machines, co
 ### 🌐 Network
 
 * **One card per network**: every network card, WiFi card and network for your machines is a card under **Network & Firewall › Networks**, with its address, zone, router role and who is attached. Make private networks, bridges that put machines straight on your network, or a VLAN from your switch for them
-* **Network & Firewall**: Ignis's own addresses, a firewall in plain words that decides who reaches which service (and through which network card), blocklists, countries and port scans, port forwards, and a **router**: one network card to the internet, the others as local networks. Each local network can reach the internet or stay local only, may or may not reach the other local networks, and gets its own DHCP range if you switch it on. A device list shows who is connected, with names of your own and fixed addresses
+* **Network & Firewall**: Ignis's own addresses, a firewall in plain words that decides who reaches which service (and through which network card), blocklists, countries and port scans, port forwards, and a **router**: one network card to the internet, the others as local networks. Each local network can reach the internet or stay local only, may or may not reach the other local networks, and gets its own DHCP range if you switch it on. A device list shows who is connected, with names of your own and fixed addresses. Blocked addresses show the country they are registered in, looked up on Ignis itself
 * **Network boot**: Ignis can start the computers on your network over the network, BIOS and UEFI alike: Ignis Recovery, ISOs from Storage, or netboot.xyz's menu. One switch turns it on
 * **HTTPS**: with your own certificate or a free one from Let's Encrypt
 
@@ -226,7 +226,7 @@ Reach your home network from anywhere with WireGuard, OpenVPN, IPsec or Tailscal
 
 #### 🚫 AdGuard Home
 
-Blocks ads and trackers for your whole network as its DNS server, on the network cards you choose.
+Blocks ads and trackers for your whole network as its DNS server, on the network cards you choose. Where Ignis is the router, it can answer every DNS lookup itself, also from devices set to another DNS server. It keeps its own program up to date, and goes back to the version before if a new one does not start.
 
 **Use it for:** fewer ads and trackers on every device at home, smart TVs included; keeping children away from adult sites; seeing which device talks to where.
 
@@ -421,7 +421,7 @@ Ignis keeps two things apart: **the system**, which each update replaces as a wh
 
 Every page has a **?** button with help for that page, and a page with settings has a gear button right beside it.
 
-Pick the look you like from the account menu: a design (Ignis Light, Ignis Dark, which a new browser starts with, or a wallpaper such as northern lights, mountains, waves or dunes, each with the light or dark look it suits, or a picture of your own), an accent colour, and either the classic layout with a sidebar or a **desktop** where every page opens in a window of its own, with a taskbar. Both layouts share one top bar, and the layout looks the same whether you choose solid or glass boxes. Each group in the sidebar has its own colour, pages show their key numbers at the top, and whatever runs has a coloured edge for its state, with live CPU and memory rings for machines and containers. Language and clock are **Automatic** unless you pick them: the language of the country your time zone is in, and its 12- or 24-hour clock. Your choice and your desktop's icons and wallpaper are saved with your account, so every browser shows the same. The account menu is also where you restart or shut down Ignis, if your account may. Settings are switches, and a short note at the bottom of the screen confirms what you saved. The address bar shows just Ignis's address, whatever page you are on.
+Pick the look you like from the account menu: a design (Ignis Light, Ignis Dark, which a new browser starts with, or a wallpaper such as northern lights, mountains, waves or dunes, each with the light or dark look it suits, or a picture of your own), an accent colour, and either the classic layout with a sidebar or a **desktop** where every page opens in a window of its own, with a taskbar. Both layouts share one top bar, and the layout looks the same whether you choose solid or glass boxes. Each group in the sidebar has its own colour, pages show their key numbers at the top, and whatever runs has a coloured edge for its state, with live CPU and memory rings for machines and containers. Language and clock are **Automatic** unless you pick them: the language of the country your time zone is in, and its 12- or 24-hour clock. Your choice and your desktop's icons and wallpaper are saved with your account, so every browser shows the same. The account menu is also where you restart or shut down Ignis, if your account may. Settings are switches, and a short note at the bottom of the screen confirms what you saved. The address bar shows just Ignis's address, whatever page you are on, and in the classic layout the browser's Back and Forward buttons move between the pages you opened.
 
 ### 📸 A look inside
 

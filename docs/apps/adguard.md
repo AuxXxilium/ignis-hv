@@ -34,7 +34,9 @@ The **?** on the page opens its help. Right-click a row, a tile or a box (or pre
 
 * **Upstream DNS servers**: where AdGuard Home asks for everything it does not block, one per line: a plain address (`9.9.9.9`), DNS over HTTPS (`https://…/dns-query`) or DNS over TLS (`tls://…`). A new install uses Cloudflare over HTTPS.
 * **Network adapters**: AdGuard Home answers DNS only on the network cards you tick, and always for Ignis itself. A card that Web Station's DNS server uses shows **used by …**; **Give to AdGuard Home** takes it over. Press **Save**.
-* **AdGuard's own interface**: its **Port** (3000 to begin with) and **Reachable from the network**, off on a new install. **Save and restart** applies both. The sign-in for that interface is shown here, with **Show** and **Change password**.
+* **Send all DNS through AdGuard Home**: devices on the ticked networks that ask another DNS server, such as 8.8.8.8, get AdGuard Home's answer anyway, so a device with its own DNS setting is filtered too. **Also block DNS over TLS** refuses port 853, so devices fall back to plain DNS. Both work on networks Ignis is the router of, are off to begin with, and stop when AdGuard Home stops. DNS over HTTPS inside a browser cannot be caught this way: switch it off in the browser.
+* **AdGuard's own interface**: its **Port** (3000 to begin with) and **Reachable from the network**, off on a new install. **Save** applies both and restarts AdGuard Home. The sign-in for that interface is shown here, with **Show** and **Change password**.
+* **AdGuard Home program**: the version running, and whether it came with the package or was updated here. **Look for a new version** checks AdGuard's releases every week (the default), every day, or only when you press **Check now**. A new version is downloaded, checked against the checksums AdGuard publishes, and started with your settings kept; if it does not answer within a minute, the version before comes back.
 
 **Open AdGuard Home ↗** in the page header opens AdGuard's own interface for everything else. It is shown while that interface is **Reachable from the network**.
 
@@ -52,7 +54,7 @@ On the **Schedules** page, AdGuard Home offers two tasks: **Protection on or off
 * A device whose ads are not blocked is not asking AdGuard Home. Check its DNS server and look for it in the **Query log**. A browser with its own secure DNS switched on goes around any DNS server on your network.
 * **port 53 is in use by dnsmasq**: turn dnsmasq off under **System › Services**, then enable AdGuard Home again. If another program answers DNS on a network card, untick that card under **Network adapters**.
 * AdGuard Home and Web Station's DNS server can run side by side, each on its own network card. On the cards AdGuard Home keeps, lookups for your Web Station domains are passed on to Web Station.
-* While AdGuard Home is not running, the page shows only **Network adapters** and **AdGuard's own interface**, because a taken port or card is the usual reason it does not start.
+* While AdGuard Home is not running, the page shows only **Network adapters**, **AdGuard's own interface** and **AdGuard Home program**, because a taken port or card is the usual reason it does not start.
 * AdGuard's own interface reaches more than this page and speaks plain HTTP unless you switch encryption on in its own settings. Leave **Reachable from the network** off if you do not use it, and never open its port to the internet.
 * Updates keep the settings, query log, statistics and block lists. **Uninstall** on the Extensions page deletes all of it.
 
