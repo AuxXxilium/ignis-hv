@@ -2,6 +2,18 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+### 🌐 Network
+- **The router is set up in one place again.** Network & Firewall has its Router & DHCP pane back: the internet connection and every local network with its address, DHCP range and devices, on one page instead of spread over each network's card.
+- **The internet side can have a fixed address.** Router & DHCP takes a fixed address for the adapter to the internet, with its gateway and DNS servers, for example when Ignis sits behind another router. Until now it always asked the provider by DHCP.
+- **DNS servers beside a fixed address.** A network card set to a fixed address now shows the DNS servers right there, and fills in the gateway when the field is empty. A warning says so when no adapter gets a DNS server at all, because then Ignis cannot look up names.
+
+### 🧩 Apps
+- AI: Providers, API and the engine moved behind the gear beside the ?, together with Acceleration and the engine log. The page's own tabs are Overview, Chat and Models.
+- AI: the ROCm card said "Not ready" with ROCm installed, since Ollama names its ROCm part by version now (rocm_v7_2).
+- AI: the hint about integrated graphics says plainly that they are often slower than the processor cores themselves.
+
 ## 26.12.05
 
 *2026-12-05*
