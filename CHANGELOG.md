@@ -12,6 +12,7 @@ What each Ignis release brings, the newest first.
 - Blocklists and countries update on their own at the interval you choose: every hour, 6 or 12 hours, day (as before) or week, or only by hand.
 - "Turned away" counts since the firewall started and shows the same number on the Overview and on Blocked. It went back to 0 after every save, and the Overview kept the number from when the page opened.
 - The Overview of Network & Firewall shows AdGuard Home beside the firewall while it runs: filtering on or off, its share of lookups blocked, the number of lookups and the networks it filters. Each card has a button that opens its settings.
+- Unusual traffic: findings you allowed move to a list of their own below the open ones, and Block asks for how long: the block time you set (longer each time the address comes back), an hour, a day, a week or until you lift it.
 - With the internet side and a local network in one address range (for example the provider's router at 10.0.10.1 and the local network 10.0.0.1/16), devices on the network reach the provider's router again.
 - **Adapter names stay put across updates.** eth0, eth1 and so on stay tied to their network cards after a system update. Before, the names were given anew in the order the new kernel found the cards, and two could swap under the router, the firewall and AdGuard Home.
 - The network map and the router list show the DHCP range with whole addresses (10.0.4.1 - 10.0.5.254), not only their last part.
@@ -23,6 +24,8 @@ What each Ignis release brings, the newest first.
 - Confirmations show as a short message at the top middle, over the header, for five seconds, several below each other, on every page: also in AdGuard Home, AI, Sync and the two-factor settings, where they were a box inside the page. Errors stay beside what failed.
 - Times follow the 12 or 24-hour clock of your profile everywhere: AdGuard Home's query log and lists, 21 more apps, the Firewall page, app tokens, deduplication and WiFi.
 - Monitor: a single graphics card is named once, in its card's header, with its figures right in the card.
+- Monitor: a long graphics card name shortens in the card's header instead of running past the card; the whole name shows on hover.
+- Shortcuts where a card only said where to go: the blocked port scanners and sign-in bans, Explain without the AI running, the graphics card and UPS tiles on the Overview, each app under Sign-in protection, VPN's notes on access and networks, and the NVIDIA hints in Media and AI.
 - When Ignis cannot be reached, one message at the top says so, instead of "Failed to fetch" beside every card on the page.
 - Firewall: with the router on, its adapter to the internet counts as an Internet adapter, so Protection no longer warns that the blocklists match nothing.
 
