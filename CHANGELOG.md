@@ -8,12 +8,19 @@ What each Ignis release brings, the newest first.
 - **The router is set up in one place again.** Network & Firewall has its Router & DHCP pane back: the internet connection and every local network with its address, DHCP range and devices, on one page instead of spread over each network's card.
 - **The internet side can have a fixed address.** Router & DHCP takes a fixed address for the adapter to the internet, with its gateway and DNS servers, for example when Ignis sits behind another router. Until now it always asked the provider by DHCP.
 - **DNS servers beside a fixed address.** A network card set to a fixed address now shows the DNS servers right there, and fills in the gateway when the field is empty. A warning says so when no adapter gets a DNS server at all, because then Ignis cannot look up names.
+- **Unusual traffic reviewed by AI on a timer.** Under Unusual traffic you can let the local AI look at new findings every 10, 15 or 30 minutes, hourly, every 6 hours or daily. The model only judges; what happens is your setting: only judge, block attackers from the internet, or also cut a device off from the internet for an hour when its own numbers are far out of the ordinary. At most five steps a run, and the bell tells you about each.
+- Blocklists and countries update on their own at the interval you choose: every hour, 6 or 12 hours, day (as before) or week, or only by hand.
+- "Turned away" counts since the firewall started and shows the same number on the Overview and on Blocked. It went back to 0 after every save, and the Overview kept the number from when the page opened.
+- The Overview of Network & Firewall shows AdGuard Home beside the firewall while it runs: filtering on or off, its share of lookups blocked, the number of lookups and the networks it filters. Each card has a button that opens its settings.
+- With the internet side and a local network in one address range (for example the provider's router at 10.0.10.1 and the local network 10.0.0.1/16), devices on the network reach the provider's router again.
 
 ### 🖥️ Interface
 - Pages load much faster: the interface asks the box several things at once instead of one after another, and asks only once when several parts of a page want the same answer. The Overview is ready in about a second and a half instead of almost four.
 - System Health answers in half the time: the driver check reads every app's details in one go.
 - No thin edge around boxes in the light designs either: the current page in the sidebar, dialogs, menus, messages, widgets, windows and tab bars are set apart by their shadow alone, as in the dark ones.
-- Confirmations show as a short message at the bottom on every page, also in AdGuard Home, AI, Sync and the two-factor settings, where they were a box inside the page. Errors stay beside what failed.
+- Confirmations show as a short message at the top middle, over the header, for five seconds, several below each other, on every page: also in AdGuard Home, AI, Sync and the two-factor settings, where they were a box inside the page. Errors stay beside what failed.
+- Times follow the 12 or 24-hour clock of your profile everywhere: AdGuard Home's query log and lists, 21 more apps, the Firewall page, app tokens, deduplication and WiFi.
+- Monitor: a single graphics card is named once, in its card's header, with its figures right in the card.
 - Firewall: with the router on, its adapter to the internet counts as an Internet adapter, so Protection no longer warns that the blocklists match nothing.
 
 ### 🧩 Apps
