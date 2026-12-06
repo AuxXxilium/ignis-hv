@@ -16,6 +16,7 @@ What each Ignis release brings, the newest first.
 - With the internet side and a local network in one address range (for example the provider's router at 10.0.10.1 and the local network 10.0.0.1/16), devices on the network reach the provider's router again.
 - **Adapter names stay put across updates.** eth0, eth1 and so on stay tied to their network cards after a system update. Before, the names were given anew in the order the new kernel found the cards, and two could swap under the router, the firewall and AdGuard Home.
 - The network map and the router list show the DHCP range with whole addresses (10.0.4.1 - 10.0.5.254), not only their last part.
+- On the network map, "+ 22 more" under a network opens the list of all its devices, the online ones first; Show fewer folds it again.
 
 ### 🖥️ Interface
 - Pages load much faster: the interface asks the box several things at once instead of one after another, and asks only once when several parts of a page want the same answer. The Overview is ready in about a second and a half instead of almost four.
