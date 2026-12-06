@@ -57,6 +57,9 @@ What each Ignis release brings, the newest first.
 - App Station: Stirling-PDF gets a folder for automatic processing, on a volume or in a share. Files put in it are processed by its pipeline and the results land beside them. An installed app's folders can now be changed under Options; Apply installs it again with the new folders and keeps everything else.
 - **Timed scans on the Antivirus page.** The overview has a Timed scans card: add a scan with its days, time and what to scan, switch one off or on, change or delete it, in the same dialog as on the Schedules page. They are Schedules tasks and are listed there too.
 
+### 💻 System
+- The power button now works on laptops, mini PCs, tablets and handhelds that send it the newer way (Modern Standby: AMD Ryzen and Intel machines from about 2018 on, Lenovo Legion Go and similar): a press shuts Ignis down. Desktops, servers and virtual machines already worked.
+
 ## 26.12.05
 
 *2026-12-05*
