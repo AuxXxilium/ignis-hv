@@ -18,6 +18,7 @@ What each Ignis release brings, the newest first.
 - The network map and the router list show the DHCP range with whole addresses (10.0.4.1 - 10.0.5.254), not only their last part.
 - On the network map, "+ 22 more" under a network opens the list of all its devices, the online ones first; Show fewer folds it again.
 - On the network map, a click on a network that hands out addresses opens its devices on Router & DHCP, the list filtered to that network; a network without DHCP opens its settings as before.
+- Firewall: the addresses under Blocked show the country they are registered in, with its name on hover, or "your network" for your own devices. Ignis looks this up itself, from the address lists the five internet registries publish, refreshed once a month; no address is sent anywhere.
 - **All DNS through AdGuard Home.** A new switch in AdGuard Home's settings answers every DNS lookup from the networks it filters itself, also from devices set to another DNS server such as 8.8.8.8. Beside it, DNS over TLS (port 853) can be blocked, so devices fall back to plain DNS. Both work on networks Ignis is the router of, are off by default, and stop when AdGuard Home stops.
 - **AdGuard Home keeps its program up to date.** Once a week (or daily, or only when you press Check now) it looks for a new AdGuard Home release, checks the download against AdGuard's published checksums and switches over, keeping its settings. If the new version does not start within a minute, the one before comes back.
 
