@@ -13,6 +13,8 @@ What each Ignis release brings, the newest first.
 - Pages load much faster: the interface asks the box several things at once instead of one after another, and asks only once when several parts of a page want the same answer. The Overview is ready in about a second and a half instead of almost four.
 - System Health answers in half the time: the driver check reads every app's details in one go.
 - No thin edge around boxes in the light designs either: the current page in the sidebar, dialogs, menus, messages, widgets, windows and tab bars are set apart by their shadow alone, as in the dark ones.
+- Confirmations show as a short message at the bottom on every page, also in AdGuard Home, AI, Sync and the two-factor settings, where they were a box inside the page. Errors stay beside what failed.
+- Firewall: with the router on, its adapter to the internet counts as an Internet adapter, so Protection no longer warns that the blocklists match nothing.
 
 ### 🧩 Apps
 - AI: Providers, API and the engine moved behind the gear beside the ?, together with Acceleration and the engine log. The page's own tabs are Overview, Chat and Models.
