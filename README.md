@@ -20,7 +20,6 @@ Install it once, then manage everything from your browser.
 
 > [!IMPORTANT]
 > * Ignis is a **complete system** for the machine it runs on. It is installed to the machine's own disks and does not run alongside another operating system.
-> * Ignis is free and will stay free forever.
 
 > [!WARNING]
 > Installing Ignis **erases every disk you select** for it. Back up anything on those disks first. The project is released for educational and learning purposes only, and I'm not liable for damage or loss of any kind.
