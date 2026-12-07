@@ -10,6 +10,8 @@ What each Ignis release brings, the newest first.
 - **Antivirus:** a running scan shows what is being scanned and since when, a real progress bar with the number of files, the percent and the time left, and Stop beside it. In the settings, what a full scan covers is two cards: **Scanned** and **Left out**. The Last scan tile counts a stopped scan too instead of saying "None yet".
 
 ### 🌐 Network
+- **Networks is the one place for every network**, grouped: this appliance's adapters (each with the virtual networks on it), virtual networks for machines and LXC, and Docker's networks, which moved here from Containers. Up to four cards side by side on a wide screen, each with its state in its corner.
+- **New network** also makes a Docker network. Right-click an adapter for **New network**: a bridge, a VLAN (for the machines or for this appliance) or a bond on that adapter, with the adapter already chosen; right-click the empty space for every kind. The gear holds only DNS servers, IPv6 and the WiFi country; VLANs and bonds are made and removed on their own cards.
 - Clicking **Networks** while an adapter is open takes you back to the list of networks.
 - On the network map, a click on a network the router serves opens Router & DHCP with its device list. Its settings are in its menu (⋯ or right-click). Other networks still open their settings.
 - An adapter's "Default route" switch is now called **Internet** and says what it does: whether this appliance goes to the internet through this adapter or through another one. The firewall and DNS stay as they are. On the adapters the router uses, the switch is gone: the router decides there.
