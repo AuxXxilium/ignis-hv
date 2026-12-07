@@ -7,7 +7,7 @@ What each Ignis release brings, the newest first.
 ### 🧩 Apps
 - **Git Server (new):** your own Git server on the appliance, with private repositories you push to and clone over HTTPS or SSH, and repositories brought over from GitHub. For each repository you choose what goes to GitHub: its code (kept in step by itself after every push, or with **Send code now**), its releases with their files, both, or nothing.
 - **Backup & Sync:** a task can now back up **Apps on this appliance**, starting with the Git Server: its repositories, releases and settings. Under Restore, **Restore into the app** puts an app's data back while the app keeps the data it had before for 7 days, and the bell tells you when it is done.
-- **Antivirus:** a running scan shows what is being scanned and since when, a real progress bar with the number of files, the percent and the time left, and Stop beside it. In the settings, what a full scan covers is two cards: **Scanned** and **Left out**.
+- **Antivirus:** a running scan shows what is being scanned and since when, a real progress bar with the number of files, the percent and the time left, and Stop beside it. In the settings, what a full scan covers is two cards: **Scanned** and **Left out**. The Last scan tile counts a stopped scan too instead of saying "None yet".
 
 ### 🌐 Network
 - Clicking **Networks** while an adapter is open takes you back to the list of networks.
@@ -23,6 +23,8 @@ What each Ignis release brings, the newest first.
 - The Monitor and History boards keep their fixed layout: the card size menu and moving cards by drag and drop are gone.
 - Tidier pages: **CPU & memory** has the governor, turbo, frequency limits and cores in one card. **Fans** shows four fans to a row. The **mail server** is one card, with the test email beside Save. **Update** has this appliance and the published updates in one card, beside Install an update.
 - The notifications list has the same glass look as the user menu.
+- **Status at a glance:** a card with a state shows it as a coloured line along its upper-right corner with a soft glow: green when it runs or is fine, amber for a warning or a pause, red when something failed or was found, blue (breathing) while it is busy, grey when stopped. Virtual machines, LXC and containers use it instead of the stripe down the left, and so do Antivirus (scan and virus definitions), the Firewall and AdGuard Home on the network overview, and the apps' pages.
+- On the network overview, AdGuard Home's pill says **active** like the Firewall's.
 
 ### 🧹 Smaller fixes
 - Deleting a disk image under Storage no longer fails with "internal error" once a virtual machine exists. The same applied to converting or moving an image with "delete the source". A Let's Encrypt request that fails now shows Let's Encrypt's reason instead of "internal error".
