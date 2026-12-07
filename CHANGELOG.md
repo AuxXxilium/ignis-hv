@@ -9,10 +9,33 @@ What each Ignis release brings, the newest first.
 - The number of connections turned away keeps counting across restarts and system updates, like AdGuard Home's statistics, instead of starting again at 0.
 - **Always allowed and Trusted devices are one list.** Choose devices of your network from the list (they are kept by their MAC address, so a new address does not matter) or type an address, a network, a range like 192.168.1.10-192.168.1.50 (or 192.168.1.10-50) or a wildcard like 192.168.1.* or 10.0.*. The list shows your network and the internet as two groups. Your trusted devices move onto Always allowed by themselves.
 - Port-scan detection no longer blocks the servers your network talks to after the router restarts. Their replies, still arriving for connections the router had forgotten, were counted as a scan: Ignis blocked servers like Anthropic's and Meta's for the block time. A scan sent from such a server port is still caught.
+- **Sign-in protection is now under Network & Firewall**, next to the Firewall. Links and bookmarks to its old place under System still lead there. Its settings use the card's full width, and two of them are switches now.
+
+### 🌐 Network
+- **One way to save.** Switches take effect at once. Everything else is saved with one bar at the bottom of the page (Discard and Save), which only shows while something is unsaved. Leaving a page with unsaved changes asks first.
+- On the network map, a click on a network always opens its settings. A network the router serves has a **Devices** button with the number of devices.
+- DNS servers are set in one place, behind the Networks gear. The other places show them with a **Change** button that goes there.
+- **DNS for devices:** each local network with a DHCP server gives its devices the same DNS as this appliance, AdGuard Home (when installed) or servers of your own.
+- New networks, VLANs and bonds are all made in the **New network** dialog. A VLAN asks whether it is for virtual machines or for the appliance itself.
+- The router's switches say what they do: **Allow internet access** and **Allow access to** another network. AdGuard Home's block lists are switches too.
 
 ### 🎨 Interface
 - On a phone a round menu button in the lower right corner opens and closes the navigation, within reach of your thumb. The three layout buttons in the top bar are left out there.
 - When the Overview's numbers don't fit on one line (a phone, a narrow window), the line between the hardware and the appliance runs across the page instead of standing beside a tile.
+- **Sliders:** the CPU frequency limits, the fan speed, the lowest notification level, the screen lock time, Surveillance's sensitivity, frame rate and threads, and the Local Desktop's scale are sliders now. A choice of fixed steps looks like a long switch with a dot for each step.
+- Questions on extension pages (Mail Server, Web Station, VPN, Webmail, Speedtest) appear in Ignis' own dialog instead of the browser's. Removing a mailbox asks whether to delete its mail as well, with buttons that say what they do.
+- Where a note only named another place, a button now takes you there: an extension that is off opens Extensions, an empty list offers its next step.
+- The bell and the Overview's Recent list share what you have read: clearing a message in one clears it in the other.
+- **Users:** editing an account and its profile is one dialog with three tabs (Account, Permissions, Profile) and one Save.
+- **Virtual Machines:** Host devices is a view beside Machines instead of hiding behind the gear, in plain words (Device group, On its own, Moves with others).
+- Plainer words in many places: Time, Update (Download, Ready to apply), Services and the Firewall page. Confirmations such as Saved appear as a short message at the bottom.
+
+### 🧩 Apps
+- **Web Station:** the web server and the PHP defaults are in the settings behind the gear, and the Mail tab is gone (a website still has Add mail). Web Station, Mail Server and Webmail share one list of certificates.
+- **Surveillance:** adding a camera starts with how to find it (on the network, by brand, or by its stream address) and keeps the rest under Advanced. The camera dialog no longer fails when it opens before the settings have loaded.
+- **TVs and players** have their settings in one place: Media Runtime, TV and players. Video Station, Photos and Audio Station keep only "Offer these folders to TVs", with a button that goes there. While no app offers a folder yet, the switch says "Waiting for a folder" instead of "Off".
+- **Schedules:** Photos, Video Station and every website show their scheduled tasks. Game Servers' start, stop and console commands are scheduled in Schedules, with **Move to Schedules** for older daily tasks. Speedtest can run on a schedule.
+- The Extensions page shows which NVIDIA extension fits your graphics card (NVIDIA GPU Legacy for Maxwell, Pascal and Volta, NVIDIA GPU for Turing and newer), and Media Runtime names it.
 
 ## 26.12.07
 
