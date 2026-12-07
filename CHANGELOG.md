@@ -7,8 +7,8 @@ What each Ignis release brings, the newest first.
 ### 🛡️ Firewall
 - A blocked port scanner and an address banned after failed sign-ins have an "Always allow" button beside Unblock and Unban: it puts the address on the Always allowed list and lifts its block at once.
 - The number of connections turned away keeps counting across restarts and system updates, like AdGuard Home's statistics, instead of starting again at 0.
-- Always allowed and Trusted devices take a range of addresses, like 192.168.1.10-192.168.1.50 (or 192.168.1.10-50), besides single addresses and networks. Trusted devices has a field for it under the device list.
-- Port-scan detection no longer blocks the servers your network talks to after the router restarts. Their replies, still arriving for connections the router had forgotten, were counted as a scan: Ignis blocked servers like Anthropic's and Meta's for the block time.
+- **Always allowed and Trusted devices are one list.** Choose devices of your network from the list (they are kept by their MAC address, so a new address does not matter) or type an address, a network, a range like 192.168.1.10-192.168.1.50 (or 192.168.1.10-50) or a wildcard like 192.168.1.* or 10.0.*. Your trusted devices move onto Always allowed by themselves.
+- Port-scan detection no longer blocks the servers your network talks to after the router restarts. Their replies, still arriving for connections the router had forgotten, were counted as a scan: Ignis blocked servers like Anthropic's and Meta's for the block time. A scan sent from such a server port is still caught.
 
 ### 🎨 Interface
 - On a phone a round menu button in the lower right corner opens and closes the navigation, within reach of your thumb. The three layout buttons in the top bar are left out there.
