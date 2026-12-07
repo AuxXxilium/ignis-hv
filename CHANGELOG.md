@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.07.1
+
+*2026-12-07*
 
 ### 🛡️ Firewall
 - A blocked port scanner and an address banned after failed sign-ins have an "Always allow" button beside Unblock and Unban: it puts the address on the Always allowed list and lifts its block at once.
