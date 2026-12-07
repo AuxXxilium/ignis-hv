@@ -25,10 +25,23 @@ What each Ignis release brings, the newest first.
 - The Monitor and History boards keep their fixed layout: the card size menu and moving cards by drag and drop are gone.
 - Tidier pages: **CPU & memory** has the governor, turbo, frequency limits and cores in one card. **Fans** shows four fans to a row. The **mail server** is one card, with the test email beside Save. **Update** has this appliance and the published updates in one card, beside Install an update.
 - The notifications list has the same glass look as the user menu.
-- **Status at a glance:** a card with a state shows it as a coloured line along its upper-right corner with a soft glow: green when it runs or is fine, amber for a warning or a pause, red when something failed or was found, blue (breathing) while it is busy, grey when stopped. Virtual machines, LXC and containers use it instead of the stripe down the left, and so do Antivirus (scan and virus definitions), the Firewall and AdGuard Home on the network overview, and the apps' pages.
+- **Status at a glance:** a card with a state shows it as a coloured line along its upper-right corner with a soft glow: green when it runs or is fine, amber for a warning or a pause, red when something failed or was found, blue (breathing) while it is busy, grey when stopped. Virtual machines, LXC and containers use it instead of the stripe down the left, and so do the apps on Extensions, the Overview's health and running tiles, services, schedules, users, disks, arrays and storage checks, linked hosts, time sync, the API, Update, the mail server and notifications, Antivirus (scan and virus definitions), the Firewall and AdGuard Home on the network overview, and the apps' pages.
 - On the network overview, AdGuard Home's pill says **active** like the Firewall's.
+- **Right-click menus with the obvious actions** on many more pages: Extensions (open, update, restart, turn off, log, uninstall; install from a file on the page), Users, Schedules (run, edit, duplicate, turn off, delete; a new task or a template on the page), Services (log, restart, stop or start), Processes (details, end, copy the PID or command), Disks, Link, Host devices, and images and volumes under Containers (an image makes a new container with it filled in). A right-click on the empty part of a page opens that page's own menu.
+- **Overview:** every number at the top opens its page, an app has a right-click menu, and the same alert repeated shows once with a count.
+- More pages in one look instead of half-empty cards: **Name & access** (what the appliance is called beside how it is reached), **Time** (the time zone and how the clock is kept in one card, Sync now on the clock), **API**, **Info** (the host and QEMU checks side by side, the logs fill the window), **Benchmark**, **Monitor** (memory as tiles: in use, cache, free, for new machines, swap) and **Schedules** (two tasks to a row).
+- Time and API save with the bar at the bottom of the page, like the network pages.
+- Settings that sat in a page's header moved behind its gear: what **History** records and how often (with Clear history), and the **Analyzer**'s scan settings. The Analyzer's folder path looks like the file view's.
+- A click opens what you expect: a process row opens its details, a summary tile on **Storage Health** jumps to its card, a user opens with a double-click.
+- **Terminal** shows the shell's black frame from the start, with Open a shell in its middle.
+- Long explanations under fields are one-line hints; the rest is behind the **?**.
 
 ### 🧹 Smaller fixes
+- A click on a virtual machine opens its preview again. It opened and closed in the same click.
+- Time: with the clock set by hand, Save sends only a date you typed, not the one shown when the page opened.
+- Analyzer: **Open location** opens the folder in Storage, and a file moved to the recycle bin leaves every list.
+- Storage Health: **Put a new disk in** opens Disks. It did nothing.
+- CPU & memory lists the cores in number order (0, 1, 2 … 10) instead of 0, 1, 10, 11 … 2.
 - Deleting a disk image under Storage no longer fails with "internal error" once a virtual machine exists. The same applied to converting or moving an image with "delete the source". A Let's Encrypt request that fails now shows Let's Encrypt's reason instead of "internal error".
 
 ## 26.12.07.1
