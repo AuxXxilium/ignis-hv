@@ -8,6 +8,10 @@ What each Ignis release brings, the newest first.
 - **Git Server (new):** your own Git server on the appliance, with private repositories you push to and clone over HTTPS or SSH, and repositories brought over from GitHub. For each repository you choose what goes to GitHub: its code (kept in step by itself after every push, or with **Send code now**), its releases with their files, both, or nothing.
 - **Backup & Sync:** a task can now back up **Apps on this appliance**, starting with the Git Server: its repositories, releases and settings. Under Restore, **Restore into the app** puts an app's data back while the app keeps the data it had before for 7 days, and the bell tells you when it is done.
 
+### 🌐 Network
+- Clicking **Networks** while an adapter is open takes you back to the list of networks.
+- An adapter's "Default route" switch is now called **Internet** and says what it does: whether this appliance goes to the internet through this adapter or through another one. The firewall and DNS stay as they are. On the adapters the router uses, the switch is gone: the router decides there.
+
 ### 🧹 Smaller fixes
 - Deleting a disk image under Storage no longer fails with "internal error" once a virtual machine exists. The same applied to converting or moving an image with "delete the source". A Let's Encrypt request that fails now shows Let's Encrypt's reason instead of "internal error".
 
