@@ -7,10 +7,22 @@ What each Ignis release brings, the newest first.
 ### 🧩 Apps
 - **Git Server (new):** your own Git server on the appliance, with private repositories you push to and clone over HTTPS or SSH, and repositories brought over from GitHub. For each repository you choose what goes to GitHub: its code (kept in step by itself after every push, or with **Send code now**), its releases with their files, both, or nothing.
 - **Backup & Sync:** a task can now back up **Apps on this appliance**, starting with the Git Server: its repositories, releases and settings. Under Restore, **Restore into the app** puts an app's data back while the app keeps the data it had before for 7 days, and the bell tells you when it is done.
+- **Antivirus:** a running scan shows what is being scanned and since when, a real progress bar with the number of files, the percent and the time left, and Stop beside it. In the settings, what a full scan covers is two cards: **Scanned** and **Left out**.
 
 ### 🌐 Network
 - Clicking **Networks** while an adapter is open takes you back to the list of networks.
+- On the network map, a click on a network the router serves opens Router & DHCP with its device list. Its settings are in its menu (⋯ or right-click). Other networks still open their settings.
 - An adapter's "Default route" switch is now called **Internet** and says what it does: whether this appliance goes to the internet through this adapter or through another one. The firewall and DNS stay as they are. On the adapters the router uses, the switch is gone: the router decides there.
+
+### 💾 Storage
+- **Cut, copy, paste and download** in Storage's file view: from a file's or folder's menu, the toolbar, or Ctrl+X, Ctrl+C and Ctrl+V. A copy onto a name that is taken is saved as "name-copy". The appliance's own folders and the files of a running machine are left alone.
+- Uploads and pastes show their progress as a message at the top of the screen, on every page, until they are done.
+- The numbers of disk images and ISOs update after an upload, a paste or a delete, without reloading the page.
+
+### 🎨 Interface
+- The Monitor and History boards keep their fixed layout: the card size menu and moving cards by drag and drop are gone.
+- Tidier pages: **CPU & memory** has the governor, turbo, frequency limits and cores in one card. **Fans** shows four fans to a row. The **mail server** is one card, with the test email beside Save. **Update** has this appliance and the published updates in one card, beside Install an update.
+- The notifications list has the same glass look as the user menu.
 
 ### 🧹 Smaller fixes
 - Deleting a disk image under Storage no longer fails with "internal error" once a virtual machine exists. The same applied to converting or moving an image with "delete the source". A Let's Encrypt request that fails now shows Let's Encrypt's reason instead of "internal error".
