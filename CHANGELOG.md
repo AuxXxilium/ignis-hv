@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.07
+
+*2026-12-07*
 
 ### 🌐 Network
 - Ignis sends its name with every DHCP request, also for a bridged network, so your router lists it by name ("ignis", or the name you gave it) instead of without one.
