@@ -6,6 +6,11 @@ What each Ignis release brings, the newest first.
 
 ### 🛡️ Firewall
 - A blocked port scanner and an address banned after failed sign-ins have an "Always allow" button beside Unblock and Unban: it puts the address on the Always allowed list and lifts its block at once.
+- The number of connections turned away keeps counting across restarts and system updates, like AdGuard Home's statistics, instead of starting again at 0.
+
+### 🎨 Interface
+- On a phone a round menu button in the lower right corner opens and closes the navigation, within reach of your thumb.
+- When the Overview's numbers don't fit on one line (a phone, a narrow window), the line between the hardware and the appliance runs across the page instead of standing beside a tile.
 
 ## 26.12.07
 
