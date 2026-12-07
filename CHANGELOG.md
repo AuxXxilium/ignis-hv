@@ -2,6 +2,12 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+### 🧩 Apps
+- **Git Server (new):** your own Git server on the appliance, with private repositories you push to and clone over HTTPS or SSH, and repositories brought over from GitHub. For each repository you choose what goes to GitHub: its code (kept in step by itself after every push, or with **Send code now**), its releases with their files, both, or nothing.
+- **Backup & Sync:** a task can now back up **Apps on this appliance**, starting with the Git Server: its repositories, releases and settings. Under Restore, **Restore into the app** puts an app's data back while the app keeps the data it had before for 7 days, and the bell tells you when it is done.
+
 ## 26.12.07.1
 
 *2026-12-07*
