@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.08.1
+
+*2026-12-08*
 
 ### 🧹 Smaller fixes
 - **Menus:** the **…** menu of a compose project that is alone in its card is no longer cut off at the card's edge, so **Delete** can be reached again. Every **…** menu now opens over the page, whatever card it is in.
