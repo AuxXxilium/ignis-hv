@@ -7,6 +7,7 @@ What each Ignis release brings, the newest first.
 ### 🧩 Apps
 - **Git Server (new):** your own Git server on the appliance, with private repositories you push to and clone over HTTPS or SSH, and repositories brought over from GitHub. For each repository you choose what goes to GitHub: its code (kept in step by itself after every push, or with **Send code now**), its releases with their files, both, or nothing.
 - **Backup & Sync:** a task can now back up **Apps on this appliance**, starting with the Git Server: its repositories, releases and settings. Under Restore, **Restore into the app** puts an app's data back while the app keeps the data it had before for 7 days, and the bell tells you when it is done.
+- **LED Control:** drives every UGREEN model's LEDs the way UGREEN's own system does, now also the DXP2800 GT, DXP4800 GT, DXP6800S, DX4600+, iDX6012, the iDX6011 Pro (with its second network LED) and the DH2600, and both boards of the DXP2800. Warnings show in UGREEN's orange instead of yellow, and the DXP480T Plus's front LED turns orange from 60 °C. The supported models are listed in [LED Control](docs/apps/led-control.md#supported-models).
 - **Antivirus:** a running scan shows what is being scanned and since when, a real progress bar with the number of files, the percent and the time left, and Stop beside it. In the settings, what a full scan covers is two cards: **Scanned** and **Left out**. The Last scan tile counts a stopped scan too instead of saying "None yet".
 
 ### 🌐 Network
