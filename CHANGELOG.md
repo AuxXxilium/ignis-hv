@@ -39,6 +39,7 @@ What each Ignis release brings, the newest first.
 - Long explanations under fields are one-line hints; the rest is behind the **?**.
 
 ### 🧹 Smaller fixes
+- Some switches could not be clicked: the **IPv6** switch under Networks, **Turbo** under CPU & memory, a schedule's on/off switch, the app password switches, the switches of Driver Check and of the machine editor, and the WiFi switches. They all work with a click now. The WiFi switches also turn things off again: before, a click could only ever turn them on.
 - A click on a virtual machine opens its preview again. It opened and closed in the same click.
 - Time: with the clock set by hand, Save sends only a date you typed, not the one shown when the page opened.
 - Analyzer: **Open location** opens the folder in Storage, and a file moved to the recycle bin leaves every list.
