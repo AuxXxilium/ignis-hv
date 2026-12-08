@@ -84,21 +84,22 @@ Machines, containers and backups can use any volume: a machine's disks go into i
 * btrfs keeps disk images in a folder without copy-on-write, because a disk image on top of copy-on-write gets very slow. That folder has no checksums. ZFS checksums disk images as well
 * ZFS cannot take disks out of a pool later, and a raidz cannot be made wider
 
-**How fast**, compared with ext4 on the same SSD (ext4 = 100%):
+**How fast**, compared with ext4 on the same SSD (ext4 = 100%), with each filesystem set up the way Ignis sets it up:
 
 | | Large reads | Small random reads | Small random writes |
 | :-- | :-- | :-- | :-- |
 | **ext4** | 100% | 100% | 100% |
-| **XFS** | 100% | about 75% | about 100% |
-| **btrfs**, your files | 100% | about 45% | about 12% |
-| **btrfs**, disk images folder | 100% | about 50% | about 40% |
-| **ZFS**, disk images | about 35% | about 3% | about 2% |
+| **XFS** | about 100% | about 90% | about 80% |
+| **btrfs**, disk images folder | about 100% | about 100% | about 100% |
+| **btrfs**, your files | about 65% | about 100% | about 15% (20% without compression) |
+| **ZFS**, disk images | about 70% | about 20% | about 5% |
 
-* Large writes depended most on the SSD itself and varied too much from run to run to compare closely: ext4 and XFS reached 3 to 3.7 GB/s, btrfs and ZFS 1 to 2 GB/s
-* ZFS reads and writes in records of 64 KB and checks every one, so a small change costs a whole record. Ignis also keeps disk images out of ZFS's memory cache, so the guests' own caches are not doubled. Its strength is protection, not speed
-* On hard disks, all four are limited by the disks and much closer together
+* Large writes are left out: the same filesystem wrote between 0.2 and 1.4 GB/s from one run to the next on this SSD, more than the filesystems differed from each other
+* btrfs checks every block of your files and writes changes to a new place (copy-on-write), which costs small writes most. Its disk images folder does neither, so disk images on btrfs are as fast as on ext4
+* ZFS checks every block, disk images too, and writes in records of 64 KB, so a small change costs a whole record. Its strength is protection, not speed
+* On hard disks, all of them are limited by the disks and much closer together
 
-Measured with fio in December 2026 on an Intel Core i5-14400 with an NVMe SSD (about 6.5 GB/s reading), in a virtual machine with 4 cores: 1 MB blocks for large reads and writes, 4 KB blocks for small random ones, the best of 2 to 7 runs each.
+Measured with fio in December 2026 on an Intel Core i5-14400 with an NVMe SSD, in a virtual machine with 4 cores and 4 GB of memory: 1 MB blocks for large reads, 4 KB blocks with 4 jobs for small random ones, 20 seconds each, the middle of 3 runs. Reads and writes go the way Ignis's machines do them: straight to the disk on ext4, XFS and the btrfs disk images folder, through the cache on btrfs files and ZFS.
 
 ### Settings of a volume
 
@@ -135,16 +136,16 @@ It uses AES-XTS with 256-bit keys, the method FileVault, BitLocker and Linux's o
 
 **What it costs**, encrypted compared with the same volume unencrypted:
 
-| | Large reads | Large writes | Small random reads | Small random writes |
-| :-- | :-- | :-- | :-- | :-- |
-| **ext4**, processor with AES-NI | -5% | -40% | -15% | -30% |
-| **btrfs**, processor with AES-NI | -2% | no difference | -10% | -5% |
-| **ext4**, without AES-NI | -85% | -50% | -80% | -80% |
-| **btrfs**, without AES-NI | -85% | -70% | -60% | -30% |
+| | Large reads | Small random reads | Small random writes |
+| :-- | :-- | :-- | :-- |
+| **ext4**, processor with AES-NI | no difference | no difference | about -10% |
+| **btrfs** disk images folder, with AES-NI | no difference | no difference | no difference |
+| **ext4**, without AES-NI | -83% | no difference | -25% |
+| **btrfs** disk images folder, without AES-NI | -84% | -45% | -35% |
 
-* These are the worst case: a fast NVMe SSD, measured as described under [Which filesystem](#which-filesystem). With AES-NI an encrypted volume still read 6.2 GB/s and wrote up to 2.2 GB/s. A SATA SSD (about 0.5 GB/s) or a hard disk is slower than that, so there you will hardly notice it
-* btrfs loses less because it is slower than the encryption to begin with
-* Without AES-NI an encrypted volume managed about 1 GB/s reading and 0.2 to 0.3 GB/s writing
+* Measured as described under [Which filesystem](#which-filesystem), on a fast NVMe SSD: the worst case. With AES-NI an encrypted volume still read 6.4 GB/s. Where a column says no difference, encrypted and unencrypted runs differed by less than the runs of the same volume did
+* Without AES-NI (the same processor with its AES instructions hidden from the virtual machine), an encrypted volume read about 1 GB/s and wrote about 0.3 GB/s at most. That is still faster than a hard disk or a SATA SSD (about 0.5 GB/s), so there you will hardly notice it
+* 128-bit keys instead of 256-bit ones made no difference with AES-NI and read about 30% faster without it, so Ignis keeps 256-bit keys
 
 ## Shares
 
