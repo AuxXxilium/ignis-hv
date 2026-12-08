@@ -92,11 +92,11 @@ Machines, containers and backups can use any volume: a machine's disks go into i
 | **XFS** | about 100% | about 90% | about 80% |
 | **btrfs**, disk images folder | about 100% | about 100% | about 100% |
 | **btrfs**, your files | about 65% | about 100% | about 15% (20% without compression) |
-| **ZFS**, disk images | about 70% | about 20% | about 5% |
+| **ZFS**, disk images | about 60% | about 35% | about 5% |
 
 * Large writes are left out: the same filesystem wrote between 0.2 and 1.4 GB/s from one run to the next on this SSD, more than the filesystems differed from each other
 * btrfs checks every block of your files and writes changes to a new place (copy-on-write), which costs small writes most. Its disk images folder does neither, so disk images on btrfs are as fast as on ext4
-* ZFS checks every block, disk images too, and writes in records of 64 KB, so a small change costs a whole record. Its strength is protection, not speed
+* ZFS checks every block, disk images too, and writes in records, so a small change costs a whole record. Ignis gives disk images records of 16 KB and keeps them in ZFS's cache, which almost doubles small random reads compared with larger records. Its strength is protection, not speed
 * On hard disks, all of them are limited by the disks and much closer together
 
 Measured with fio in December 2026 on an Intel Core i5-14400 with an NVMe SSD, in a virtual machine with 4 cores and 4 GB of memory: 1 MB blocks for large reads, 4 KB blocks with 4 jobs for small random ones, 20 seconds each, the middle of 3 runs. Reads and writes go the way Ignis's machines do them: straight to the disk on ext4, XFS and the btrfs disk images folder, through the cache on btrfs files and ZFS.
