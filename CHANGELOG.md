@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.08
+
+*2026-12-08*
 
 ### 🧩 Apps
 - **Git Server (new):** your own Git server on the appliance, with private repositories you push to and clone over HTTPS or SSH, and repositories brought over from GitHub. For each repository you choose what goes to GitHub: its code (kept in step by itself after every push, or with **Send code now**), its releases with their files, both, or nothing.
