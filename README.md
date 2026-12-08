@@ -49,7 +49,8 @@ Ignis turns a PC or server into a small, dedicated host for virtual machines, co
 
 ### 🗄️ Storage and the host
 
-* **Disks your way**: the system on one disk or a mirror, your data on one disk or software RAID. Add more disks later as extra volumes
+* **Disks your way**: the system on one disk or a mirror, your data on one disk or software RAID. Add more disks later as extra volumes, with ext4, XFS, btrfs or ZFS ([which filesystem does what](docs/storage.md#which-filesystem))
+* **Encryption**: encrypt your data and your ext4 or btrfs volumes with one switch, in place and while they stay in use, with a recovery key for emergencies. On a processor with AES-NI it costs little speed ([how much](docs/storage.md#encryption))
 * **Storage Health**: see disk errors, run disk tests and check your data for hidden damage once a month. Idle disks can spin down
 * **SSD cache**: let an SSD speed up a volume of hard disks, added and removed while the volume stays in use
 * **Storage Analyzer**: what uses the space, folder by folder in a map, by kind of file and by age, with the biggest files and folders, duplicates, empty folders, files nobody changed for three years, and how the used space grows. It scans at night, at the lowest priority

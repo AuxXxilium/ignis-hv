@@ -65,6 +65,41 @@ When you pick the disks, the dialog suggests the layout that fits their number.
 
 Machines, containers and backups can use any volume: a machine's disks go into its folder on the volume you pick. When a volume is not mounted, backups, exports and recordings meant for it are skipped with a message instead of filling the system disk.
 
+### Which filesystem
+
+| | ext4 | XFS | btrfs | ZFS |
+| :-- | :-- | :-- | :-- | :-- |
+| **Good for** | Everything, the safe default | Large files such as disk images | Your files, with checksums and compression | Most protection, if you have memory to spare |
+| **Layouts** | none, jbod, linear, RAID 0, 1, 5, 6, 10 | as ext4 | as ext4 | none, stripe, mirror, raidz1, raidz2, raidz3 |
+| **Notices damaged data** | No | No (only its own bookkeeping) | Yes, except in the disk images folder | Yes, disk images too |
+| **Data check repairs it** | No, a RAID counts mismatches | No, a RAID counts mismatches | Yes, from a second copy | Yes, from a second copy |
+| **Compression** | No | No | Yes: fast or strong | Yes: fast or strong |
+| **Deduplication** | No | Weekly or daily run | Weekly or daily run | While writing, needs a lot of memory |
+| **SSD cache** | Yes | Yes | Yes | Yes, as L2ARC and SLOG |
+| **[Encryption](#encryption)** | Yes | No, XFS cannot shrink to make room | Yes | No |
+| **Memory** | Little | Little | Little | Up to an eighth of the RAM (at most 4 GB) for its cache |
+
+* TRIM and spin-down work on all four
+* The **Appliance data** volume the installer makes is always ext4. It can be encrypted too
+* btrfs keeps disk images in a folder without copy-on-write, because a disk image on top of copy-on-write gets very slow. That folder has no checksums. ZFS checksums disk images as well
+* ZFS cannot take disks out of a pool later, and a raidz cannot be made wider
+
+**How fast**, compared with ext4 on the same SSD (ext4 = 100%):
+
+| | Large reads | Small random reads | Small random writes |
+| :-- | :-- | :-- | :-- |
+| **ext4** | 100% | 100% | 100% |
+| **XFS** | 100% | about 75% | about 100% |
+| **btrfs**, your files | 100% | about 45% | about 12% |
+| **btrfs**, disk images folder | 100% | about 50% | about 40% |
+| **ZFS**, disk images | about 35% | about 3% | about 2% |
+
+* Large writes depended most on the SSD itself and varied too much from run to run to compare closely: ext4 and XFS reached 3 to 3.7 GB/s, btrfs and ZFS 1 to 2 GB/s
+* ZFS reads and writes in records of 64 KB and checks every one, so a small change costs a whole record. Ignis also keeps disk images out of ZFS's memory cache, so the guests' own caches are not doubled. Its strength is protection, not speed
+* On hard disks, all four are limited by the disks and much closer together
+
+Measured with fio in December 2026 on an Intel Core i5-14400 with an NVMe SSD (about 6.5 GB/s reading), in a virtual machine with 4 cores: 1 MB blocks for large reads and writes, 4 KB blocks for small random ones, the best of 2 to 7 runs each.
+
 ### Settings of a volume
 
 You choose these when you make a volume, and change them later with **Settings** in the volume's menu. Each is offered only where the volume's filesystem and disks can do it:
@@ -83,6 +118,33 @@ An **SSD cache** keeps the blocks a volume reads and writes most on fast SSDs. T
 | **Read-write cache** | Writes land on the SSDs first and reach the disks later, so it is always mirrored: 2 SSDs, or 4, 6 or 8 as RAID 10. Removing it writes everything back first |
 
 It works on ext4, XFS and btrfs volumes. On a ZFS volume the SSDs join the pool instead: a read cache becomes an L2ARC, a read-write cache a mirrored log device (SLOG), which only speeds up synchronous writes such as databases and NFS.
+
+### Encryption
+
+The **Encryption** card on the **Disks** tab encrypts **Appliance data** and every ext4 or btrfs volume, one switch each, like FileVault on a Mac. Nothing is copied or erased: the volume is encrypted where it is, while your machines keep running on it.
+
+* Turned on, it starts at the next restart and then runs in the background. The card shows how far it got. A power cut in between does no harm: it carries on at the next start
+* You get a **recovery key** once, 48 digits. **Download** or copy it and keep it somewhere other than the appliance. **New recovery key** replaces it, and the old one stops working
+* The key is kept on the system disk, so the appliance still starts by itself. What it protects are disks that leave the appliance: sold, sent for repair, or stolen on their own. Its disks cannot be read on their own without the recovery key
+* A volume on the system disk itself, such as **Appliance data** on a single disk, takes its key along when that disk leaves. The card says so for such a volume. After a reinstall, only the recovery key opens it
+* With the recovery key, an encrypted volume opens on any Linux (`cryptsetup open`) and on a new Ignis
+* Turned off, the volume is decrypted in the background while it stays in use
+* An SSD cache and a RAID stay as they are: the volume is encrypted once, above them, so the cache only ever holds encrypted blocks
+
+It uses AES-XTS with 256-bit keys, the method FileVault, BitLocker and Linux's own disk encryption use. Most processors from the last ten years compute it in hardware (AES-NI). On one without it, the card warns you: the volume still works, but much slower.
+
+**What it costs**, encrypted compared with the same volume unencrypted:
+
+| | Large reads | Large writes | Small random reads | Small random writes |
+| :-- | :-- | :-- | :-- | :-- |
+| **ext4**, processor with AES-NI | -5% | -40% | -15% | -30% |
+| **btrfs**, processor with AES-NI | -2% | no difference | -10% | -5% |
+| **ext4**, without AES-NI | -85% | -50% | -80% | -80% |
+| **btrfs**, without AES-NI | -85% | -70% | -60% | -30% |
+
+* These are the worst case: a fast NVMe SSD, measured as described under [Which filesystem](#which-filesystem). With AES-NI an encrypted volume still read 6.2 GB/s and wrote up to 2.2 GB/s. A SATA SSD (about 0.5 GB/s) or a hard disk is slower than that, so there you will hardly notice it
+* btrfs loses less because it is slower than the encryption to begin with
+* Without AES-NI an encrypted volume managed about 1 GB/s reading and 0.2 to 0.3 GB/s writing
 
 ## Shares
 
