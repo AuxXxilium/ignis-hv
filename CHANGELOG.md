@@ -2,6 +2,11 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+### 🧹 Smaller fixes
+- **Benchmark:** when the GPU test fails, the result gets one more line saying why: the graphics chip's ID, its driver, and the first error the system logged for it (for example missing firmware or a GPU that would not start).
+
 ## 26.12.08.1
 
 *2026-12-08*
