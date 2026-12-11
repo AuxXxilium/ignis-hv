@@ -18,7 +18,14 @@ What each Ignis release brings, the newest first.
 ### 🧹 Smaller fixes
 - **AdGuard Home:** the list of services you can block on a schedule was empty; it lists them again.
 - **AdGuard Home:** the **Query log** no longer fails with "Unexpected end of JSON input" once the log holds more than about 150 entries.
+- **Antivirus:** switching **Scan new files as they arrive** off now frees the scanner's memory (about 1 GB) again, unless you keep the scanner loaded on purpose. While new files are scanned, **Keep the scanner loaded** shows as on by itself.
+- **Backup & Sync:** a new nightly backup made during the day no longer starts within a minute; it first runs that night at its time. The same goes for a backup whose time you change.
+- **Backup & Sync:** hourly backups now run every hour (they could run over and over in the evening and not at all in the morning), and a backup set to run only when you start it no longer starts by itself.
 - **Benchmark:** when the GPU test fails, the result gets one more line saying why: the graphics chip's ID, its driver, and the first error the system logged for it (for example missing firmware or a GPU that would not start).
+- **Live TV:** recordings find Video Station's library, and Live TV its own data, also when the data volume is not in the usual place.
+- **Photos:** a scan interval set through the API (for example every 12 hours) is shown as it is on the page and in the setup wizard, and saving keeps it instead of turning it into every 6 hours.
+- **Remote Desktop:** two connections saved at the same moment (for example from two browsers) are both kept.
+- **Video Station:** saving the settings no longer switches **Play on** back on or resets its port when you had changed them in its settings file.
 
 ## 26.12.08.1
 
