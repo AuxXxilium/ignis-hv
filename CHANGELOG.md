@@ -11,6 +11,7 @@ What each Ignis release brings, the newest first.
 - Machines on the built-in NAT no longer time out on DNS on networks that block outside DNS servers: they now ask your network's own DNS server first.
 
 ### 🧹 Smaller fixes
+- **AdGuard Home:** the **Query log** no longer fails with "Unexpected end of JSON input" once the log holds more than about 150 entries.
 - **Benchmark:** when the GPU test fails, the result gets one more line saying why: the graphics chip's ID, its driver, and the first error the system logged for it (for example missing firmware or a GPU that would not start).
 
 ## 26.12.08.1
