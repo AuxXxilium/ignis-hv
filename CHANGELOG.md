@@ -16,6 +16,7 @@ What each Ignis release brings, the newest first.
 - Machines on the built-in NAT no longer time out on DNS on networks that block outside DNS servers: they now ask your network's own DNS server first.
 
 ### 🧹 Smaller fixes
+- **Firewall:** what unusual-traffic detection found is now on **Protection**, under its settings. An address whose block is over can be blocked again with one click: **Block for good** keeps it out until you lift it.
 - **Monitor:** Intel graphics on the newer xe driver (Core Ultra 200V, Arc B-series, Core Ultra 300) show their clock again.
 - **AdGuard Home:** the list of services you can block on a schedule was empty; it lists them again.
 - **AdGuard Home:** the **Query log** no longer fails with "Unexpected end of JSON input" once the log holds more than about 150 entries.
