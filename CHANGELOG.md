@@ -9,7 +9,15 @@ What each Ignis release brings, the newest first.
 - **Every app has its own wizard:** AdGuard Home, Photos, Audio Station, Video Station, Live TV, Surveillance, Download Station, Drive & Shares, Backup & Sync, Ignis Sync, Documents, SAN Manager, VPN, Web & Mail, Speedtest, UPS, LED Control, Antivirus, WiFi, Docker, AI, Game Servers, Git Server, Office Editor, Remote Desktop, Web Browser, Windows Apps, Android Apps and Local Desktop. A few questions each, from **Set up** on the app's card in Apps or from Set up Ignis.
 - The network guide from Networks is now part of Set up Ignis.
 
+### 🧩 Apps
+- **Drive: converting follows who may do what.** You convert what you may open, also from a share you may only read: the new files then go into a folder you may write to. Rights are checked again right before each file is converted; a conversion whose rights are gone fails and says why, and a folder rule whose maker lost access stops (the page says why) until the access is back.
+- **Drive: one view of the folder rules.** Everyone sees the rules on folders they may open, who made each one and the last files it converted; only its maker or who manages the storage changes or deletes it. A folder has one rule at most (counting the folders above and below it): the rule already there is shown instead of making a second. **Conversions** lists your own conversions and those of the rules on folders you may open.
+- **Drive: a file is converted only once,** also when things overlap: two rules, a rule and converting by hand, a restart, a file renamed or moved, a folder moved in. Converting a converted file by hand says when and into what, with **Convert again** to do it anyway.
+- **Drive:** converted files are made like uploaded ones instead of copying the original's permissions; a manager's folder rule gives the new file to whoever owns the file that arrived.
+- **Drive:** who manages the storage now also sets **quiet hours** (files wait until then) and what a new conversion starts with; everyone can still choose otherwise for each conversion.
+
 ### 🌐 Network
+- **Firewall: one first tab, Protection.** At a glance: what the internet can reach, what is blocked right now, unusual traffic and what waits for you, the blocklists and port scans. Below it one **Access** card (who may reach Ignis, and each app and service), then the blocklists, port scans, the log and unusual traffic with its findings. Links and bells that named Access lead here.
 - **First steps (new):** a button on Networks that asks in plain words what your machines should be able to do (join your home network, use the internet but stay private, or talk only to each other), fills in everything for you and says what to do next.
 - **DHCP for virtual networks:** a private network (with internet) or an isolated network can now hand out addresses to its machines itself. Switch it on in the network's **Address**, or when you make the network; the card shows the range, the lease time and which machine got which address.
 - **Isolated networks are really isolated:** their machines reach only each other, no longer this appliance, your network or the internet.
@@ -28,6 +36,10 @@ What each Ignis release brings, the newest first.
 - **Photos:** a scan interval set through the API (for example every 12 hours) is shown as it is on the page and in the setup wizard, and saving keeps it instead of turning it into every 6 hours.
 - **Remote Desktop:** two connections saved at the same moment (for example from two browsers) are both kept.
 - **Video Station:** saving the settings no longer switches **Play on** back on or resets its port when you had changed them in its settings file.
+
+### 🖥️ Interface
+- Every card shows its state on the right of its title, the same way on every page and in every app; buttons that were there sit right under it.
+
 
 ## 26.12.08.1
 
