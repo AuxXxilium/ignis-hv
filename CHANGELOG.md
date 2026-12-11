@@ -16,6 +16,7 @@ What each Ignis release brings, the newest first.
 - Machines on the built-in NAT no longer time out on DNS on networks that block outside DNS servers: they now ask your network's own DNS server first.
 
 ### 🧹 Smaller fixes
+- **Monitor:** Intel graphics on the newer xe driver (Core Ultra 200V, Arc B-series, Core Ultra 300) show their clock again.
 - **AdGuard Home:** the list of services you can block on a schedule was empty; it lists them again.
 - **AdGuard Home:** the **Query log** no longer fails with "Unexpected end of JSON input" once the log holds more than about 150 entries.
 - **Antivirus:** switching **Scan new files as they arrive** off now frees the scanner's memory (about 1 GB) again, unless you keep the scanner loaded on purpose. While new files are scanned, **Keep the scanner loaded** shows as on by itself.
