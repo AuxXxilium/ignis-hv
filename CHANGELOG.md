@@ -26,6 +26,8 @@ What each Ignis release brings, the newest first.
 ### 🧹 Smaller fixes
 - **NVIDIA:** if loading the driver ever froze Ignis, it is not tried again at the next start: the bell says so and **Start** tries again. Before loading, PCIe power saving is switched off on the card's link and the driver does not put the card to sleep while running; both are logged.
 - **Logs survive a freeze:** the system log, with the kernel's messages, is kept on the data volume. **Info › Logs** shows the previous boot, and **Download logs** includes the last two boots and whether each ended cleanly. After a kernel crash the bell tells you its last messages are saved. The system log can also be sent to another computer (the gear on Logs).
+- **Freezes restart instead of hanging:** a processor stuck with interrupts off makes Ignis restart after 10 seconds and keeps the kernel's last messages, which the bell offers after the restart.
+- **Kernel messages to another computer:** the gear on **Info › Logs** can send the kernel's messages live to another computer on your network (netconsole), up to the last line before a freeze.
 - **Safe graphics** in the boot menu now starts Ignis without the NVIDIA drivers, so you can always get back in.
 - **Firewall:** what unusual-traffic detection found is now on **Protection**, under its settings. An address whose block is over can be blocked again with one click: **Block for good** keeps it out until you lift it.
 - **Monitor:** Intel graphics on the newer xe driver (Core Ultra 200V, Arc B-series, Core Ultra 300) show their clock again.
