@@ -4,6 +4,11 @@ What each Ignis release brings, the newest first.
 
 ## Next
 
+### ✨ Set up Ignis
+- **Set up Ignis (new):** short wizards that ask in plain words instead of settings pages: which apps you want (picked by what you want to do), the network for your machines, email, safe sign-in and nightly machine snapshots. Start one on its own or go through all of them; open it again any time and what you set before is filled in. It is offered once on a new appliance, and later under the **?** with **Set up Ignis**.
+- **Every app has its own wizard:** AdGuard Home, Photos, Audio Station, Video Station, Live TV, Surveillance, Download Station, Drive & Shares, Backup & Sync, Ignis Sync, Documents, SAN Manager, VPN, Web & Mail, Speedtest, UPS, LED Control, Antivirus, WiFi, Docker, AI, Game Servers, Git Server, Office Editor, Remote Desktop, Web Browser, Windows Apps, Android Apps and Local Desktop. A few questions each, from **Set up** on the app's card in Apps or from Set up Ignis.
+- The network guide from Networks is now part of Set up Ignis.
+
 ### 🌐 Network
 - **First steps (new):** a button on Networks that asks in plain words what your machines should be able to do (join your home network, use the internet but stay private, or talk only to each other), fills in everything for you and says what to do next.
 - **DHCP for virtual networks:** a private network (with internet) or an isolated network can now hand out addresses to its machines itself. Switch it on in the network's **Address**, or when you make the network; the card shows the range, the lease time and which machine got which address.
@@ -11,6 +16,7 @@ What each Ignis release brings, the newest first.
 - Machines on the built-in NAT no longer time out on DNS on networks that block outside DNS servers: they now ask your network's own DNS server first.
 
 ### 🧹 Smaller fixes
+- **AdGuard Home:** the list of services you can block on a schedule was empty; it lists them again.
 - **AdGuard Home:** the **Query log** no longer fails with "Unexpected end of JSON input" once the log holds more than about 150 entries.
 - **Benchmark:** when the GPU test fails, the result gets one more line saying why: the graphics chip's ID, its driver, and the first error the system logged for it (for example missing firmware or a GPU that would not start).
 
