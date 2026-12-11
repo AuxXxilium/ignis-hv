@@ -4,6 +4,12 @@ What each Ignis release brings, the newest first.
 
 ## Next
 
+### 🌐 Network
+- **First steps (new):** a button on Networks that asks in plain words what your machines should be able to do (join your home network, use the internet but stay private, or talk only to each other), fills in everything for you and says what to do next.
+- **DHCP for virtual networks:** a private network (with internet) or an isolated network can now hand out addresses to its machines itself. Switch it on in the network's **Address**, or when you make the network; the card shows the range, the lease time and which machine got which address.
+- **Isolated networks are really isolated:** their machines reach only each other, no longer this appliance, your network or the internet.
+- Machines on the built-in NAT no longer time out on DNS on networks that block outside DNS servers: they now ask your network's own DNS server first.
+
 ### 🧹 Smaller fixes
 - **Benchmark:** when the GPU test fails, the result gets one more line saying why: the graphics chip's ID, its driver, and the first error the system logged for it (for example missing firmware or a GPU that would not start).
 
