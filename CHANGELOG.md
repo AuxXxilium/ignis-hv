@@ -30,6 +30,7 @@ What each Ignis release brings, the newest first.
 - **Isolated networks are really isolated:** their machines reach only each other, no longer this appliance, your network or the internet.
 - Machines on the built-in NAT no longer time out on DNS on networks that block outside DNS servers: they now ask your network's own DNS server first.
 - **Router: wake computers from the device list (new):** as on a home router, switch **Wake-on-LAN** on for a device in **Router & DHCP › Devices**, then **Wake** switches it on over the network. Off for every device until you allow it; the page tells you when the device answers.
+- **Router: start a computer when it is reached from the internet (new):** a device that may be woken and that a port forward sends to can also **Start automatically when reached from the internet**: when the forward is used and the device does not answer, Ignis wakes it, at most once a minute. The firewall log says when, and on which port.
 - **Router: open a device's web interface from the device list (new):** where a device has one (a printer, a NAS, AdGuard Home, Cockpit), its IP address is a link to it, HTTPS before HTTP; a small **+** beside it lists the others. Ignis looks for them now and then, on your local networks only.
 
 ### 🔌 Switching Ignis on and off
