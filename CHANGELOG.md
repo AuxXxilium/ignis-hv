@@ -16,6 +16,13 @@ What each Ignis release brings, the newest first.
 - **Drive:** converted files are made like uploaded ones instead of copying the original's permissions; a manager's folder rule gives the new file to whoever owns the file that arrived.
 - **Drive:** who manages the storage now also sets **quiet hours** (files wait until then) and what a new conversion starts with; everyone can still choose otherwise for each conversion.
 
+### 🎞️ Graphics and video
+- **Newer Intel graphics:** Arc A-series cards (DG2) now get HuC, which Quick Sync needs for its best encoding; Panther Lake and Wildcat Lake start their security engine (GSC) and recognise one more Panther Lake model (0xB0A1). The graphics firmware is from November 2026, with Panther Lake's NPU firmware.
+- **Mesa 26.3.2** for Vulkan and OpenGL, and **Vulkan on older Intel graphics** too: Ivy Bridge, Haswell and Broadwell (hasvk).
+- **Intel video drivers updated** (media driver and Quick Sync runtime 26.4.4, gmmlib 22.10.2, libva 2.24.1) for the newest Intel graphics.
+- **HDR to SDR on AMD graphics cards:** Drive and Video Station now tone map HDR videos on an AMD card (libplacebo over Vulkan) instead of on the processor; when a card cannot, the processor does it as before. Drive's log says which tone mapping ran.
+- **Intel Compute (new):** OpenCL and Level Zero on Intel graphics from Tiger Lake on (Core, Core Ultra, Arc), and Level Zero on the NPU of Core Ultra processors. With it, the Vision Runtime can run on Intel graphics, and FFmpeg's OpenCL filters work.
+
 ### 🌐 Network
 - **Firewall: one first tab, Protection.** At a glance: what the internet can reach, what is blocked right now, unusual traffic and what waits for you, the blocklists and port scans. Below it one **Access** card (who may reach Ignis, and each app and service), then the blocklists, port scans, the log and unusual traffic with its findings. Links and bells that named Access lead here.
 - **First steps (new):** a button on Networks that asks in plain words what your machines should be able to do (join your home network, use the internet but stay private, or talk only to each other), fills in everything for you and says what to do next.
