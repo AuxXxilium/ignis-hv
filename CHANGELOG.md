@@ -54,6 +54,8 @@ What each Ignis release brings, the newest first.
 - **Remote Desktop:** two connections saved at the same moment (for example from two browsers) are both kept.
 - **Video Station:** saving the settings no longer switches **Play on** back on or resets its port when you had changed them in its settings file.
 - **Firewall:** **Save and apply** is kept even when the connection to Ignis drops while it is applied: Ignis stores the change first, answers, and then applies it on its own, and the page sends it once more if it never arrived. A connection from your own network stays open while it is applied.
+- **Console:** the login screens on the monitor are no longer cleared and restarted every 30 seconds; the banner's readings (load, memory, uptime) still refresh for the next prompt, and the screen is redrawn only when an address changes.
+- **Router:** devices on your local networks get the time from Ignis again: their time requests (NTP) were turned away by the firewall. Only the local networks may ask, never the internet.
 
 ### 🖥️ Interface
 - Every card shows its state on the right of its title, the same way on every page and in every app; buttons that were there sit right under it.
