@@ -49,9 +49,11 @@ What each Ignis release brings, the newest first.
 - **Photos:** a scan interval set through the API (for example every 12 hours) is shown as it is on the page and in the setup wizard, and saving keeps it instead of turning it into every 6 hours.
 - **Remote Desktop:** two connections saved at the same moment (for example from two browsers) are both kept.
 - **Video Station:** saving the settings no longer switches **Play on** back on or resets its port when you had changed them in its settings file.
+- **Firewall:** **Save and apply** is kept even when the connection to Ignis drops while it is applied: Ignis stores the change first, answers, and then applies it on its own, and the page sends it once more if it never arrived. A connection from your own network stays open while it is applied.
 
 ### 🖥️ Interface
 - Every card shows its state on the right of its title, the same way on every page and in every app; buttons that were there sit right under it.
+- **On a phone:** after signing in on an iPhone, pages are no longer zoomed in and cut off at the edges (fields are 16 px there, so Safari does not zoom in when you tap one). A save bar (**Unsaved changes**, **Discard**, **Save**) sits at the bottom of the screen instead of over the page's text, with the menu button and the **Host** tab above it.
 
 
 ## 26.12.08.1
