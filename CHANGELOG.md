@@ -29,6 +29,8 @@ What each Ignis release brings, the newest first.
 - **DHCP for virtual networks:** a private network (with internet) or an isolated network can now hand out addresses to its machines itself. Switch it on in the network's **Address**, or when you make the network; the card shows the range, the lease time and which machine got which address.
 - **Isolated networks are really isolated:** their machines reach only each other, no longer this appliance, your network or the internet.
 - Machines on the built-in NAT no longer time out on DNS on networks that block outside DNS servers: they now ask your network's own DNS server first.
+- **Router: wake computers from the device list (new):** as on a FRITZ!Box, switch **Wake-on-LAN** on for a device in **Router & DHCP › Devices**, then **Wake** switches it on over the network. Off for every device until you allow it; the page tells you when the device answers.
+- **Router: open a device's web interface from the device list (new):** where a device has one (a printer, a NAS, AdGuard Home, Cockpit), its IP address is a link to it, HTTPS before HTTP; a small **+** beside it lists the others. Ignis looks for them now and then, on your local networks only.
 
 ### 🔌 Switching Ignis on and off
 - **Wake-on-LAN per adapter (new):** each network adapter that can switch Ignis on has a **Wake-on-LAN** switch in its **Address** section, with the MAC address to send the magic packet to. Ignis keeps the setting, also when a driver forgets it.
