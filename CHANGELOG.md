@@ -30,6 +30,10 @@ What each Ignis release brings, the newest first.
 - **Isolated networks are really isolated:** their machines reach only each other, no longer this appliance, your network or the internet.
 - Machines on the built-in NAT no longer time out on DNS on networks that block outside DNS servers: they now ask your network's own DNS server first.
 
+### 🔌 Switching Ignis on
+- **Wake-on-LAN per adapter (new):** each network adapter that can switch Ignis on has a **Wake-on-LAN** switch in its **Address** section, with the MAC address to send the magic packet to. Ignis keeps the setting, also when a driver forgets it.
+- **Switch on by itself (new):** on **Schedules**, set when Ignis switches itself on after a shutdown: on some days at a time, once at a date and time, or both. The shutdown dialog says when it comes back.
+
 ### 🧹 Smaller fixes
 - **NVIDIA:** if loading the driver ever froze Ignis, it is not tried again at the next start: the bell says so and **Start** tries again. Before loading, PCIe power saving is switched off on the card's link and the driver does not put the card to sleep while running; both are logged.
 - **NVIDIA:** the card's PCIe link and the bridges above it are kept awake while the driver runs. If a Turing to Ada card (RTX 20 to 40, RTX A-series) is lost at its first use with NVIDIA's GSP firmware, the driver switches by itself to running it without the GSP firmware; the bell says so, and switching NVIDIA GPU off and on tries the GSP firmware again.
