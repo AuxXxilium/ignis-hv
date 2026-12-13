@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.13
+
+*2026-12-13*
 
 ### ✨ Set up Ignis
 - **Set up Ignis (new):** short wizards that ask in plain words instead of settings pages: which apps you want (picked by what you want to do), the network for your machines, email, safe sign-in and nightly machine snapshots. Start one on its own or go through all of them; open it again any time and what you set before is filled in. It is offered once on a new appliance, and later under the **?** with **Set up Ignis**. The network guide from Networks is now part of it.
