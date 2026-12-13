@@ -2,6 +2,11 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+### 🧹 Smaller fixes
+- **Benchmark:** when the GPU test cannot run, the report says why again ("not possible" with the reason) instead of leaving the graphics card out, as if it had not been tested at all.
+
 ## 26.12.13
 
 *2026-12-13*
