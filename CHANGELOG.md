@@ -2,11 +2,6 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
-
-### 🧩 Apps
-- **AdGuard Home:** choose how often the block lists are updated (every hour, every 12 hours, every day, every 3 days, every week, or only when you check) under the gear. The statistics on the Overview can now cover 24 hours, 7 days, 30 days or 90 days, picked right on the card, with a new chart of allowed and blocked lookups per hour or per day; AdGuard Home keeps its statistics at least as long as the period you pick.
-
 ## 26.12.13
 
 *2026-12-13*
@@ -49,6 +44,7 @@ What each Ignis release brings, the newest first.
 - **Drive: one view of the folder rules.** Everyone sees the rules on folders they may open, who made each one and the last files it converted; only its maker or who manages the storage changes or deletes it. A folder has one rule at most (counting the folders above and below it): the rule already there is shown instead of making a second. **Conversions** lists your own conversions and those of the rules on folders you may open.
 - **Drive: a file is converted only once,** also when things overlap: two rules, a rule and converting by hand, a restart, a file renamed or moved, a folder moved in. Converting a converted file by hand says when and into what, with **Convert again** to do it anyway.
 - **Drive:** converted files are made like uploaded ones instead of copying the original's permissions; a manager's folder rule gives the new file to whoever owns the file that arrived. Who manages the storage now also sets **quiet hours** (files wait until then) and what a new conversion starts with; everyone can still choose otherwise for each conversion.
+- **AdGuard Home:** choose how often the block lists are updated (every hour, every 12 hours, every day, every 3 days, every week, or only when you check) under the gear. The statistics on the Overview can now cover 24 hours, 7 days, 30 days or 90 days, picked right on the card, with a new chart of allowed and blocked lookups per hour or per day; AdGuard Home keeps its statistics at least as long as the period you pick.
 
 ### 🖥️ Machines and hardware
 - **Newer Intel graphics:** Arc A-series cards now get HuC, which Quick Sync needs for its best encoding; Panther Lake and Wildcat Lake start their security engine (GSC) and one more Panther Lake model is recognised. The graphics firmware is from November 2026, with Panther Lake's NPU firmware.
