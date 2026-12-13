@@ -2,6 +2,11 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+### 🧩 Apps
+- **AdGuard Home:** choose how often the block lists are updated (every hour, every 12 hours, every day, every 3 days, every week, or only when you check) under the gear. The statistics on the Overview can now cover 24 hours, 7 days, 30 days or 90 days, picked right on the card, with a new chart of allowed and blocked lookups per hour or per day; AdGuard Home keeps its statistics at least as long as the period you pick.
+
 ## 26.12.13
 
 *2026-12-13*
