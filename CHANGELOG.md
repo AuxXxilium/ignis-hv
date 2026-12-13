@@ -6,6 +6,7 @@ What each Ignis release brings, the newest first.
 
 ### 🧹 Smaller fixes
 - **Benchmark:** when the GPU test cannot run, the report says why again ("not possible" with the reason) instead of leaving the graphics card out, as if it had not been tested at all.
+- **Benchmark:** a GPU test that cannot run adds one short line of facts under the reason: the graphics driver in use, whether the Intel graphics firmware (GuC) started, and the IOMMU settings, so a report alone shows the usual causes.
 
 ## 26.12.13
 
