@@ -6,6 +6,7 @@ What each Ignis release brings, the newest first.
 
 ### 🧩 Extensions
 - **Old extensions that are now part of others are no longer offered:** Drive (in Drive & Shares), Mail Server and Webmail (in Web & Mail), Cloud Sync (in Backup & Sync), App Station (in Docker) and the Video Compute Runtime (in the Media Runtime). Installing one of them, from the list or as an uploaded package, installs the extension it belongs to now, or says that one is already installed. Where the old Drive was installed beside Drive & Shares (both sidebar entries lit up together and the SMB settings seemed gone), Drive & Shares takes it in at its next start and keeps what Drive had.
+- **Drive & Shares: guest access per SMB share.** A share can now let guests in without a user name or password (**Allow guests**, off by default), and guests only read unless you turn **Guests may only read** off. Guests see and open only those shares, never the others. Macs, Linux, TVs and players connect as they are; Windows 11 (24H2 and later) blocks guest access until two policies are changed, and the help (?) says which.
 
 ### 🧹 Smaller fixes
 - **Benchmark:** when the GPU test cannot run, the report says why again ("not possible" with the reason) instead of leaving the graphics card out, as if it had not been tested at all.
