@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.14
+
+*2026-12-14*
 
 ### 🔒 Security
 - **Hidden pages are locked.** A page an administrator hides from an account on the Users page now refuses that account, also when it is opened by its address: every extension page, a page inside one (Drive in Drive & Shares, Cloud Sync in Backup & Sync), Users, Extensions, Sign-in protection, and System's Time, Fans, Link, API, Backup & move, Update and Terminal. The other built-in pages show the same data elsewhere too, so they are only hidden; their row says so, and taking the permission away locks them. Nobody can hide Users from their own account.
