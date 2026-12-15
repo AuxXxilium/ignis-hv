@@ -8,7 +8,7 @@ What each Ignis release brings, the newest first.
 - **Swap a disk of the system while Ignis runs.** On a machine installed on several disks, **Remove safely** on a drive (Storage › Disks) takes it out of the system and data arrays, spins it down and switches it off, so you can pull it, for example when its health has turned red. It is refused while an array would be left without a complete copy (the last healthy disk, RAID 0, a rebuild still running) or while something else uses the disk. The dialog says whether the port takes hot plug (SATA hot plug in the BIOS, a hot-swap bay) and offers **Remove safely, then shut down** where it does not. A disk pulled or put in now shows on the Storage page without a reload, also one pulled without Remove safely, and **Erase and add** wipes a disk from another Ignis or a NAS completely, including its old arrays and its old boot entry.
 
 ### 🧩 Smaller fixes
-- Storage › Disks: the spin-down choice on a disk card is no longer cut off.
+- Storage › Disks: the spin-down choice on a disk card is no longer cut off, the size sits in a pill at the top, and the line about what the drive does is easier to read.
 
 ### 🖥️ Machines
 - **A cloned machine keeps its disks.** The copies of the disks were made, but the clone was not connected to them and started without disks.
