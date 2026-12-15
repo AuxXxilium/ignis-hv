@@ -97,6 +97,18 @@ A new Ignis opens on the **Overview** with a **Getting started** box. Each step 
 
 **Hide** puts the box away until your next sign-in; **Don't show again** puts it away for your account in every browser.
 
+### Set up Ignis
+
+**Set up step by step** in the box (and **Set up Ignis** at the bottom of every page's **?**) opens short wizards that ask in plain words instead of showing settings pages:
+
+* **Apps**: what you want to do with Ignis, and the apps for it
+* **Network for machines**: how your machines reach the internet and your home network
+* **Router**: Ignis as the router of your home network, from the port to the internet to DNS and the firewall
+* **Media folders**: one **Media** share with Music, Movies and Pictures for Drive and the media apps
+* **Email**, **Safe sign-in** and **Machine snapshots** every night
+
+Go through them one after another or start just one. Most apps have a wizard of their own too, on the **Extensions** page.
+
 ## A tour of the interface
 
 <img alt="The Overview: the hardware, the network cards, the drives and what runs" src="../assets/guide/overview.png" width="100%">
@@ -113,7 +125,7 @@ The sidebar on the left has every page, in groups. Each group can be folded away
 | Your apps | **Files**, **Media**, **Web & Mail**, **Network**, **Apps**, **Runtimes** and **Misc**: one entry per installed app with a page of its own |
 | **Host** | **Monitor**, **Storage**, **Users**, **Network & Firewall**, **System**, **Schedules**, **Extensions**, **Info** |
 
-**Passthrough** is behind the gear of **Virtual Machines**, and the networks of your machines are cards under **Network & Firewall › Networks**.
+**Host devices**, the hardware you can pass through to a machine, is a view beside **Machines** on **Virtual Machines**, and the networks of your machines are cards under **Network & Firewall › Networks**.
 
 Which pages you see depends on your permissions: someone who may only use their machines sees only those pages.
 
@@ -126,7 +138,7 @@ Every page starts with a header: its name, a line about what it is for, and its 
 * **?** opens the help for this page. The explanations live there, so the page itself can show your data
 * the **gear** (on pages that have settings) opens the page's settings. It sits right before the **?**
 
-Buttons that are a plain action show only their icon; rest the pointer on one to see its name. A short note at the bottom of the screen confirms what you saved.
+Buttons that are a plain action show only their icon; rest the pointer on one to see its name. Switches take effect at once; other changes wait in a bar at the bottom of the page with **Discard** and **Save**, and a short note confirms what you saved. Leaving a page with unsaved changes asks first.
 
 ### The top bar
 

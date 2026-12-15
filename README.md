@@ -28,14 +28,14 @@ Install it once, then manage everything from your browser.
 
 ## ✨ What Ignis does
 
-Ignis turns a PC or server into a small, dedicated host for virtual machines, containers and apps. You install it from a USB stick, and from then on you do everything in your browser at `https://<your-ignis-address>`. You don't need a desktop or any other program.
+Ignis turns a PC or server into a small, dedicated host for virtual machines, containers and apps. You install it from a USB stick, and from then on you do everything in your browser at `https://<your-ignis-address>`. You don't need a desktop or any other program. **Set up Ignis** walks you through the main parts in plain words: the apps you want, the network for your machines, Ignis as your router, email, safe sign-in and nightly snapshots.
 
 ### 🖥️ Virtual machines
 
 * **Windows and Linux**: create, edit, clone and run Windows, Windows Server and Linux machines. Pick the guest system first and the machine is filled in for it. Each machine can have its own TPM 2.0 and Secure Boot with Microsoft's keys, so Windows 11 installs without workarounds
 * **Screen in the browser**: open a machine's display in a window of its own, and shut it down, reset it or power it off from there. Change its CD/DVD while it runs, from the machine's menu (**CD/DVD drives**)
 * **Snapshots and backups**: save a machine's state and go back to it. Back it up on a timetable, and old snapshots are cleaned up for you
-* **Schedules for everything**: plan machine tasks, container updates and the tasks of your apps, such as nightly website and mail backups, in one place
+* **Schedules for everything**: plan machine tasks, container updates and the tasks of your apps, such as nightly website and mail backups, in one place. Ignis can also shut down at night and switch itself on again in the morning
 * **Import and export**: bring in machines from ESXi, Hyper-V, VirtualBox or an `.ova` file, and export them as `.ova` for other systems
 * **Your choice of CPU**: give a machine the host's own processor, or a fixed generation it keeps when you move it to other hardware
 * **Passthrough**: give a machine a real graphics card, network card, disk controller, USB device or a whole disk. A whole disk can go to the machine as **the disk itself**, with its real model, serial number and S.M.A.R.T. values, so a NAS system in the machine can watch its own disks
@@ -43,7 +43,7 @@ Ignis turns a PC or server into a small, dedicated host for virtual machines, co
 
 ### 📦 Containers
 
-* **Docker in the browser**: create and run containers and compose projects, see their logs and live usage, and manage their networks and volumes. **1-Click** sets up popular self-hosted apps such as Jellyfin, Immich and Nextcloud
+* **Docker in the browser**: create, edit and run containers and compose projects, see their logs and live usage, open a console inside a container, and manage their volumes. **1-Click** sets up popular self-hosted apps such as Jellyfin, Immich and Nextcloud
 * **Easy updates**: update by hand or on a timetable. If an update fails, the old version comes back
 * **Linux containers (LXC)**: whole Linux systems that start in seconds, on their own page. Pick Debian, Ubuntu, Alpine and many more from a list of ready images, or bring your own. Each one gets a console in the browser, CPU and memory limits, your machines' networks and the shared folders you choose, with snapshots, backups and clones. They are kept apart from the host by default
 
@@ -57,17 +57,19 @@ Ignis turns a PC or server into a small, dedicated host for virtual machines, co
 * **Monitor and History**: what the host and every machine are doing right now, and over the last hour, day, week or month. Live readings refresh every few seconds, and you can switch that off
 * **Several hosts as one**: link your Ignis hosts and run their machines from one interface. A machine can have a standby copy on a second host, ready if the first one fails
 * **For your smart home**: a read-only interface for Home Assistant, Prometheus and similar apps
+* **Backup & move**: all of Ignis's settings in one file, encrypted with a passphrase if you like, to restore them or to move them to new hardware
 
 ### 🌐 Network
 
-* **One card per network**: every network card, WiFi card and network for your machines is a card under **Network & Firewall › Networks**, with its address, zone, router role and who is attached. Make private networks, bridges that put machines straight on your network, or a VLAN from your switch for them
-* **Network & Firewall**: Ignis's own addresses, a firewall in plain words that decides who reaches which service (and through which network card), blocklists, countries and port scans, port forwards, and a **router**: one network card to the internet, the others as local networks. Each local network can reach the internet or stay local only, may or may not reach the other local networks, and gets its own DHCP range if you switch it on. A device list shows who is connected, with names of your own and fixed addresses. Blocked addresses show the country they are registered in, looked up on Ignis itself
+* **One card per network**: every network card, WiFi card, network for your machines and Docker network is a card under **Network & Firewall › Networks**, with its address, zone, router role and who is attached. Make private networks (with DHCP for their machines if you like), bridges that put machines straight on your network, or a VLAN from your switch for them. **First steps** asks what your machines should be able to do and sets it up
+* **Network & Firewall**: Ignis's own addresses, a firewall in plain words that decides who reaches which service (and through which network card), blocklists, countries and port scans, port forwards, and a **router**: one network card to the internet, the others as local networks. Each local network can reach the internet or stay local only, may or may not reach the other local networks, and gets its own DHCP range if you switch it on. A device list shows who is connected, with names of your own and fixed addresses, wakes computers over the network and opens a device's own web page. Blocked addresses show the country they are registered in, looked up on Ignis itself
 * **Network boot**: Ignis can start the computers on your network over the network, BIOS and UEFI alike: Ignis Recovery, ISOs from Storage, or netboot.xyz's menu. One switch turns it on
 * **HTTPS**: with your own certificate or a free one from Let's Encrypt
 
 ### 🔐 Sign-in and security
 
-* **Users and roles**: admin, operator and viewer accounts, each limited to the machines and pages you choose. Every permission says what it allows, and which of your apps it opens
+* **Users and roles**: administrator, operator and user accounts, each limited to the machines and pages you choose. Every permission says what it allows, and which of your apps it opens
+* **Each account its own**: AI chats, photos, recordings, downloads, the Web Browser and the Windows profile in Windows Apps belong to the account that made them. **Share with…** shows a chat, a file or folder, a playlist or a video list to the people you pick
 * **Two-factor sign-in**: with an authenticator app, recovery codes for emergencies and codes by email. A browser you trust can skip the code for 30 days
 * **Screen lock**: Ignis locks itself after the time you choose, and you unlock it with your password
 * **The bell by permission**: each person is told what they may see, disk warnings those who look after storage, updates those who look after the system
@@ -234,7 +236,7 @@ Blocks ads and trackers for your whole network as its DNS server, on the network
 
 #### ⚡ Speedtest
 
-Measures your internet connection with Ookla's servers and keeps a history.
+Measures your internet connection with Ookla's servers, by hand or on a schedule, and keeps a history.
 
 **Use it for:** checking that your provider delivers what you pay for; finding when the line gets slow.
 
@@ -269,6 +271,12 @@ Runs servers for Minecraft, Valheim, Factorio and about 145 more games, with a c
 **Use it for:** a Minecraft world for your children and their friends; a server for your gaming group that runs when nobody's PC is on.
 
 <p><img alt="Game Servers: five servers with players and usage" src="assets/screenshots/apps/games.png" width="49%"> <img alt="Game Servers: a Minecraft server's add-ons from Modrinth" src="assets/screenshots/apps/games-addons.png" width="49%"></p>
+
+#### 🗃️ Git Server
+
+Your own Git server, with private repositories you clone and push over HTTPS or SSH, a web interface, and repositories brought over from GitHub. For each repository you choose what goes to GitHub: its code, its releases, both or nothing. Backup & Sync backs it up.
+
+**Use it for:** your code and scripts at home instead of only on GitHub; a private copy of the GitHub projects you depend on.
 
 #### 🤖 AI
 
@@ -374,7 +382,7 @@ Drives the front panel LEDs of UGREEN NAS boxes from the activity and temperatur
 
 #### 🗄️ Arx DSM
 
-Sets up Synology DSM machines with the Arx loader and keeps the loader up to date.
+Sets up Synology DSM machines with the Arx loader and keeps the loader up to date, also across a new major version of Arx (**Upgrade loader**).
 
 **Use it for:** Synology's own apps in a virtual machine beside Ignis.
 
@@ -406,22 +414,22 @@ Ignis keeps two things apart: **the system**, which each update replaces as a wh
 
 | Page | What you do there |
 | :-- | :-- |
-| **Overview** | The whole box at a glance: its hardware, what runs, the latest messages and every app, with Getting started for a new box |
-| **Virtual Machines** | Create, start, stop and edit machines, open their display, take snapshots, clone, import and export. The gear opens **Passthrough**: graphics cards, PCI and USB devices your machines can use |
+| **Overview** | The whole box at a glance: its hardware, what runs, the latest messages and every app, with Getting started and **Set up Ignis** for a new box |
+| **Virtual Machines** | Create, start, stop and edit machines, open their display, take snapshots, clone, import and export. **Host devices**, beside the machines, lists the graphics cards, PCI and USB devices your machines can use |
 | **LXC** | Linux containers from ready images: start, stop, console, snapshots, backups and clones |
-| **Containers** | Run containers and compose projects, see their logs and usage, update and clean up, and install apps from **1-Click** |
+| **Containers** | Run, edit and update containers and compose projects, see their logs and usage, open a console in a container, clean up, and install apps from **1-Click** |
 | **Monitor** | The host right now, its **History** over time, its **Processes**, and a **Benchmark** of the disks, processor and graphics card |
 | **Storage** | Disk images, ISOs, uploads and extra volumes, shown like a file manager; **Disks** with the drives in your box, new volumes, SSD cache and spin-down; **Health** and the **Analyzer**: what uses the space. You choose how large an upload may be (4 GB unless you change it) |
-| **Users** | Accounts, roles and their permissions, and who sees which machines and pages |
-| **Network & Firewall** | **Overview**: a map of your networks with the firewall's switch. **Networks**: a card for every network card, WiFi card and network of your machines, each with its address, zone, router and DHCP, members and links. **Firewall**: access, protection, outgoing traffic, port forwards and what was blocked. **Network boot** |
-| **System** | The host's name, web ports, certificate and **shortlinks** (short addresses of your own, such as `https://<ip>:8443/download`, that open a page straight away), time, services, sign-in protection, CPU and memory, fans, email, the smart home interface, linked hosts, updates and a terminal |
-| **Schedules** | Timed start, shutdown, snapshot, backup, container and data check tasks, and the tasks your apps offer: website and mail backups, WordPress updates, downloads only at night, cameras on and off, and more. Every other timer of the box is listed too |
+| **Users** | Accounts, roles and their permissions, and who sees which machines and pages; a hidden page is locked for that account |
+| **Network & Firewall** | **Overview**: a map of your networks with the firewall's switch. **Networks**: a card for every network card, WiFi card, network of your machines and Docker network, each with its address, zone, router and DHCP, members and links. **Router & DHCP**: the internet connection, your local networks, their devices and the routes. **Firewall**: protection and access, outgoing traffic, port forwards and what was blocked. **Sign-in protection** against guessed passwords. **Network boot** |
+| **System** | The host's name, web ports, certificate and **shortlinks** (short addresses of your own, such as `https://<ip>:8443/download`, that open a page straight away), time, services, CPU and memory, fans, email, the smart home interface, linked hosts, a backup of the settings, updates and a terminal |
+| **Schedules** | Timed start, shutdown, snapshot, backup, container and data check tasks, a power schedule that shuts Ignis down and switches it on again, and the tasks your apps offer: website and mail backups, WordPress updates, downloads only at night, cameras on and off, and more. Every other timer of the box is listed too |
 | **Extensions** | Install, update, turn on and off, restart and remove apps, see which apps need each other and what each package includes. The gear switches on the daily automatic update |
 | **Info** | What this host supports, and a report to copy into a bug report |
 
 Every page has a **?** button with help for that page, and a page with settings has a gear button right beside it.
 
-Pick the look you like from the account menu: a design (Ignis Light, Ignis Dark, which a new browser starts with, or a wallpaper such as northern lights, mountains, waves or dunes, each with the light or dark look it suits, or a picture of your own), an accent colour, and either the classic layout with a sidebar or a **desktop** where every page opens in a window of its own, with a taskbar. Both layouts share one top bar, and the layout looks the same whether you choose solid or glass boxes. Each group in the sidebar has its own colour, pages show their key numbers at the top, and whatever runs has a coloured edge for its state, with live CPU and memory rings for machines and containers. Language and clock are **Automatic** unless you pick them: the language of the country your time zone is in, and its 12- or 24-hour clock. Your choice and your desktop's icons and wallpaper are saved with your account, so every browser shows the same. The account menu is also where you restart or shut down Ignis, if your account may. Settings are switches, and a short note at the bottom of the screen confirms what you saved. The address bar shows just Ignis's address, whatever page you are on, and in the classic layout the browser's Back and Forward buttons move between the pages you opened.
+Pick the look you like from the account menu: a design (Ignis Light, Ignis Dark, which a new browser starts with, or a wallpaper such as northern lights, mountains, waves or dunes, each with the light or dark look it suits, or a picture of your own), an accent colour, and either the classic layout with a sidebar or a **desktop** where every page opens in a window of its own, with a taskbar. Both layouts share one top bar, and the layout looks the same whether you choose solid or glass boxes. Each group in the sidebar has its own colour, pages show their key numbers at the top, and whatever runs has a coloured edge for its state, with live CPU and memory rings for machines and containers. Language and clock are **Automatic** unless you pick them: the language of the country your time zone is in, and its 12- or 24-hour clock. Your choice and your desktop's icons and wallpaper are saved with your account, so every browser shows the same. The account menu is also where you restart or shut down Ignis, if your account may. Switches take effect at once; other changes wait in a bar at the bottom of the screen with **Discard** and **Save**, and a short note confirms what you saved. The address bar shows just Ignis's address, whatever page you are on, and in the classic layout the browser's Back and Forward buttons move between the pages you opened.
 
 ### 📸 A look inside
 

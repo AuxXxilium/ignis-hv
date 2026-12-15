@@ -21,13 +21,14 @@ The page has these tabs:
 
 | Tab | What is there |
 | :-- | :-- |
-| **Containers** | Every container with its state, image, ports and buttons: **Logs**, start or stop, and a menu with **Details**, **Update**, **Run a command…**, **Serve under a path…** and removing it. The containers of a compose project are grouped under it, with **Up**, **Down** and **Logs** for the whole project |
+| **Containers** | Every container with its state, image, ports and buttons: **Logs**, start or stop, and a menu with **Details**, **Edit** (the New container form filled in with its settings), **Update**, **Console** (a shell inside a running container, for administrators), **Run a command…**, **Serve under a path…** and removing it. The containers of a compose project are grouped under it, with **Up**, **Down** and **Logs** for the whole project |
 | **Compose** | Compose projects: **Up**, **Down**, **Update**, **Pull only**, **Logs**, and the compose file to edit |
 | **1-Click** | Popular self-hosted apps to install in one click (see below) |
 | **Images** | The images on Ignis, and **Pull** for new ones, with a search on Docker Hub and the list of a repository's versions |
 | **Volumes** | Docker's named volumes and which containers use them; **Measure sizes** finds out what each holds |
-| **Networks** | Docker's own networks between containers |
 | **Disk** | What images, containers, volumes and the build cache take, and **Prune** to remove what nothing uses |
+
+Docker's own networks between containers are with every other network under **Network & Firewall › Networks**, where **New network** also makes a Docker network.
 
 The **gear** holds the **Image store** (where Docker keeps its images, which you can move to another storage volume) and the **Registry mirrors**. **Live stats** on the Containers card shows each running container's CPU, memory, network and disk use.
 

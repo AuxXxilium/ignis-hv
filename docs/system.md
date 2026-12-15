@@ -4,7 +4,7 @@ The settings of Ignis itself, and the pages that show what the host is doing: **
 
 ## The System page
 
-**System** (in the **Host** group) has these tabs, from left to right: **Name & access**, **Time**, **Services**, **Sign-in protection**, **CPU & memory**, **Fans**, **Email & notifications**, **API**, **Link**, **Update** and **Terminal**. Which of them an account sees follows its permissions. Ignis's own network addresses are under **Network & Firewall** (see [Network](network.md)).
+**System** (in the **Host** group) has these tabs, from left to right: **Name & access**, **Time**, **Services**, **CPU & memory**, **Fans**, **Email & notifications**, **API**, **Link**, **Backup & move**, **Update** and **Terminal**. Which of them an account sees follows its permissions. Ignis's own network addresses and **Sign-in protection** are under **Network & Firewall** (see [Network](network.md)).
 
 ### Name & access
 
@@ -30,17 +30,6 @@ As long as nobody has chosen a time zone, the first sign-in of an administrator 
 The services Ignis runs, each with **Log**, **Restart**, **Stop** or **Start**, so you can restart one without a console. The web server itself is not listed.
 
 * **SSH** is a switch: **Switch on** starts it now and at every start and opens port 22; **Switch off** stops it and closes the port. A new install has it **off**. Signing in over SSH does not ask for the second factor, so switch it on only while you need it
-
-### Sign-in protection
-
-An address that fails to sign in too often is blocked, on the ports of that service, for the ban time. There is a box for **SSH**, the **Ignis sign-in**, and every installed app with sign-ins of its own (websites, mail, FTP and SFTP, share links).
-
-* The defaults at the top: **Attempts** within the **Time window**, then the **Ban time**. **Longer bans for repeat offenders** doubles the ban each time the same address returns, up to the **Longest ban**
-* **Never ban the home network** keeps private addresses out of it. Addresses of your own that should never be banned, such as your office, go on the firewall's **Always allowed** list (**Network & Firewall › Firewall › Access**, behind the gear), which this page uses too
-* Each box lists its blocked addresses, with **Unban** and **Unban all**. A ban is also shown under the bell
-
-> [!TIP]
-> Blocked yourself? Sign in from another address (your phone on mobile data, for example) and unban yours, or use the console of the box.
 
 ### CPU & memory
 
@@ -93,6 +82,14 @@ Linked Ignis hosts show each other's machines and can start and stop them, so on
 The clocks of the hosts must agree within five minutes (keep **Time** on automatic).
 
 **High availability** gives a machine a standby copy on a second host. Its host copies it there on a timetable (**Copy every (s)**), and if the host stops answering for the time you set, the standby starts the last copy. **Move** shuts a machine down, makes a last copy and starts it on the standby. It needs SSH switched on on every host, and three votes: a third linked host, or a **witness** address every host can always reach (your router by default). A machine with a passed-through device or a whole disk cannot be protected. Whatever a machine wrote after its last copy is lost when the standby takes over.
+
+### Backup & move
+
+Everything that makes this appliance what it is, its settings, in one file:
+
+* **Back up the settings** downloads the file. Give it a passphrase and it is encrypted with it (AES-256; without the passphrase it cannot be restored); without one, anyone with the file can read the password hashes and keys in it. **Keep a copy here** keeps one on the appliance too. The last five copies are kept, and one is made before every restore
+* **Restore or move here** takes a backup file. **Restore** puts everything back as it was, for this appliance or one rebuilt on the same hardware; machines, networks and tasks made since are kept. **Move to this machine** is for new hardware: the network, storage volumes, CPU policy, link and licence of the new machine stay as they are. Either one is applied at the next restart
+* **Move machines** sends machines over the network to a host linked under **Link**
 
 ### Update
 

@@ -14,17 +14,15 @@ An Ignis account is not an account on the host's Linux system: it gives no SSH o
 
 ## Adding and editing accounts
 
-**+** in the page header adds an account. Each account has a row with buttons to **Edit** it, open its **Profile** (display name, email address, note and picture), **Turn off two-factor sign-in** (when it is on) and **Delete** it.
+**+** in the page header adds an account. Each account has a row with buttons to **Edit** it and **Delete** it; its right-click menu also opens its **Permissions** and **Profile** and has **Turn off two-factor sign-in** (when it is on).
 
-<img alt="Editing the account sam: the machines sam may reach, the Operator role and its permissions" src="../assets/guide/user-permissions.png" width="600">
+<img alt="Editing the account sam on its Permissions tab: the machines sam may reach and the permissions the Operator role set" src="../assets/guide/user-permissions.png" width="600">
 
-The editor has, from top to bottom:
+The editor is one dialog with three tabs and one **Save**:
 
-* **Name** and **Password**. A name cannot be changed later. A password needs at least 8 characters, with three of these four: lowercase, uppercase, digits, symbols
-* **This account may sign in**: switch it off to disable the account without deleting it. A disabled account is refused at the sign-in page, with the same answer as a wrong password
-* **Machines this user may reach**: **All machines** (also the ones made later) or **Only these**, a list of the virtual machines and LXC containers
-* **Permissions**: what the account may do, with a role as the starting point
-* **Tabs**: which pages are shown to the account
+* **Account**: **Name** and **Password**. A name cannot be changed later. A password needs at least 8 characters, with three of these four: lowercase, uppercase, digits, symbols. **This account may sign in**: switch it off to disable the account without deleting it. A disabled account is refused at the sign-in page, with the same answer as a wrong password. **Role**: the starting point for the permissions
+* **Permissions**: **Machines this user may reach** (**All machines**, also the ones made later, or **Only these**, a list of the virtual machines and LXC containers), what the account may do, and the **Pages** it is shown. A hidden page is locked for the account, also when it is opened by its address. Switching on a page the account may not use yet gives it the permission it needs and says so
+* **Profile**: display name, email address, note and picture
 
 ### Roles
 
@@ -60,7 +58,7 @@ Every permission says what it allows, and under it which of your apps it opens. 
 | :-- | :-- |
 | **Storage, disks and RAID** | The Storage page: volumes, disk images, ISOs |
 | **Networks, the host's name, addresses and time** | **Network & Firewall › Networks**, and Ignis's own name, addresses and clock |
-| **Device passthrough, and the CPU page** | **Passthrough** (the gear on Virtual Machines), and **System › CPU & memory** |
+| **Device passthrough, and the CPU page** | **Host devices** on Virtual Machines, and **System › CPU & memory** |
 | **Extensions, and Docker's containers** | Installing and managing apps, and the Containers page |
 | **Schedules** | The Schedules page |
 | **System: updates, email, API, protection, restart and shut down** | The System pages |
@@ -82,7 +80,13 @@ You can set the same thing from the other side, on a machine's **Access** tab in
 
 ### Which pages each account sees
 
-**Tabs** at the end of the editor hides pages from an account, to keep its sidebar tidy, also single parts such as **System › Terminal** or **Virtual Machines › Passthrough**. It is not security: hiding a page does not take away the permission. Use the permissions for that. **Virtual Machines** and **Info** cannot be hidden.
+**Pages** at the end of the **Permissions** tab hides pages from an account, also single parts such as **System › Terminal**, a page inside an app (Drive in Drive & Shares, Cloud Sync in Backup & Sync) or a whole app. A hidden page is locked: the account is refused there, also when it opens the page by its address. Every page switches with one click: switching on a page the account may not use yet gives it the permission it needs, and taking a permission away says which pages go with it. **Virtual Machines** and **Info** cannot be hidden.
+
+### Each account's own data
+
+With several accounts, each one sees only what is its own: its AI chats, its Live TV recordings and series rules, its photos (from the folders it may open in Drive & Shares), its downloads, its own Web Browser with tabs, bookmarks and sign-ins, and its own Windows profile in Windows Apps. Administrators do not see the others' chats either. What someone wants to show others goes out with **Share with…**: an AI chat, a Drive file or folder, an Audio Station playlist or a Video Station list, to view or, with **Can edit**, to change. The others find it under **Shared with me**.
+
+A new account with the name of a deleted one starts empty: nothing of the deleted account comes back with the name.
 
 ### What Ignis refuses
 
@@ -145,7 +149,7 @@ Home Assistant, Prometheus and similar programs read Ignis's readings through th
 
 ## Protection against guessing
 
-An address that fails to sign in too often is blocked for a while, at the sign-in page and over SSH. The limits and the blocked addresses are on **System › Sign-in protection**; see [System](system.md#sign-in-protection).
+An address that fails to sign in too often is blocked for a while, at the sign-in page and over SSH. The limits and the blocked addresses are on **Network & Firewall › Sign-in protection**; see [Network](network.md#sign-in-protection).
 
 ---
 

@@ -18,10 +18,10 @@ The engine that runs local models (Ollama) is not part of the app. You download 
 
 Until everything is set up, the **Overview** tab shows **Getting started** with these steps:
 
-1. **Install the engine** on the **Engine** tab.
-2. **Set up GPU acceleration** on **Engine › Acceleration**, if a graphics card was found. For NVIDIA, that means enabling the NVIDIA GPU app.
+1. **Install the engine** under the gear, on **Engine**.
+2. **Set up GPU acceleration** under the gear, on **Acceleration**, if a graphics card was found. For NVIDIA, that means enabling the NVIDIA GPU app.
 3. **Pull a model** on the **Models** tab. `llama3.2:3b` is a good first one on a CPU.
-4. If you like, **Connect an online provider** on the **Providers** tab.
+4. If you like, **Connect an online provider** under the gear, on **Providers**.
 
 Then open **Chat**, pick a model at the top and write.
 
@@ -32,19 +32,20 @@ The **?** on the page opens its help. **New chat** in the page header starts a c
 * **Overview**: the engine, what it computes on, your local models and the connected providers. Each figure opens its tab.
 * **Chat**: pick a local model or a provider's model, and write. Enter sends, Shift+Enter starts a new line. **Attach files** (or drop or paste them) adds text files, PDFs and pictures. The globe button turns **Web search** on for the conversation, once a search engine is set up. **Conversations** lists your saved chats to open, **Rename** or **Delete**. **Chat settings** holds the conversation's **System prompt**, **Temperature**, **Max answer tokens** and **Context (local)**. Under an answer: **Copy the answer**, **Ask again**, and how fast it was.
 * **Models**: the downloaded models. **Pull** downloads one by name from the Ollama library (**Library** opens it) or from Hugging Face; **Suggestions** offers a few with one click. **In memory** shows the loaded models with **Unload**. **Installed** lists every model with **Chat**, **Load**, **Details** and **Delete**.
+The **gear** opens the settings, with tabs of their own:
+
+* **Engine**: **Start**, **Stop** and **Restart**; **Install or update** with the **GPU backends to keep** (NVIDIA CUDA, Vulkan for Intel and AMD, AMD ROCm as a separate 1 GB download) and the **Version**; **Remove the engine**, which keeps your models and chats. **Settings** holds the **Compute backend**, **Context length**, **Keep models loaded for**, the **Models folder** and more; **Save and restart** applies them.
+* **Acceleration**: every graphics card and what it still needs, with buttons to fix it.
 * **Providers**: online services, each with your own API key: OpenAI, Anthropic and Google Gemini, and Azure OpenAI, Mistral, Groq, OpenRouter, xAI, DeepSeek, Together, Fireworks, Perplexity, Cerebras, Cohere and Hugging Face. **Test connection** lists the models your key can use. **Custom endpoints** connects anything else, such as LM Studio or Ollama on another computer.
 * **API**: the **Universal API** (see below).
-* **Engine**, with four tabs of its own:
-  * **Engine**: **Start**, **Stop** and **Restart**; **Install or update** with the **GPU backends to keep** (NVIDIA CUDA, Vulkan for Intel and AMD, AMD ROCm as a separate 1 GB download) and the **Version**; **Remove the engine**, which keeps your models and chats. **Settings** holds the **Compute backend**, **Context length**, **Keep models loaded for**, the **Models folder** and more; **Save and restart** applies them.
-  * **Acceleration**: every graphics card and what it still needs, with buttons to fix it.
-  * **Log**: the engine's own output. It says why a model failed to load or a card was skipped.
-  * **Web search**: the search engine the chat's globe button uses: **Built-in SearXNG**, your own SearXNG, or the Brave Search API with your key.
-* **Info**: about the AI app.
+* **Log**: the engine's own output. It says why a model failed to load or a card was skipped.
+
+**Web search**, the search engine the chat's globe button uses, is set up from that globe button: **Built-in SearXNG**, your own SearXNG, or the Brave Search API with your key.
 
 ## Connecting devices and apps
 
 * **The Ignis app**: on a computer (Windows, macOS, Linux), the Ignis app has an **AI** tab with the same chat and conversations, for accounts with the System permission.
-* **Other apps** (Open WebUI, Home Assistant, code editors, scripts) use every model here through the **Universal API**, without ever holding a provider's key. Switch it on on the **API** tab and create a token under **Access tokens**. An OpenAI app gets the `/v1` address, for example `http://192.168.1.10:11480/v1`, as its base URL and the token as its API key; an Ollama app gets the Ollama address shown there. **Using it** shows ready-made examples.
+* **Other apps** (Open WebUI, Home Assistant, code editors, scripts) use every model here through the **Universal API**, without ever holding a provider's key. Switch it on under the gear, on **API**, and create a token under **Access tokens**. An OpenAI app gets the `/v1` address, for example `http://192.168.1.10:11480/v1`, as its base URL and the token as its API key; an Ollama app gets the Ollama address shown there. **Using it** shows ready-made examples.
 * Models are named like `local/llama3.2:3b` or `anthropic/…`. **Can use** limits a token to **Everything** or **Only these** providers, and **Delete** locks that app out at once.
 * The API listens on port 11480. Without **Reachable from the network**, only programs on Ignis itself can reach it. This is set here, not with the adapter chips of the firewall.
 

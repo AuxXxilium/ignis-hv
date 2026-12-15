@@ -10,7 +10,7 @@ What to do when something does not work, and where to find out why.
 
 **Lost your phone with the authenticator app?** Sign in with one of your recovery codes instead of the code. Without them, an administrator presses **Turn off two-factor sign-in** on your row of the **Users** page; you then sign in with your password alone and set it up again.
 
-**The page says your address is blocked?** Too many wrong passwords block an address for a while. Wait for the ban to end, or sign in from another address (your phone on mobile data) and lift it on **System › Sign-in protection** with **Unban**.
+**The page says your address is blocked?** Too many wrong passwords block an address for a while. Wait for the ban to end, or sign in from another address (your phone on mobile data) and lift it on **Network & Firewall › Sign-in protection** with **Unban**.
 
 **The firewall shut you out?** On the console of the box (a screen and keyboard on the PC) or over SSH, sign in as root and run `ignis-firewall disable`. It removes every firewall rule; switch the firewall on again once you have fixed the rule.
 

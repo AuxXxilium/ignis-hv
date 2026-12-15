@@ -183,9 +183,9 @@ A machine can drive a real device directly:
 
 A device you pass through is taken from Ignis while the machine runs and given back when it stops. Do not pass through the disk controller that holds Ignis's own disks.
 
-**Passthrough**, behind the **gear** in the header of **Virtual Machines** (press it again to get back to your machines), lists every device of the host with its group and its state, and shows which devices can be given to a machine on their own (**Isolatable**) and which only together with others (**Shared group**). **Use in VM** and **Return to host** let you test that a device can be taken, without starting a machine. A device that can split itself (SR-IOV, for example some Intel graphics) has **VFs** to set how many parts it makes, each for a different machine.
+**Host devices**, the view beside **Machines** on **Virtual Machines**, lists every PCIe and USB device of the host with its **Device group** and its state, and shows which devices can be given to a machine **On its own** and which only together with others (**Moves with others**). **Only those on their own** hides the rest. **Use in VM** and **Return to host** let you test that a device can be taken, without starting a machine. A device that can split itself (SR-IOV, for example some Intel graphics) has **Shared parts** to set how many parts it makes, each for a different machine.
 
-<img alt="Passthrough, behind the gear of Virtual Machines: the PCI devices of the host with their groups" src="../assets/guide/passthrough.png" width="100%">
+<img alt="Host devices on Virtual Machines: the PCI devices of the host with their device groups" src="../assets/guide/passthrough.png" width="100%">
 
 ### A whole disk: the disk itself
 

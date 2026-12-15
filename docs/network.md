@@ -1,13 +1,14 @@
 # 🌐 Network
 
-Everything about networks is on one page: **Network & Firewall**, in the **Host** group of the sidebar. It has five tabs:
+Everything about networks is on one page: **Network & Firewall**, in the **Host** group of the sidebar. It has six tabs:
 
 | Tab | What it is for |
 | :-- | :-- |
 | **Overview** | A map of the internet, Ignis and your networks with their devices, and the firewall's switch |
 | **Networks** | A card for every network card, WiFi card and network of your machines, each with all its settings |
 | **Router & DHCP** | Ignis as the router: the internet connection, your local networks, the addresses handed out on them and every device |
-| **Firewall** | Who may reach Ignis, and what it turns away: **Access**, **Protection**, **Outgoing**, **Port forwards** and **Blocked** |
+| **Firewall** | Who may reach Ignis, and what it turns away: **Protection** (with the **Access** card), **Outgoing**, **Port forwards** and **Blocked** |
+| **Sign-in protection** | Addresses that fail to sign in too often are blocked for a while |
 | **Network boot** | Computers on your network can start from Ignis |
 
 The router and the firewall have help of their own, behind the **?** of their tabs.
@@ -93,9 +94,9 @@ The firewall decides which services of Ignis can be reached, and from where. It 
 
 ### Access, in plain words
 
-<img alt="Firewall › Access: who may reach this appliance, and each app or service with Home network, Internet, Everywhere or Off" src="../assets/guide/firewall-access.png" width="100%">
+<img alt="Firewall › Protection: what the internet can reach and what is blocked, and the Access card with each app or service set to Home network, Internet, Everywhere or Off" src="../assets/guide/firewall-access.png" width="100%">
 
-**Access** opens on the plain view:
+The **Firewall** tab opens on **Protection**: at a glance what the internet can reach, what is blocked right now, unusual traffic and what waits for you, the blocklists and port scans. Below it, the **Access** card shows the plain view:
 
 * **Who may reach this appliance**: **My networks** (every network a service is open on), **Only my home network** (the network this browser is in) or **Only these addresses…** (the addresses or networks you type, such as `192.168.1.0/24`; your own has to be among them)
 * **Apps and services**: each app or service by its name, with **Home network**, **Internet** (only the network cards facing the internet), **Everywhere** or **Off**. The web interface can neither be switched off nor limited to the internet
@@ -110,7 +111,7 @@ Changes wait in one bar at the bottom of the page; **Save and apply** saves them
 
 ### The other firewall tabs
 
-* **Protection**: blocklists (Spamhaus DROP and FireHOL level 1) and whole countries, updated every hour, 6 or 12 hours, day or week, or only by hand; blocking addresses that scan for open ports, with the firewall's log beside them; and **Unusual traffic**, which learns what is normal on your network and tells you what is not. **Block** on a finding asks for how long; findings about addresses you always allow go to a list of their own. With the [AI](apps/ai.md) app installed, **Explain** describes a finding in plain words, and **Review by AI** can judge new findings on a timer and, if you let it, block attackers from the internet. The page offers the small model made for it (about 3 GB, no graphics card needed)
+* **Protection**, above **Access**: blocklists (Spamhaus DROP and FireHOL level 1) and whole countries, updated every hour, 6 or 12 hours, day or week, or only by hand; blocking addresses that scan for open ports, with the firewall's log beside them; and **Unusual traffic**, which learns what is normal on your network and tells you what is not. **Block** on a finding asks for how long; findings about addresses you always allow go to a list of their own. With the [AI](apps/ai.md) app installed, **Explain** describes a finding in plain words, and **Review by AI** can judge new findings on a timer and, if you let it, block attackers from the internet. The page offers the small model made for it (about 3 GB, no graphics card needed)
 * **Outgoing**: what Ignis itself, and the networks of your machines and containers, may reach
 * **Port forwards**: connections from the internet sent on to a device or machine behind Ignis (**Add a port forward**)
 * **Blocked**: what was turned away, and the addresses blocked right now. Each address shows the country it is registered in (its name on hover), or **your network** for your own devices. Ignis looks this up itself, from the address lists the internet registries publish; no address is sent anywhere
@@ -120,7 +121,16 @@ Each network card's **Zone** (**Home**, the default, or **Internet**) and its **
 > [!NOTE]
 > Machines on a bridged network sit on your home network directly; the firewall of Ignis does not filter them. Give them their own firewall.
 
-Repeated wrong passwords are handled apart from the firewall, under **System › Sign-in protection** (see [System](system.md#sign-in-protection)).
+## Sign-in protection
+
+Repeated wrong passwords are handled apart from the firewall, on the **Sign-in protection** tab. An address that fails to sign in too often is blocked, on the ports of that service, for the ban time. There is a box for **SSH**, the **Ignis sign-in**, and every installed app with sign-ins of its own (websites, mail, FTP and SFTP, share links).
+
+* The defaults at the top: **Attempts** within the **Time window**, then the **Ban time**. **Longer bans for repeat offenders** doubles the ban each time the same address returns, up to the **Longest ban**
+* **Never ban the home network** keeps private addresses out of it. Addresses of your own that should never be banned, such as your office, go on the firewall's **Always allowed** list (**Network & Firewall › Firewall › Access**, behind the gear), which this tab uses too
+* Each box lists its blocked addresses, with **Unban** and **Unban all**. A ban is also shown under the bell
+
+> [!TIP]
+> Blocked yourself? Sign in from another address (your phone on mobile data, for example) and unban yours, or use the console of the box.
 
 ## Network boot
 
