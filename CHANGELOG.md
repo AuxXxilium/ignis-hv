@@ -9,6 +9,7 @@ What each Ignis release brings, the newest first.
 
 ### 🧩 Smaller fixes
 - Storage › Disks: the spin-down choice on a disk card is no longer cut off, the size sits in a pill at the top, and the line about what the drive does is easier to read.
+- **Benchmark:** the single-core test always runs on the fastest core of the processor, so the score no longer depends on where the system happens to run it. On processors with different kinds of cores (Intel P-cores, E-cores and LP E-cores, AMD's compact cores), each other kind adds its own single-core result, for example "Single Core E-core".
 
 ### 🖥️ Machines
 - **A cloned machine keeps its disks.** The copies of the disks were made, but the clone was not connected to them and started without disks.
