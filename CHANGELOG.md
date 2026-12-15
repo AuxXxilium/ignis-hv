@@ -14,7 +14,7 @@ What each Ignis release brings, the newest first.
 ### 🧩 Smaller fixes
 - **Cloud Sync with FTP servers:** a folder with [ or ] in its name, such as Thunderbird's `[Gmail].sbd`, no longer stops a sync with "dirExists: unsupported LIST line". Cloud Sync checks how each FTP server lists such folders and picks the listing that works. Where none does, it leaves those folders out, names them at the task and deletes nothing for them at the destination; SFTP copies them as well.
 - Storage › Disks: the spin-down choice on a disk card is no longer cut off, the size sits in a pill at the top, and a drive in a volume shows the volume's layout as a pill too (for example RAID 1 | 1/2).
-- **Benchmark:** the single-core test always runs on the fastest core of the processor, so the score no longer depends on where the system happens to run it. On processors with different kinds of cores (Intel P-cores, E-cores and LP E-cores, AMD's compact cores), each other kind adds its own single-core result, for example "Single Core E-core".
+- **Benchmark:** the single-core test always runs on the fastest core of the processor, so the score no longer depends on where the system happens to run it. On processors with different kinds of cores (Intel P-cores, E-cores and LP E-cores, AMD's compact cores), each other kind adds its own single-core result, for example "Single Core E-core". For Intel graphics the GPU line also says how busy the graphics engine was and names a power or heat limit when one held it back, and the GPU test skips the video's sound, which saves processor time.
 
 ### 🖥️ Machines
 - **A cloned machine keeps its disks.** The copies of the disks were made, but the clone was not connected to them and started without disks.
