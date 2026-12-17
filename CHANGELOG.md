@@ -4,6 +4,9 @@ What each Ignis release brings, the newest first.
 
 ## Next
 
+### 🔒 Security
+- **Linux kernel 6.18.68**, which brings about 2,270 fixes since 6.18.65, among them security fixes in BPF, TCP and IPv6, netfilter, KVM, vhost, io_uring, the SMB client and server (ksmbd), Btrfs, XFS and ext4, WiFi (mac80211) and USB, and fixes for Intel's xe graphics driver. The extensions with drivers of their own (NVIDIA GPU, NVIDIA GPU Legacy, WiFi, Live TV) come built for the new kernel; update them together with Ignis.
+
 ### 🌐 Network
 - **Bandwidth & priority.** A new pane under Network & Firewall keeps your line responsive while it is full: turn on **Shape this adapter** for the adapter to your modem or router and enter about 90 % of the upload and download speed your provider gives you, with the connection type (fibre or Ethernet, cable, VDSL). Below it, **Priorities** lists kinds of traffic in order of importance: telephony, video calls, games, TV & IPTV, web, and downloads, backup & sync below **Everything else**. Drag an entry by its handle or move it with its arrows, switch entries on or off, and add your own by ports, a device (IP or MAC address), a virtual machine or a running service such as an extension or a Docker app. A change is in force at once, also for connections already open, and covers Ignis itself, its machines and, in router mode, every device of your local networks. The card shows per direction how much each priority sent and dropped. Shaping is off until you turn it on.
 - **MTU per adapter and network.** Each adapter, bond, VLAN and virtual network has an **MTU** section: 1500 bytes as before, or larger, for example 9000 for jumbo frames, up to what the adapter's driver takes. A network's MTU is also set on its ports and the machines' connections to it, and a VLAN can be at most as large as its adapter. The setting is kept and comes back after a restart.
