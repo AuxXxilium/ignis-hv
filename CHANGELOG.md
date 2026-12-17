@@ -9,6 +9,9 @@ What each Ignis release brings, the newest first.
 - **MTU per adapter and network.** Each adapter, bond, VLAN and virtual network has an **MTU** section: 1500 bytes as before, or larger, for example 9000 for jumbo frames, up to what the adapter's driver takes. A network's MTU is also set on its ports and the machines' connections to it, and a VLAN can be at most as large as its adapter. The setting is kept and comes back after a restart.
 - **Loop protection.** A cable plugged into two ports of the same network makes packets circle without end. Each network bridged to an adapter now has **MTU & loops**: Ignis watches for a loop and tells you under the bell. On request it also takes the port the loop came in through out of the network (never the uplink) until you let it go or for 30 minutes, and it can run the spanning tree protocol (STP) together with your switches.
 
+### 🖥️ Interface
+- The page you are on in the sidebar keeps the normal colour of its name, and the mark at its corner now has the colour of its section (blue in Files, amber in Host and so on) instead of the highlight colour.
+
 ## 26.12.16
 
 *2026-12-17*
