@@ -11,6 +11,8 @@ What each Ignis release brings, the newest first.
 
 ### 🖥️ Interface
 - The page you are on in the sidebar keeps the normal colour of its name, and the mark at its corner now has the colour of its section (blue in Files, amber in Host and so on) instead of the highlight colour.
+- **CPU power in the History.** System History records what the processor draws, and the memory where the processor counts it, as the average over each sample, and shows it in a new **CPU power (W)** chart for every range. It follows the History's recording switch, interval and retention, and it is recorded in memory and saved with the rest of the history, so it wakes no sleeping disk. Nothing is shown in a virtual machine or on a processor without power counters.
+- **The CPU power pill no longer shows an old value as current.** When a reading fails, the pill on the Monitor and on System › CPU & memory turns grey and its tooltip says how old the value is; after a second failed reading it disappears until the next good one. The CPU page now reads the power together with the processor's status.
 
 ## 26.12.16
 
