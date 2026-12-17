@@ -8,7 +8,7 @@ Run virtual machines, containers and apps on your own x86-64 PC or server.<br>
 Install it once, then manage everything from your browser.
 
 <a href="https://github.com/AuxXxilium/ignis-hv/releases/latest"><img alt="Download" src="https://img.shields.io/badge/download-red?style=for-the-badge&label=latest&color=%23FF0000"></a>
-<a href="https://discord.auxxxilium.tech"><img alt="Discord" src="https://img.shields.io/badge/discord-5865F2?style=for-the-badge&label=chat&color=%235865F2"></a>
+<a href="https://ndesk.xpenology.tech"><img alt="nDesk" src="https://img.shields.io/badge/ndesk-0D9488?style=for-the-badge&label=chat&color=%230D9488"></a>
 
 <br><br>
 
@@ -547,6 +547,6 @@ GPL-3.0. The included third-party drivers keep their own licenses.
 <div align="center">
 
 [![Stars](https://img.shields.io/github/stars/AuxXxilium/ignis-hv?style=for-the-badge&logo=github)](https://github.com/AuxXxilium/ignis-hv)
-[![Discord](https://img.shields.io/discord/639072565155069962?style=for-the-badge&logo=discord&label=Discord)](https://discord.auxxxilium.tech)
+[![nDesk](https://img.shields.io/badge/help_%26_community-nDesk-0D9488?style=for-the-badge)](https://ndesk.xpenology.tech)
 
 </div>

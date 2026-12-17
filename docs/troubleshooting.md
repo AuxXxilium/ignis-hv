@@ -65,7 +65,7 @@ If Ignis does not start at all, start the PC from a new installation USB stick a
 
 1. Look at the **?** help of the page
 2. On **Info**, press **Copy report**, and for hardware problems **Download logs** (look through the zip before posting it in public)
-3. Ask on [Discord](https://discord.auxxxilium.tech), with the report
+3. Ask on [nDesk](https://ndesk.xpenology.tech), with the report
 
 ---
 
