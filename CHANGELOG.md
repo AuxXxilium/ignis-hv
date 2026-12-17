@@ -2,6 +2,13 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+### 🌐 Network
+- **Bandwidth & priority.** A new pane under Network & Firewall keeps your line responsive while it is full: turn on **Shape this adapter** for the adapter to your modem or router and enter about 90 % of the upload and download speed your provider gives you, with the connection type (fibre or Ethernet, cable, VDSL). Below it, **Priorities** lists kinds of traffic in order of importance: telephony, video calls, games, TV & IPTV, web, and downloads, backup & sync below **Everything else**. Drag an entry by its handle or move it with its arrows, switch entries on or off, and add your own by ports, a device (IP or MAC address), a virtual machine or a running service such as an extension or a Docker app. A change is in force at once, also for connections already open, and covers Ignis itself, its machines and, in router mode, every device of your local networks. The card shows per direction how much each priority sent and dropped. Shaping is off until you turn it on.
+- **MTU per adapter and network.** Each adapter, bond, VLAN and virtual network has an **MTU** section: 1500 bytes as before, or larger, for example 9000 for jumbo frames, up to what the adapter's driver takes. A network's MTU is also set on its ports and the machines' connections to it, and a VLAN can be at most as large as its adapter. The setting is kept and comes back after a restart.
+- **Loop protection.** A cable plugged into two ports of the same network makes packets circle without end. Each network bridged to an adapter now has **MTU & loops**: Ignis watches for a loop and tells you under the bell. On request it also takes the port the loop came in through out of the network (never the uplink) until you let it go or for 30 minutes, and it can run the spanning tree protocol (STP) together with your switches.
+
 ## 26.12.16
 
 *2026-12-17*
