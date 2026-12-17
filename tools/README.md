@@ -1,16 +1,16 @@
 # 🧰 Tools
 
-Programs to go with Ignis. They are on a release of their own, [tools-26.12.16](https://github.com/AuxXxilium/ignis-hv/releases/tag/tools-26.12.16), so Ignis never takes them for an update.
+Programs to go with Ignis. They are on a release of their own, [tools-26.12.17](https://github.com/AuxXxilium/ignis-hv/releases/tag/tools-26.12.17), so Ignis never takes them for an update.
 
-## 💻 The Ignis app 0.7.0
+## 💻 The Ignis app 0.7.2
 
 Drive, Chat & Calls, AI, your cameras, and backups of your computer — for your computer.
 
 | System | Download | Notes |
 |---|---|---|
-| Windows | [ignis-app-0.7.0-windows-x64.zip](https://github.com/AuxXxilium/ignis-hv/releases/download/tools-26.12.16/ignis-app-0.7.0-windows-x64.zip) | Unzip and start `ignis_app.exe`. Includes the whole-system backup for Ignis Recovery. Windows may warn once, because the app isn't signed |
-| macOS | [ignis-app-0.7.0-macos.dmg](https://github.com/AuxXxilium/ignis-hv/releases/download/tools-26.12.16/ignis-app-0.7.0-macos.dmg) | The app isn't signed: open it the first time with right-click › **Open** |
-| Linux (x86-64) | [ignis-app-0.7.0-linux-x64.tar.gz](https://github.com/AuxXxilium/ignis-hv/releases/download/tools-26.12.16/ignis-app-0.7.0-linux-x64.tar.gz) | Unpack and start `ignis-app`. The tray icon needs a desktop that shows tray icons (on GNOME: the AppIndicator extension) |
+| Windows | [ignis-app-0.7.2-windows-x64.zip](https://github.com/AuxXxilium/ignis-hv/releases/download/tools-26.12.17/ignis-app-0.7.2-windows-x64.zip) | Unzip and start `ignis_app.exe`. Includes the whole-system backup for Ignis Recovery. Windows may warn once, because the app isn't signed |
+| macOS | [ignis-app-0.7.2-macos.dmg](https://github.com/AuxXxilium/ignis-hv/releases/download/tools-26.12.17/ignis-app-0.7.2-macos.dmg) | The app isn't signed: open it the first time with right-click › **Open** |
+| Linux (x86-64) | [ignis-app-0.7.2-linux-x64.tar.gz](https://github.com/AuxXxilium/ignis-hv/releases/download/tools-26.12.17/ignis-app-0.7.2-linux-x64.tar.gz) | Unpack and start `ignis-app`. The tray icon needs a desktop that shows tray icons (on GNOME: the AppIndicator extension) |
 
 * **Starts at login**, quietly into the tray. Switch it off in the app's settings.
 * **Backups of your computer**: your own files without any password. Backing up every user's files, or the whole computer for Ignis Recovery, asks once for the administrator password (on Linux the system's own password dialog, on macOS the usual one, on Windows the usual prompt).
@@ -25,10 +25,10 @@ Brings a computer back from its backup on Ignis: start the computer from Ignis R
 
 | Download | Notes |
 |---|---|
-| [ignis-recovery.iso](https://github.com/AuxXxilium/ignis-hv/releases/download/tools-26.12.16/ignis-recovery.iso) | Burn it, or write it to a USB stick (the same file works for both, e.g. with Rufus or balenaEtcher). Starts on BIOS and UEFI computers |
+| [ignis-recovery.iso](https://github.com/AuxXxilium/ignis-hv/releases/download/tools-26.12.17/ignis-recovery.iso) | Burn it, or write it to a USB stick (the same file works for both, e.g. with Rufus or balenaEtcher). Starts on BIOS and UEFI computers |
 
 You can also start Ignis Recovery **over the network** without any stick: switch on **Network & Firewall › Network boot** on Ignis and start the computer from the network. The **Backup & Sync** page offers the same image for download.
 
 ## ✅ Checksums
 
-[SHA256SUMS](https://github.com/AuxXxilium/ignis-hv/releases/download/tools-26.12.16/SHA256SUMS) — the SHA-256 of every file above.
+[SHA256SUMS](https://github.com/AuxXxilium/ignis-hv/releases/download/tools-26.12.17/SHA256SUMS) — the SHA-256 of every file above.
