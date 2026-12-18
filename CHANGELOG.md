@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.17
+
+*2026-12-18*
 
 ### 🔒 Security
 - **Linux kernel 6.18.68**, which brings about 2,270 fixes since 6.18.65, among them security fixes in BPF, TCP and IPv6, netfilter, KVM, vhost, io_uring, the SMB client and server (ksmbd), Btrfs, XFS and ext4, WiFi (mac80211) and USB, and fixes for Intel's xe graphics driver. The extensions with drivers of their own (NVIDIA GPU, NVIDIA GPU Legacy, WiFi, Live TV) come built for the new kernel; update them together with Ignis.
