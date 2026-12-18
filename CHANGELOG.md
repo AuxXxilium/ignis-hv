@@ -2,6 +2,11 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+### 🧩 Extensions
+- **Intel Compute: OpenCL and Level Zero on older Intel graphics too.** Besides Tiger Lake and newer, the extension now brings Intel's compute runtime for Broadwell, Skylake, Kaby Lake, Coffee Lake, Comet Lake, Apollo Lake, Gemini Lake, Ice Lake and Elkhart Lake graphics (Gen8 to Gen11), so OpenCL programs such as FFmpeg's OpenCL filters (HDR tone mapping) work on them as well. Each graphics card is driven by the one runtime made for it. Update it to 1.1.0-26.12.18.
+
 ## 26.12.17
 
 *2026-12-18*
