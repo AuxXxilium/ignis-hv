@@ -5,6 +5,7 @@ What each Ignis release brings, the newest first.
 ## Next
 
 ### 🧩 Extensions
+- **SNMP, a new extension.** Home Assistant, LibreNMS, Zabbix, PRTG and other monitoring tools can now read Ignis over SNMP: load, memory, disk space, network traffic, CPU and disk temperatures, disk health and the number of machines, and the UPS of the UPS extension as the standard UPS-MIB (battery charge, minutes left, load, voltages, on battery or not). It is read-only, answers only on the adapters you pick (never on an internet adapter), and the firewall opens UDP port 161 on those adapters only. Sign in with SNMPv3 (SHA-256 and AES) or a community of your own, made at random when you install it. **Copy the sensors** gives ready-made entries for Home Assistant's configuration.yaml, and the help lists the UPS values' OIDs. Reading the values never wakes a sleeping disk. For the UPS alone, Home Assistant's NUT integration with the UPS page's NUT server stays the simpler way.
 - **Intel Compute: OpenCL and Level Zero on older Intel graphics too.** Besides Tiger Lake and newer, the extension now brings Intel's compute runtime for Broadwell, Skylake, Kaby Lake, Coffee Lake, Comet Lake, Apollo Lake, Gemini Lake, Ice Lake and Elkhart Lake graphics (Gen8 to Gen11), so OpenCL programs such as FFmpeg's OpenCL filters (HDR tone mapping) work on them as well. Each graphics card is driven by the one runtime made for it. Update it to 1.1.0-26.12.18.
 
 ## 26.12.17
