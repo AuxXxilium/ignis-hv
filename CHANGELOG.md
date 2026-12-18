@@ -21,6 +21,7 @@ What each Ignis release brings, the newest first.
 
 ### 🧩 Extensions
 - **Arx DSM: Restore keeps a DSM that updated itself.** If DSM has installed an update of its own since **Upgrade loader**, **Restore** now puts DSM's new boot files on the restored loader disk too, and the loader builds once before it starts DSM. Before, the restored disk started DSM's new system with the older boot files of its last build.
+- **NVIDIA GPU and NVIDIA GPU Legacy: Docker containers with GPUs named by CDI start again.** A container that names its GPUs as `nvidia.com/gpu=all` (or `--device nvidia.com/gpu=...`) stopped with "fork/exec /usr/bin/nvidia-cdi-hook: no such file or directory": the program was missing from both extensions. Update them to 595.99.02-26.12.18 and 580.196.11-26.12.18.
 
 ## 26.12.16
 
