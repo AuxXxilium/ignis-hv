@@ -6,6 +6,7 @@ What each Ignis release brings, the newest first.
 
 ### 🌐 Network
 - **Bonds: their adapters show as members, not as missing.** The adapters of a bond (for example eth2 and eth3 in bond0) were listed under Networks as "not present" with a warning. They now appear inside the bond's card, each marked "in bond0" with its link and speed, and count as adapters again. An adapter that is really gone still shows the warning. The bonding driver's control file no longer shows up as an adapter called "bonding_masters", on the Networks page, in the monitor, the firewall, the router, DHCP and the extensions that list adapters.
+- **Network for machines on large servers.** On a server with many PCI devices (a dual Xeon has over 300) the setup of a network for machines stayed on "Loading", because reading the hardware took longer than the page waited. It now takes a fraction of the time.
 - **"Default route" instead of "Internet" in an adapter's settings.** The switch that picks the adapter for the default route was labelled "Internet", which was easy to misread. It is now called **Default route**: traffic to addresses outside the local networks leaves through that adapter, and the firewall and DNS stay as they are.
 
 ### 💾 Storage
