@@ -21,6 +21,7 @@ What each Ignis release brings, the newest first.
 - **Monitor: Standby and Shared for integrated graphics.** An Intel graphics chip that is idle (for example one run by the xe driver) now shows **Standby** for its load and clock instead of a dash and 0 MHz, and an integrated GPU shows its memory as **Shared** (it uses the system's memory) instead of a dash, as Arc Control does.
 
 ### 🖥️ Interface
+- **Pages load faster on large servers.** On servers with many processor threads, disks or PCI devices, Storage, the CPU settings and the hardware lists of a machine's settings open in a fraction of the time they took, because Ignis reads the hardware with far fewer steps. What the pages show is unchanged.
 - **Load as rings, without the Live stats switch.** The cards of running machines, LXC containers and Docker containers show their CPU and memory load as rings at all times, so the **Live stats** switch and the extra row of figures under each card are gone.
 - **Memory in GB.** The memory of a virtual machine and the memory and swap of a container are now entered in gigabytes, with decimals (for example 0.5 or 1.5), and the hint reads "Up to 374.5 GB; 372.3 GB free on this host". Existing values stay exactly as they were. Game Servers takes its memory limit in GB too, Mail its mailbox quota, and update leftovers and Docker image sizes show in GB once they are large enough.
 
