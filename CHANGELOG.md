@@ -46,7 +46,7 @@ What each Ignis release brings, the newest first.
 - **Ratings and tags.** Stars and keywords a camera or another program saved in your photos are read, and you can change them, also for many photos at once. The timeline and the search filter by rating and tag. Your stars and tags are yours alone; the files stay as they are.
 - **Stacks.** A RAW photo and the JPEG your camera saved with it, and the shots of a burst, show as one picture with the number of photos; one click shows them all.
 - **Motion photos and Live Photos.** Motion photos from Google and Samsung phones and Live Photos from iPhones move when you point at them, or when you press and hold them in the viewer.
-- **Partner sharing.** Give another account your whole timeline to look at, from a date if you like. Your partner sees your photos in their timeline and can switch them off there; what you archived or locked away stays private. You can stop sharing at any time, and so can they.
+- **Partner sharing.** Give another account your photos to look at, from a date if you like: you pick which of your own folders it sees, your library folders in shares that are yours and the folders your phone backs up to. Other accounts' photos are never part of it, also not for an admin. Your partner sees your photos in their timeline and can switch them off there; what you archived or locked away stays private. You can stop sharing at any time, and so can they.
 
 ### 👁️ Vision Runtime
 - **Smart search and text in pictures** for Photos: a picture and words in a hundred languages compared in one space (SigLIP 2), and text read in pictures (PP-OCRv5). On the Intel graphics when there is one, else on the processor. The package is larger because of it, about 630 MB.
