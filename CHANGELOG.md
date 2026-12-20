@@ -2,6 +2,12 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+### 📱 Ignis app
+- **Phone backup straight into Photos.** The Ignis app on your phone now backs up your photos and videos into Photos itself: the folder you pick in a share you may write to becomes one of your Photos folders, and each picture lands there in a folder for its year, under the name and with the date it has on your phone. A photo goes only once, also from a second phone of yours or after you reinstalled the app, because Ignis checks first which ones it already has. A backup that was interrupted, by a lost connection or a closed app, carries on where it stopped. Live Photos keep their photo and video together. The Photos tab of the app marks your newest photos as backed up or waiting. Each account's backups stay its own. On iPhone and iPad the backup now also runs in the background when iOS allows it.
+- **Offline videos and music.** A new **Offline** tab keeps videos from Video Station and albums and playlists from Audio Station on your phone or computer, to watch and listen without a connection. For videos you choose the quality, so Ignis can make a smaller copy first. Downloads carry on after an interruption, and where you stopped a video and which songs you heard go back to Ignis once it can be reached again.
+
 ## 26.12.20
 
 *2026-12-20*
