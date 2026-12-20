@@ -59,12 +59,16 @@ What each Ignis release brings, the newest first.
 
 ### 🌐 Web Station
 - **Sign in with Ignis first.** A reverse proxy can ask for an Ignis sign-in before anyone reaches the app behind it, for every account or only the roles and accounts you pick. The app gets the signed-in account in the usual headers (Remote-User and X-Forwarded-User), and /_ignis/logout signs a visitor out of the site.
+- **App passwords for apps on a protected site.** A site that asks for an Ignis sign-in can also take app passwords (Basic auth) from apps that cannot sign in in a browser. It is off until you switch it on, works only over HTTPS, and takes only app passwords switched on for **Protected websites** in the account's profile, never the Ignis password. Wrong tries count for the sign-in protection.
+- The app behind a protected site no longer receives the visitor's Ignis session cookie.
 
 ### 📈 Status Monitor (new extension)
 - **Know when something stops working.** Status Monitor checks your websites (the answer, a word on the page, the certificate and when it expires), TCP ports, ping, DNS records, devices on your network (by IP or MAC address, also those that ignore ping), Docker containers, virtual machines and extensions, each as often as you like. A check counts as down only after the retries you set, and you are told when it goes down and when it comes back: under the bell, and by webhook, email or the Ignis app as set under System > Notifications.
 - **History and uptime.** Each check shows its recent results, response times, uptime for 24 hours, 7 and 30 days, the last 90 days at a glance and what happened when. **Test** tries a check before you save it; **Check now**, **Pause** and **Resume** are in the list.
 - **Public status page.** Off until you switch it on behind the gear: a read-only page for visitors without an account, with only the checks you pick, showing their name, whether they are up and their uptime, never addresses or error messages.
-- Only accounts with the System permission see and change the checks.
+- Every account can look at the checks, their history and uptime. Only accounts with the System permission add, change, pause or delete checks and change the settings; for the others a website's address is shown without user name, password or query.
+- The public status page is also at the short address **/status** of your Ignis while it is switched on.
+- A website address with a user name and password in it (https://user:password@host/) signs in with them.
 
 ### 🔑 Passwords (new extension)
 - **A password manager for everyone on Ignis.** Passwords keeps your passwords, notes, cards and files on the appliance, for the Bitwarden apps on phones and computers, the Bitwarden browser extensions, the Bitwarden command line and the web vault at `/vault` on Ignis. Each account has its own vault, encrypted on your device with your master password before anything reaches Ignis, so neither Ignis nor an administrator can open it. Changes show up on your other devices at once. It is Vaultwarden, running on Ignis itself.
