@@ -38,6 +38,15 @@ What each Ignis release brings, the newest first.
 - **Similar photos.** **Similar** in a photo's view lists the pictures that look most like it.
 - **Results best first.** Photos whose name, folder or place has your words come first, then those with the words in their text or caption, then those that look like what you described. A small mark on a picture says what it was found by.
 - **Describe photos with AI** (off until you switch it on in the settings): a model of the AI extension running on this appliance, such as Gemma 3, writes a sentence about each photo in your language, which the search finds as well. Online AI services are never used for this.
+- **Memories.** Over the timeline, Photos shows what you took on this day in earlier years (1 year ago, 2 years ago ...) and, from December to February, your year in review with your favourites and best rated photos. A tap plays it as a full-screen slideshow. Under the gear, **Tell me when there is a new memory** lets the bell tell you once a day, and email or webhook as you set them up in System › Notifications.
+- **Map.** Your photos with a place on a world map, gathered into circles you can click to see the photos taken there. The map comes with Photos and asks no server. **Detailed map from OpenStreetMap** loads OpenStreetMap's map instead; it is off until you switch it on.
+- **Duplicates.** Photos finds files that are the same and photos that look alike (saved again, smaller or slightly edited). Pick the one to keep, and the others go into Drive's recycle bin, where you can restore them.
+- **Archive.** Archived photos leave the timeline, memories and the map, and stay in albums, folders and search.
+- **Locked folder.** Photos you move there are hidden behind a PIN of your own: they leave your timeline, albums, search, memories, the map and everything you share.
+- **Ratings and tags.** Stars and keywords a camera or another program saved in your photos are read, and you can change them, also for many photos at once. The timeline and the search filter by rating and tag. Your stars and tags are yours alone; the files stay as they are.
+- **Stacks.** A RAW photo and the JPEG your camera saved with it, and the shots of a burst, show as one picture with the number of photos; one click shows them all.
+- **Motion photos and Live Photos.** Motion photos from Google and Samsung phones and Live Photos from iPhones move when you point at them, or when you press and hold them in the viewer.
+- **Partner sharing.** Give another account your whole timeline to look at, from a date if you like. Your partner sees your photos in their timeline and can switch them off there; what you archived or locked away stays private. You can stop sharing at any time, and so can they.
 
 ### 👁️ Vision Runtime
 - **Smart search and text in pictures** for Photos: a picture and words in a hundred languages compared in one space (SigLIP 2), and text read in pictures (PP-OCRv5). On the Intel graphics when there is one, else on the processor. The package is larger because of it, about 630 MB.
