@@ -17,6 +17,12 @@ What each Ignis release brings, the newest first.
 - **Your year in music.** The start page shows your plays, hours, top artists and songs of the year, and what you listened to a year ago today.
 - **ListenBrainz.** Under Apps you can send what you play to ListenBrainz with your own token. It is off until you switch it on.
 
+### 📁 Drive
+- **Videos through Video Station.** With Video Station installed, a video in Drive opens in its player: files your browser cannot play, such as MKV with HEVC, AVI or WMV, are converted while they play, on the graphics card where there is one. Choose the sound track and the subtitles, also subtitle files beside the video (.srt, .vtt). Drive remembers where you stopped, for your account; for a video in a Video Station library it is the same place Video Station shows.
+- **Music through Audio Station.** With Audio Station installed, music plays in a bar at the foot of Drive that keeps playing while you browse, with title, artist and cover. **Play folder** puts the folder's music in the queue, with its subfolders if you like, and a right-click adds songs to the queue. Formats your browser cannot play, such as ALAC, APE or WMA, are converted by Audio Station.
+- **Pictures with Photos.** With Photos installed, pictures in Drive get a **Slideshow**, **Details** with the date, camera, lens, exposure and place, **Live** to play motion photos and Live Photos, and **Open in Photos** for a picture in one of your Photos libraries.
+- Each app only plays what Drive lets you open. Without them, Drive plays pictures, videos and music as before; share links for people without an account are unchanged.
+
 ## 26.12.20
 
 *2026-12-20*
