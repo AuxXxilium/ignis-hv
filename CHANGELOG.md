@@ -32,6 +32,16 @@ What each Ignis release brings, the newest first.
 - **Pictures with Photos.** With Photos installed, pictures in Drive get a **Slideshow**, **Details** with the date, camera, lens, exposure and place, **Live** to play motion photos and Live Photos, and **Open in Photos** for a picture in one of your Photos libraries.
 - Each app only plays what Drive lets you open. Without them, Drive plays pictures, videos and music as before; share links for people without an account are unchanged.
 
+### 🖼️ Photos
+- **Smart search.** Describe what you are looking for in your own words, in any language: *dog on the beach*, *Hund am Strand* or *chien sur la plage* find the same pictures. Photos reads every picture once in the background with the Vision Runtime, at low priority, and goes on where it stopped after a restart; the search page shows how many it has read so far. Everything happens on this appliance.
+- **Text in photos.** Words on signs, receipts and documents in your pictures are read and found by the search, in Latin and Cyrillic script. A photo's info shows the text read in it.
+- **Similar photos.** **Similar** in a photo's view lists the pictures that look most like it.
+- **Results best first.** Photos whose name, folder or place has your words come first, then those with the words in their text or caption, then those that look like what you described. A small mark on a picture says what it was found by.
+- **Describe photos with AI** (off until you switch it on in the settings): a model of the AI extension running on this appliance, such as Gemma 3, writes a sentence about each photo in your language, which the search finds as well. Online AI services are never used for this.
+
+### 👁️ Vision Runtime
+- **Smart search and text in pictures** for Photos: a picture and words in a hundred languages compared in one space (SigLIP 2), and text read in pictures (PP-OCRv5). On the Intel graphics when there is one, else on the processor. The package is larger because of it, about 630 MB.
+
 ## 26.12.20
 
 *2026-12-20*
