@@ -104,6 +104,9 @@ What each Ignis release brings, the newest first.
 ### 🖥️ Interface
 - **Calmer status corners.** The coloured corner on a card now only shows the state of something that runs, such as a machine, a container or a service, or something that needs your attention. Plain on/off settings and rules no longer get one, as their switch already says it: the API access card, the clock, the services under Sign-in protection (each shows a small On or Off pill instead), the filing rules in Documents, series rules and sources in Live TV, and conversion rules in Drive (a small Off pill on what is off).
 
+### 🔒 Security
+- **Secrets locked to your hardware.** On a machine with a TPM 2.0, the key Ignis seals its secrets with (app passwords for network shares and music apps, the admin token and push keys of Passwords) is now kept in the TPM. A copy of the data volume or of a configuration backup can no longer open them on another machine. An existing key moves into the TPM by itself at the first start after the update, without anything to do and without losing a password. Firmware and system updates do not affect it. If the TPM is cleared or the disks move to other hardware, the bell and the Users page say what has to be entered again, and **Reset app passwords** under Users starts over. Machines without a TPM work as before.
+
 ## 26.12.20
 
 *2026-12-20*
