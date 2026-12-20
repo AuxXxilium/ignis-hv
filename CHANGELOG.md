@@ -51,6 +51,14 @@ What each Ignis release brings, the newest first.
 ### 👁️ Vision Runtime
 - **Smart search and text in pictures** for Photos: a picture and words in a hundred languages compared in one space (SigLIP 2), and text read in pictures (PP-OCRv5). On the Intel graphics when there is one, else on the processor. The package is larger because of it, about 630 MB.
 
+### 🪪 Single sign-on
+- **Sign in to your apps with your Ignis account.** Under **System › Single sign-on**, Ignis becomes the sign-in of other apps that speak OpenID Connect, such as Grafana, Nextcloud, Gitea or Portainer. Add an app with its redirect address, enter the client ID, the secret and the discovery address in the app, and its users sign in with their Ignis account, two-factor sign-in and trusted devices included. The app never sees a password.
+- **You decide who may sign in where.** Each app is open to every account or only to the roles and accounts you pick. Every account is asked once what an app may know (name, email address, role), and an app's sign-out can sign you out of Ignis too.
+- **Secure by design.** Only the authorization code flow with PKCE, exact redirect addresses, codes that last a minute and work once, signed ID tokens with a key that renews itself every 90 days, and refresh tokens that change with each use. Secrets are kept only as hashes.
+
+### 🌐 Web Station
+- **Sign in with Ignis first.** A reverse proxy can ask for an Ignis sign-in before anyone reaches the app behind it, for every account or only the roles and accounts you pick. The app gets the signed-in account in the usual headers (Remote-User and X-Forwarded-User), and /_ignis/logout signs a visitor out of the site.
+
 ### 📈 Status Monitor (new extension)
 - **Know when something stops working.** Status Monitor checks your websites (the answer, a word on the page, the certificate and when it expires), TCP ports, ping, DNS records, devices on your network (by IP or MAC address, also those that ignore ping), Docker containers, virtual machines and extensions, each as often as you like. A check counts as down only after the retries you set, and you are told when it goes down and when it comes back: under the bell, and by webhook, email or the Ignis app as set under System > Notifications.
 - **History and uptime.** Each check shows its recent results, response times, uptime for 24 hours, 7 and 30 days, the last 90 days at a glance and what happened when. **Test** tries a check before you save it; **Check now**, **Pause** and **Resume** are in the list.
