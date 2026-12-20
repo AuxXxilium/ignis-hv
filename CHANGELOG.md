@@ -17,6 +17,15 @@ What each Ignis release brings, the newest first.
 - **Your year in music.** The start page shows your plays, hours, top artists and songs of the year, and what you listened to a year ago today.
 - **ListenBrainz.** Under Apps you can send what you play to ListenBrainz with your own token. It is off until you switch it on.
 
+### 🎬 Video Station
+- **Seek previews.** Hold the pointer over the bar under a video to see a small picture of that moment, with the time and the chapter. Video Station makes them in the background, at the lowest priority, on the graphics card where it can. The Jellyfin apps show them too (Trickplay).
+- **Skip intro and Skip credits.** Video Station finds the intro the episodes of a season share by its sound, and the credits at the end, also of films. While they run, a button skips them; at the end of an episode, **Skip credits: next episode** goes on to the next one. Jellyfin apps that skip intros get them as well.
+- **Chapters** of a video are marked on the bar and listed in the player.
+- **Subtitles from OpenSubtitles.** Switched on in the settings with your own free API key, **Find subtitles online…** in the player looks for subtitles in your languages and adds the one you pick, for everyone who plays that video. It is off until you switch it on. Jellyfin apps now also get the subtitle files beside a video.
+- **Watch together.** Open a room from the player and send its link: everyone who opens it with their Ignis account watches the same video at the same place, and play, pause, jumps and the next episode are shared.
+- **Offline in the Ignis app.** The app can ask Video Station for a smaller copy of a video (1080p, 720p or 480p) to keep on the phone, and where you stopped watching there comes back to Video Station.
+- Fixed: subtitles inside a video file did not show in the player in the browser.
+
 ### 📁 Drive
 - **Videos through Video Station.** With Video Station installed, a video in Drive opens in its player: files your browser cannot play, such as MKV with HEVC, AVI or WMV, are converted while they play, on the graphics card where there is one. Choose the sound track and the subtitles, also subtitle files beside the video (.srt, .vtt). Drive remembers where you stopped, for your account; for a video in a Video Station library it is the same place Video Station shows.
 - **Music through Audio Station.** With Audio Station installed, music plays in a bar at the foot of Drive that keeps playing while you browse, with title, artist and cover. **Play folder** puts the folder's music in the queue, with its subfolders if you like, and a right-click adds songs to the queue. Formats your browser cannot play, such as ALAC, APE or WMA, are converted by Audio Station.
