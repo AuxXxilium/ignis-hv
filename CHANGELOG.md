@@ -118,6 +118,7 @@ What each Ignis release brings, the newest first.
 
 ### 🔒 Security
 - **Secrets locked to your hardware.** On a machine with a TPM 2.0, the key Ignis seals its secrets with (app passwords for network shares and music apps, the admin token and push keys of Passwords) is now kept in the TPM. A copy of the data volume or of a configuration backup can no longer open them on another machine. An existing key moves into the TPM by itself at the first start after the update, without anything to do and without losing a password. Firmware and system updates do not affect it. If the TPM is cleared or the disks move to other hardware, the bell and the Users page say what has to be entered again, and **Reset app passwords** under Users starts over. Machines without a TPM work as before.
+- **Fewer services running.** An unused TFTP server that listened on every network and accepted uploads no longer starts; network boot keeps working as before. Unused start scripts are gone too, so System › Services no longer lists a "dnsmasq" that never ran. Cron now starts as it should, and **Start** on a service that is already running simply says so.
 
 ## 26.12.20
 
