@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.20
+
+*2026-12-20*
 
 ### 🌐 Network
 - **Bonds and VLANs in a section of their own.** Under Networks, **This appliance** now lists only the hardware: network adapters, WiFi cards and USB adapters. Bonds and the VLANs of this appliance have their own section, **Bonds & VLANs**, between it and Virtual networks. A bond's card shows its address, its mode, its members with their link and speed, and the virtual network bridged to it; a VLAN's card names the adapter it runs on. **New bond** and **New VLAN** in the section's header start the same dialog as New network.
