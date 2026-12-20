@@ -57,6 +57,14 @@ What each Ignis release brings, the newest first.
 - **Public status page.** Off until you switch it on behind the gear: a read-only page for visitors without an account, with only the checks you pick, showing their name, whether they are up and their uptime, never addresses or error messages.
 - Only accounts with the System permission see and change the checks.
 
+### 🔗 Several hosts
+- **Replication to a second Ignis.** Under System › Link › Replication, choose a share or a virtual machine and a linked host, and it is copied there on a schedule you set: every few minutes, hourly, daily at a time or only by hand. The last copies are kept there, as many as you choose. Only what changed travels: a share file by file, a machine block by block. A running machine is copied as of one moment without stopping it, with its file systems frozen for that moment when its guest agent is installed. The copies go over SSH, encrypted, with a key the other host only lets write copies, and a bandwidth limit keeps them from filling your line. Each job shows its last run and its history, and the bell tells you when a copy fails, by email or webhook too as set under System › Notifications.
+- **Start a machine on the other host.** When a host is gone, **Start here** on the host holding the copies makes the newest copy (or an older one) a machine of that host and starts it, and **Make writable here** turns the copy of a share into a share there. This never happens on its own: it is refused while the machine still runs on its host, and while that host cannot be reached only after you confirm it is down. The first host then pauses the replication and does not start its own copy again, also after a restart.
+- **Fail back.** **Fail back** copies the machine or the share back while it keeps running, stops it, copies the last changes and puts it in place on the first host, which starts the machine and goes on replicating. What the first host had is kept beside it.
+- **All your hosts at a glance.** System › Link › Hosts shows each linked host with its version and whether an update is out, how many machines run, its free space and what System Health finds there. **Check for updates** asks it to look now, and its machines can be started and stopped from here. Each host checks these against its own account of your name.
+- **Open the other host signed in.** **Open** takes you to the other host's interface already signed in, as your account of the same name there, if that account may change its settings. Otherwise you see its sign-in page.
+- Fixed: a machine protected by high availability was copied to its standby only once; every later copy failed.
+
 ## 26.12.20
 
 *2026-12-20*
