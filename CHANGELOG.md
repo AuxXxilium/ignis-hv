@@ -63,6 +63,16 @@ What each Ignis release brings, the newest first.
 - **Safe sign-in.** Wrong master passwords, admin tokens and two-step codes are slowed down and count for the firewall's protection against guessing, and the last day's failed sign-ins are listed. Vaultwarden's own admin page is behind an admin token of which only a hash is kept; show it or make a new one behind the gear.
 - Backup & Sync backs up the vaults, their attachments and the settings. Nothing leaves Ignis by itself: website icons are only fetched when you switch them on.
 
+### 🏠 MQTT & Home Assistant (new extension)
+- **An MQTT broker for your smart home.** Home Assistant, Zigbee2MQTT, Tasmota, Shelly, ESPHome and other devices can now talk to each other on Ignis, through Eclipse Mosquitto. Port 1883, and port 8883 with TLS on the appliance's own certificate; which networks reach it you choose with the adapter chips under Network & Firewall › Access.
+- **Users and topics.** Nobody signs in without a user of the page. Give an Ignis account MQTT access (it can set its own MQTT password on the page; a disabled or deleted account cannot sign in any more), or make a user for a device or app. Each user gets the topics it may read and write.
+- **Ignis in Home Assistant.** Switch it on and Ignis shows up in Home Assistant by itself, as one device: CPU, memory, load, temperatures, each disk's temperature and SMART health, the space on each volume, the UPS, which machines, containers and extensions run, the network throughput, and power and energy from the Energy extension, ready for Home Assistant's Energy dashboard. It can also send to the broker Home Assistant already uses. The **?** on the page explains how to add it in Home Assistant.
+- **Switches you choose.** Machines and extensions can be started and stopped from Home Assistant only once you pick them, one by one, and only by MQTT users you allow to. A machine is shut down cleanly.
+
+### ⚡ Energy (new extension)
+- **What Ignis draws and costs.** The power now, and the energy per hour, day and month, with the cost at your price per kWh. Measured where the hardware can (a server's BMC, or a UPS that only this appliance hangs on); otherwise from the processor's and graphics cards' own counters plus an estimate for the rest, always marked as estimated.
+- **Off and on by itself.** Set when Ignis shuts down (machines, containers and extensions are stopped cleanly first) and when the board's clock switches it on again, and see the next time and what the clock really holds, with a warning when something would keep it off.
+
 ### 📄 Documents
 - **Text read by PP-OCR.** With the Vision Runtime on, its PP-OCR reads your scans and photos of letters: Latin and Cyrillic writing line by line, without choosing a language, and photos and small print often better than before. Tesseract still reads when the Vision Runtime is off. Choose under **Reads the text** in the settings.
 - **PDF/A.** The searchable PDF of a scan or photo is now PDF/A, the format for keeping documents for decades.
