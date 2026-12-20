@@ -24,6 +24,7 @@ What each Ignis release brings, the newest first.
 - **Subtitles from OpenSubtitles.** Switched on in the settings with your own free API key, **Find subtitles online…** in the player looks for subtitles in your languages and adds the one you pick, for everyone who plays that video. It is off until you switch it on. Jellyfin apps now also get the subtitle files beside a video.
 - **Watch together.** Open a room from the player and send its link: everyone who opens it with their Ignis account watches the same video at the same place, and play, pause, jumps and the next episode are shared.
 - **Offline in the Ignis app.** The app can ask Video Station for a smaller copy of a video (1080p, 720p or 480p) to keep on the phone, and where you stopped watching there comes back to Video Station.
+- **Your own libraries.** Each account now sees only its own video libraries and those shared with it. **Share…** beside a folder in the settings gives it to the accounts you choose, or to everyone who uses Video Station, to watch only. Search, lists, Continue watching, downloads, Watch together, Drive's player and the Jellyfin apps all keep to this. Libraries you had before are the main administrator's and stay shared with everyone who had Video Station, so nothing disappears; narrow them when you like.
 - Fixed: subtitles inside a video file did not show in the player in the browser.
 
 ### 📁 Drive
