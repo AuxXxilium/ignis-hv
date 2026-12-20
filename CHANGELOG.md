@@ -51,6 +51,12 @@ What each Ignis release brings, the newest first.
 ### 👁️ Vision Runtime
 - **Smart search and text in pictures** for Photos: a picture and words in a hundred languages compared in one space (SigLIP 2), and text read in pictures (PP-OCRv5). On the Intel graphics when there is one, else on the processor. The package is larger because of it, about 630 MB.
 
+### 📈 Status Monitor (new extension)
+- **Know when something stops working.** Status Monitor checks your websites (the answer, a word on the page, the certificate and when it expires), TCP ports, ping, DNS records, devices on your network (by IP or MAC address, also those that ignore ping), Docker containers, virtual machines and extensions, each as often as you like. A check counts as down only after the retries you set, and you are told when it goes down and when it comes back: under the bell, and by webhook, email or the Ignis app as set under System > Notifications.
+- **History and uptime.** Each check shows its recent results, response times, uptime for 24 hours, 7 and 30 days, the last 90 days at a glance and what happened when. **Test** tries a check before you save it; **Check now**, **Pause** and **Resume** are in the list.
+- **Public status page.** Off until you switch it on behind the gear: a read-only page for visitors without an account, with only the checks you pick, showing their name, whether they are up and their uptime, never addresses or error messages.
+- Only accounts with the System permission see and change the checks.
+
 ## 26.12.20
 
 *2026-12-20*
