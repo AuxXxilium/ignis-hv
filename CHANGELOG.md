@@ -101,6 +101,9 @@ What each Ignis release brings, the newest first.
 - **Open the other host signed in.** **Open** takes you to the other host's interface already signed in, as your account of the same name there, if that account may change its settings. Its second factor is not asked again if you signed in here with one, or if your account has none on either host; otherwise you see its sign-in page.
 - Fixed: a machine protected by high availability was copied to its standby only once; every later copy failed.
 
+### 🖥️ Interface
+- **Calmer status corners.** The coloured corner on a card now only shows the state of something that runs, such as a machine, a container or a service, or something that needs your attention. Plain on/off settings and rules no longer get one, as their switch already says it: the API access card, the clock, the services under Sign-in protection (each shows a small On or Off pill instead), the filing rules in Documents, series rules and sources in Live TV, and conversion rules in Drive (a small Off pill on what is off).
+
 ## 26.12.20
 
 *2026-12-20*
