@@ -124,6 +124,9 @@ What each Ignis release brings, the newest first.
 - **Router self-check: no false alarm after a start.** Right after Ignis starts, or after a change, a service that is still coming up (AdGuard Home or the DNS of a network, the DHCP server, a network's address, the routing) shows as **Starting…** instead of **Problem**, rings no bell, and the card checks again by itself when its time is up. For DNS the check waits for the service that really answers there, AdGuard Home included, and asks again before it reports nothing answering. A service that is still down after that shows as a problem as before.
 - Fixed: a network port set to a fixed address could still take a second address and a default route by DHCP, on a router from its own DHCP server.
 
+### 💾 Backup & Sync
+- Fixed: Backup & Sync came without Ignis Recovery, so a system backup of a computer offered no recovery stick or CD to download and network boot had no recovery to start.
+
 ### 💻 Virtual machines
 - Fixed: a machine with a passed-through device that the host still used failed to start with a bare QEMU error. It now says which device is still in use by the host and that you hand it over under Virtual Machines › Host devices.
 - Fixed: sharing an Intel graphics card that cannot be shared by its driver (for example on Intel N95 and N100) said to check SR-IOV and VT-d in the firmware. It now says that the card's driver cannot share it.
