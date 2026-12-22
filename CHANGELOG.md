@@ -58,6 +58,7 @@ What each Ignis release brings, the newest first.
 - **One extension for your graphics cards.** The GPU Support Runtime takes the place of Intel Compute, NVIDIA GPU and its legacy driver. It looks at the cards in your machine and downloads only what they need: the compute part for Intel graphics and NPUs, the current NVIDIA driver, or the legacy one for older NVIDIA cards. With cards of both makers, you get both parts. AMD cards need nothing here; their drivers come with the Media Runtime, and the page says so.
 - **Your installation moves over by itself** with the update. Settings, the choice of driver and what you switched off stay as they are, and a part that is already current is not downloaded again. If a download fails, what you had goes on working and the page offers to try again; an interrupted download goes on where it stopped.
 - **Without internet**, you can download the part on another computer and upload it on the extension's page.
+- Fixed: Docker containers with an NVIDIA card failed to start with an ldconfig error.
 - **Runtimes in a group of their own.** On the Extensions page, the runtimes that other apps build on are in a group at the bottom, closed until you open it; updates still show on it. If your machine has an Intel or NVIDIA card and the GPU Support Runtime is not installed, the page suggests it once, and you can hide that.
 
 ### 👁️ Vision Runtime
@@ -151,6 +152,7 @@ What each Ignis release brings, the newest first.
 - Fixed: the list of machines could take 5 to 13 seconds to appear when guests did not answer, for example while they were still starting. It now shows right away, and the CPU figure a moment later.
 - Fixed: a machine with a passed-through device that the host still used failed to start with a bare QEMU error. It now says which device is still in use by the host and that you hand it over under Virtual Machines › Host devices.
 - **Passed-through devices after a restart.** A machine with a passed-through device takes it over by itself when it starts, also by autostart after Ignis restarted, once someone with the passthrough permission has given that device to virtual machines. A device the host still needs, such as the controller of your data disks or the network adapter you reach Ignis through, is refused with the reason.
+- **NVIDIA cards while they are in use.** You can give an NVIDIA card to a virtual machine while Vision or an AI model computes on it: they let it go within seconds, carry on without it, and use it again once you take it back. If another program still uses the card, Ignis names it instead of waiting forever.
 - Only accounts with the passthrough permission may add, change or remove a machine's PCI devices.
 - **SR-IOV removed.** Host devices no longer splits graphics or network cards into virtual functions (Shared parts). A machine that used one starts without it and says so in the bell and in its settings: choose passthrough of a whole device, a virtual GPU or a virtual network adapter instead.
 
