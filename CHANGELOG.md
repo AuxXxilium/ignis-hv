@@ -103,6 +103,13 @@ What each Ignis release brings, the newest first.
 - **Off and on by itself.** **Schedule** sets when Ignis shuts down (machines, containers and extensions are stopped cleanly first) and when the board's clock switches it on again, with the next time and what the clock really holds, and a warning when something would keep it off. What happens when the power fails, and the order things shut down in, is on the same view.
 - The setup asks for your electricity price too.
 
+### 🧩 Hardware support
+- **New hardware.** Ignis runs on Linux 6.18.70, with support taken over from newer Linux versions: the onboard Intel network card and the graphics of Panther Lake, with deeper idle states that save power, the Realtek network chips RTL8125K, RTL8125CP and RTL9151A, the USB network adapter TRENDnet TUC-ET2G v2.0, and the NVMe SSD Memblaze PBlaze5, which showed no disk before.
+- **More sensors.** Temperatures and fans of boards with the NCT6126D or NCT6122D chip and of the ASRock Z890 Pro-A and B650I Lightning WiFi, and the temperature of more AMD processors.
+- **SSD fixes.** The Micron 2200 could return wrong data on some reads, the ADATA XPG GAMMIX S70 BLADE was slow at every synced write, and Samsung 860 and 870 SATA SSDs on AMD controllers ran into timeouts. The Samsung 990 PRO, 990 EVO Plus and PM9D3a can be passed through to a virtual machine.
+- **Passthrough.** Devices behind a Pericom PI7C9X2G304 switch get IOMMU groups of their own, and the Intel DG1 and AMD's NPU are no longer reset in a way that hangs them.
+- USB network adapters with the RTL8156B chip could show no link; they connect again. The wireless receivers of EWEADN mice and Keychron keyboards work.
+
 ### 🎮 NVIDIA GPU
 - **One extension for every card.** NVIDIA GPU Legacy is part of **NVIDIA GPU** now. It picks the driver your card needs by itself: the current one for GTX 16, RTX 20 and newer, the legacy driver 580 for GTX 750 to GTX 1080 Ti, TITAN X, Xp and V and Quadro M and P, which is downloaded only when your card needs it. A computer with an older and a newer card takes the legacy driver, which drives both.
 - If you had NVIDIA GPU Legacy, installing NVIDIA GPU takes it over with its settings, and its driver is kept, so nothing is downloaded again.
