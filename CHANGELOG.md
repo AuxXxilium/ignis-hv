@@ -16,6 +16,7 @@ What each Ignis release brings, the newest first.
 - **Gapless, crossfade and a waveform.** Songs follow each other without a gap, and **Crossfade** in the output menu blends them over 2 to 12 seconds (never inside one album, a book or a podcast). The seek bar shows the song's waveform.
 - **Your year in music.** The start page shows your plays, hours, top artists and songs of the year, and what you listened to a year ago today.
 - **ListenBrainz.** Under Apps you can send what you play to ListenBrainz with your own token. It is off until you switch it on.
+- Fixed: genres and playlists whose songs have no cover showed a broken picture; they show their symbol now.
 
 ### 🎬 Video Station
 - **Seek previews.** Hold the pointer over the bar under a video to see a small picture of that moment, with the time and the chapter. Video Station makes them in the background, at the lowest priority, on the graphics card where it can. The Jellyfin apps show them too (Trickplay).
