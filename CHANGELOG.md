@@ -35,6 +35,9 @@ What each Ignis release brings, the newest first.
 - Each app only plays what Drive lets you open. Without them, Drive plays pictures, videos and music as before; share links for people without an account are unchanged.
 
 - **Earlier versions.** When a share is replicated to a linked host, **Earlier versions** in Drive shows a folder as it was in one of the copies kept there, also with what was deleted since, and puts back the files and folders you tick. A file that is there now is kept beside it. You see this only in shares you may change.
+- **One access list.** Who may use a share on the network now has it in Drive too, with the same rights, set in one list in the share's editor. What Drive allowed on its own was added to the shares' lists. A share that lets guests in gives nothing more in Drive unless you switch on **Guests' level also applies in Drive for signed-in users**.
+- The office editor no longer starts its welcome tour by itself when you open a document; **Help › Show Tour** still has it.
+
 ### 🖼️ Photos
 - **Smart search.** Describe what you are looking for in your own words, in any language: *dog on the beach*, *Hund am Strand* or *chien sur la plage* find the same pictures. Photos reads every picture once in the background with the Vision Runtime, at low priority, and goes on where it stopped after a restart; the search page shows how many it has read so far. Everything happens on this appliance.
 - **Text in photos.** Words on signs, receipts and documents in your pictures are read and found by the search, in Latin and Cyrillic script. A photo's info shows the text read in it.
@@ -79,6 +82,7 @@ What each Ignis release brings, the newest first.
 - Backup & Sync backs up the vaults, their attachments and the settings. Nothing leaves Ignis by itself: website icons are only fetched when you switch them on.
 - **A name of its own.** With Web Station installed, give Passwords its own name such as vault.example.com behind the gear: Web Station makes the website with its certificate, and the web vault and the apps answer there. /vault on Ignis stays.
 - **Push to phones.** The Bitwarden apps learn of changes at once when you enter this server's installation id and key from bitwarden.com/host behind the gear. Bitwarden gives them per server, not per person, so one administrator sets them once for everyone. It stays off until you do.
+- **Invite by user name.** An administrator picks the account to invite by its user name.
 
 ### 🏠 MQTT & Home Assistant (new extension)
 - **An MQTT broker for your smart home.** Home Assistant, Zigbee2MQTT, Tasmota, Shelly, ESPHome and other devices can now talk to each other on Ignis, through Eclipse Mosquitto. Port 1883, and port 8883 with TLS on the appliance's own certificate; which networks reach it you choose with the adapter chips under Network & Firewall › Access.
@@ -105,6 +109,7 @@ What each Ignis release brings, the newest first.
 - **Export.** Download the documents of a search, or the ones you marked, as one ZIP with the originals, the searchable PDFs, the text and a list of their filing.
 - **Date rules.** A rule can take the document's date from right after words such as "Rechnungsdatum" or "Date of issue".
 - **A scan folder per person.** A folder in the inbox named like an Ignis account belongs to that account: what a scanner saves there is that person's.
+- Uploads work before an archive folder is chosen: documents are kept in Documents' own folder until you pick a folder in a share.
 
 ### 🔗 Several hosts
 - **Replication to a second Ignis.** Under System › Link › Replication, choose a share or a virtual machine and a linked host, and it is copied there on a schedule you set: every few minutes, hourly, daily at a time or only by hand. The last copies are kept there, as many as you choose. Only what changed travels: a share file by file, a machine block by block. A running machine is copied as of one moment without stopping it, with its file systems frozen for that moment when its guest agent is installed. The copies go over SSH, encrypted, with a key the other host only lets write copies, and a bandwidth limit keeps them from filling your line. Each job shows its last run and its history, and the bell tells you when a copy fails, by email or webhook too as set under System › Notifications.
@@ -129,17 +134,27 @@ What each Ignis release brings, the newest first.
 
 ### 💻 Virtual machines
 - Fixed: a machine with a passed-through device that the host still used failed to start with a bare QEMU error. It now says which device is still in use by the host and that you hand it over under Virtual Machines › Host devices.
-- Fixed: sharing an Intel graphics card that cannot be shared by its driver (for example on Intel N95 and N100) said to check SR-IOV and VT-d in the firmware. It now says that the card's driver cannot share it.
+- **Passed-through devices after a restart.** A machine with a passed-through device takes it over by itself when it starts, also by autostart after Ignis restarted, once someone with the passthrough permission has given that device to virtual machines. A device the host still needs, such as the controller of your data disks or the network adapter you reach Ignis through, is refused with the reason.
+- Only accounts with the passthrough permission may add, change or remove a machine's PCI devices.
+- **SR-IOV removed.** Host devices no longer splits graphics or network cards into virtual functions (Shared parts). A machine that used one starts without it and says so in the bell and in its settings: choose passthrough of a whole device, a virtual GPU or a virtual network adapter instead.
 
 ### 📦 Containers and extensions
 - Fixed: the Containers list showed no address for a running LXC container.
 - Fixed: when NVIDIA GPU cannot start, the Extensions page now says why (for example that there is no NVIDIA graphics card in this computer).
 - Fixed: upgrading an extension such as Git Server or Web Station could report "Install failed" although the upgrade had worked.
+- **Runtimes stay while they are needed.** Media Runtime and the other runtimes can no longer be uninstalled while installed extensions need them; the Extensions page names those extensions.
 
 ### 🖥️ Interface
 - **Calmer status corners.** The coloured corner on a card now only shows the state of something that runs, such as a machine, a container or a service, or something that needs your attention. Plain on/off settings and rules no longer get one, as their switch already says it: the API access card, the clock, the services under Sign-in protection (each shows a small On or Off pill instead), the filing rules in Documents, series rules and sources in Live TV, and conversion rules in Drive (a small Off pill on what is off).
 - **Restart services on a schedule.** Schedules has a new task, **Restart services**: pick system services such as SSH, the file shares, the firewall or the Docker engine, and your apps, from one list with a search. Apps that build on a picked app are restarted with it, in the right order, and the web server is only reloaded, last, so open pages stay signed in. What is not running is left alone unless you switch on **Start what is not running**. Each run lists every service as restarted, failed with the reason, or skipped, **History** keeps the last ten runs, and a failure shows in the bell.
 - **Benchmark: why a graphics card gave no result.** When the GPU test cannot run on a card, the benchmark now says why in a few words: no GPU device because the driver is not loaded, no render device, no permission on the render device, GPU firmware not loaded, VA-API not available, or the encoder failed. When an extension is missing it names it as the Extensions page does, for example **Media Runtime missing** or **NVIDIA GPU missing**. The page shows these in your language. The system row that said DSM is now called **OS** and shows Ignis with its version.
+
+### 🗄️ Storage
+- **Data volume check at start.** When the data volume's file system has recorded errors or was not shut down cleanly, Ignis checks and repairs it before mounting it, and tells you in the bell, by notification and in the log. A healthy volume starts as quickly as before.
+
+### ⚙️ Settings backup
+- **All secrets travel with a passphrase.** A settings backup with a passphrase now carries every sealed secret, such as certificates, SSH host keys, app passwords and the extensions' passwords and keys, and the machine you restore it on seals them with its own key. Without a passphrase, the restore lists what you have to enter again.
+- **Move or Copy.** Restoring a backup from another machine asks whether this machine takes the other one's place (**Move**) or becomes a second machine with the same settings and an identity of its own (**Copy**), so the two can be linked afterwards.
 
 ### 🔒 Security
 - **Every secret sealed, and locked to your hardware.** Ignis now keeps every password, token and key it stores sealed with one key of its own: the email password, the dynamic DNS password or token, the notification webhook, the API token, WiFi passwords, the secrets of linked hosts, the BMC password, two-step sign-in codes and container registry logins, the single sign-on signing key, the web certificate's key with the local root and the Let's Encrypt account, the SSH host keys, and in the extensions the keys and passwords of VPN, Backup, Cloud Sync, Sync, Drive, Web Station, UPS, SNMP, SAN, AdGuard, Remote Desktop, Download Station, Audio Station, Video Station, Documents, Calendar & Contacts, AI, Surveillance, Git Server, Status Monitor, MQTT and Live TV, Web Station's DNS, DKIM and site certificate keys, Webmail, Live TV's playlist addresses and the Surveillance alert webhook. Programs that can only read a file get theirs in memory, never on the disks. On a machine with a TPM 2.0 that key is kept in the TPM, so a copy of the disks or of a configuration backup can no longer open any of them on another machine. Everything you stored before is sealed by itself at the first start after the update, without losing a value. Firmware and system updates do not affect it. If the TPM is cleared or the disks move to other hardware, Ignis stays reachable: it makes a new web certificate and new SSH host keys by itself, and the bell and the Users page list what has to be entered again, **Reset app passwords** under Users starts over, and System › Backup & move says the same before you move. Machines without a TPM keep the key on the data volume as before.
