@@ -133,6 +133,7 @@ What each Ignis release brings, the newest first.
 - Fixed: Backup & Sync came without Ignis Recovery, so a system backup of a computer offered no recovery stick or CD to download and network boot had no recovery to start.
 
 ### 💻 Virtual machines
+- **Console:** the Ctrl+Alt+Del button works again when the Display Runtime is installed.
 - Fixed: the list of machines could take 5 to 13 seconds to appear when guests did not answer, for example while they were still starting. It now shows right away, and the CPU figure a moment later.
 - Fixed: a machine with a passed-through device that the host still used failed to start with a bare QEMU error. It now says which device is still in use by the host and that you hand it over under Virtual Machines › Host devices.
 - **Passed-through devices after a restart.** A machine with a passed-through device takes it over by itself when it starts, also by autostart after Ignis restarted, once someone with the passthrough permission has given that device to virtual machines. A device the host still needs, such as the controller of your data disks or the network adapter you reach Ignis through, is refused with the reason.
