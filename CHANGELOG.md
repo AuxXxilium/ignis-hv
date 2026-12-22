@@ -143,6 +143,7 @@ What each Ignis release brings, the newest first.
 - Fixed: when NVIDIA GPU cannot start, the Extensions page now says why (for example that there is no NVIDIA graphics card in this computer).
 - Fixed: upgrading an extension such as Git Server or Web Station could report "Install failed" although the upgrade had worked.
 - **Runtimes stay while they are needed.** Media Runtime and the other runtimes can no longer be uninstalled while installed extensions need them; the Extensions page names those extensions.
+- Fixed: cloning an LXC container that has a fixed address gave the clone the same address. The clone now gets its own address by DHCP.
 
 ### 🖥️ Interface
 - **CPU and memory at a glance.** A running machine or container now always shows both rings, CPU and memory, in the list and on its card. A value that is not measured yet, or that the guest does not report, is an empty ring that says so when you point at it, and the CPU figure comes within seconds of opening the page. **New machine** and **New container** now sit top right on the page with its other buttons.
