@@ -122,6 +122,7 @@ What each Ignis release brings, the newest first.
 
 ### 🛡️ Network & Firewall
 - **Router self-check: no false alarm after a start.** Right after Ignis starts, or after a change, a service that is still coming up (AdGuard Home or the DNS of a network, the DHCP server, a network's address, the routing) shows as **Starting…** instead of **Problem**, rings no bell, and the card checks again by itself when its time is up. For DNS the check waits for the service that really answers there, AdGuard Home included, and asks again before it reports nothing answering. A service that is still down after that shows as a problem as before.
+- Fixed: a network port set to a fixed address could still take a second address and a default route by DHCP, on a router from its own DHCP server.
 
 ### 📦 Containers and extensions
 - Fixed: the Containers list showed no address for a running LXC container.
