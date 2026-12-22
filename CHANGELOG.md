@@ -131,6 +131,7 @@ What each Ignis release brings, the newest first.
 ### 📦 Containers and extensions
 - Fixed: the Containers list showed no address for a running LXC container.
 - Fixed: when NVIDIA GPU cannot start, the Extensions page now says why (for example that there is no NVIDIA graphics card in this computer).
+- Fixed: upgrading an extension such as Git Server or Web Station could report "Install failed" although the upgrade had worked.
 
 ### 🖥️ Interface
 - **Calmer status corners.** The coloured corner on a card now only shows the state of something that runs, such as a machine, a container or a service, or something that needs your attention. Plain on/off settings and rules no longer get one, as their switch already says it: the API access card, the clock, the services under Sign-in protection (each shows a small On or Off pill instead), the filing rules in Documents, series rules and sources in Live TV, and conversion rules in Drive (a small Off pill on what is off).
