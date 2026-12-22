@@ -144,6 +144,7 @@ What each Ignis release brings, the newest first.
 - **Router self-check: no false alarm after a start.** Right after Ignis starts, or after a change, a service that is still coming up (AdGuard Home or the DNS of a network, the DHCP server, a network's address, the routing) shows as **Starting…** instead of **Problem**, rings no bell, and the card checks again by itself when its time is up. For DNS the check waits for the service that really answers there, AdGuard Home included, and asks again before it reports nothing answering. A service that is still down after that shows as a problem as before.
 - Fixed: a network port set to a fixed address could still take a second address and a default route by DHCP, on a router from its own DHCP server.
 - **Rules for Ignis's own ports.** If you add a firewall rule that blocks a port Ignis needs itself, such as the web interface or SSH, or an address on all ports, the page now tells you under the rule that Ignis's own ports stay open on home adapters, and where you limit who gets in.
+- The notes of the two firewall rules every Ignis starts with show in your language.
 - Fixed: in a narrow window and on a phone the fields of a firewall rule were too small to use, the note most of all.
 
 ### 💾 Backup & Sync
@@ -179,6 +180,7 @@ What each Ignis release brings, the newest first.
 
 ### 🗄️ Storage
 - **Data volume check at start.** When the data volume's file system has recorded errors or was not shut down cleanly, Ignis checks and repairs it before mounting it, and tells you in the bell, by notification and in the log. A healthy volume starts as quickly as before.
+- Fixed: erasing a disk was always refused.
 
 ### ⚙️ Settings backup
 - **All secrets travel with a passphrase.** A settings backup with a passphrase now carries every sealed secret, such as certificates, SSH host keys, app passwords and the extensions' passwords and keys, and the machine you restore it on seals them with its own key. Without a passphrase, the restore lists what you have to enter again.
@@ -187,6 +189,8 @@ What each Ignis release brings, the newest first.
 ### 🔒 Security
 - **Every secret sealed, and locked to your hardware.** Ignis now keeps every password, token and key it stores sealed with one key of its own: the email password, the dynamic DNS password or token, the notification webhook, the API token, WiFi passwords, the secrets of linked hosts, the BMC password, two-step sign-in codes and container registry logins, the single sign-on signing key, the web certificate's key with the local root and the Let's Encrypt account, the SSH host keys, and in the extensions the keys and passwords of VPN, Backup, Cloud Sync, Sync, Drive, Web Station, UPS, SNMP, SAN, AdGuard, Remote Desktop, Download Station, Audio Station, Video Station, Documents, Calendar & Contacts, AI, Surveillance, Git Server, Status Monitor, MQTT and Live TV, Web Station's DNS, DKIM and site certificate keys, Webmail, Live TV's playlist addresses and the Surveillance alert webhook. Programs that can only read a file get theirs in memory, never on the disks. On a machine with a TPM 2.0 that key is kept in the TPM, so a copy of the disks or of a configuration backup can no longer open any of them on another machine. Everything you stored before is sealed by itself at the first start after the update, without losing a value. Firmware and system updates do not affect it. If the TPM is cleared or the disks move to other hardware, Ignis stays reachable: it makes a new web certificate and new SSH host keys by itself, and the bell and the Users page list what has to be entered again, **Reset app passwords** under Users starts over, and System › Backup & move says the same before you move. Machines without a TPM keep the key on the data volume as before.
 - **Fewer services running.** An unused TFTP server that listened on every network and accepted uploads no longer starts; network boot keeps working as before. Unused start scripts are gone too, so System › Services no longer lists a "dnsmasq" that never ran, nor Cron, which nothing in Ignis used. **Start** on a service that is already running simply says so.
+- **Your sign-in stays out of web addresses.** The key of your session no longer appears in any address the interface or an extension opens; it travels in a header instead. A reverse proxy in front of Ignis that logs addresses no longer logs it. Downloads, pictures, music and videos get an address of their own that opens only that one file, for a limited time, and stops working when you sign out.
+- Fixed: signing in to a container registry in your profile saved the wrong token, so pulling private images failed. Enter the token once more after the update.
 
 ## 26.12.20
 
