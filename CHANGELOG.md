@@ -143,7 +143,7 @@ What each Ignis release brings, the newest first.
 ### 🛡️ Network & Firewall
 - **Router self-check: no false alarm after a start.** Right after Ignis starts, or after a change, a service that is still coming up (AdGuard Home or the DNS of a network, the DHCP server, a network's address, the routing) shows as **Starting…** instead of **Problem**, rings no bell, and the card checks again by itself when its time is up. For DNS the check waits for the service that really answers there, AdGuard Home included, and asks again before it reports nothing answering. A service that is still down after that shows as a problem as before.
 - Fixed: a network port set to a fixed address could still take a second address and a default route by DHCP, on a router from its own DHCP server.
-- **Rules for Ignis's own ports.** If you add a firewall rule that blocks a port Ignis needs itself, such as the web interface or SSH, the page now tells you under the rule that the port stays open on home adapters, and where you limit who gets in.
+- **Rules for Ignis's own ports.** If you add a firewall rule that blocks a port Ignis needs itself, such as the web interface or SSH, or an address on all ports, the page now tells you under the rule that Ignis's own ports stay open on home adapters, and where you limit who gets in.
 - Fixed: in a narrow window and on a phone the fields of a firewall rule were too small to use, the note most of all.
 
 ### 💾 Backup & Sync
