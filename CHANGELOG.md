@@ -123,6 +123,10 @@ What each Ignis release brings, the newest first.
 ### 🛡️ Network & Firewall
 - **Router self-check: no false alarm after a start.** Right after Ignis starts, or after a change, a service that is still coming up (AdGuard Home or the DNS of a network, the DHCP server, a network's address, the routing) shows as **Starting…** instead of **Problem**, rings no bell, and the card checks again by itself when its time is up. For DNS the check waits for the service that really answers there, AdGuard Home included, and asks again before it reports nothing answering. A service that is still down after that shows as a problem as before.
 
+### 📦 Containers and extensions
+- Fixed: the Containers list showed no address for a running LXC container.
+- Fixed: when NVIDIA GPU cannot start, the Extensions page now says why (for example that there is no NVIDIA graphics card in this computer).
+
 ### 🖥️ Interface
 - **Calmer status corners.** The coloured corner on a card now only shows the state of something that runs, such as a machine, a container or a service, or something that needs your attention. Plain on/off settings and rules no longer get one, as their switch already says it: the API access card, the clock, the services under Sign-in protection (each shows a small On or Off pill instead), the filing rules in Documents, series rules and sources in Live TV, and conversion rules in Drive (a small Off pill on what is off).
 - **Restart services on a schedule.** Schedules has a new task, **Restart services**: pick system services such as SSH, the file shares, the firewall or the Docker engine, and your apps, from one list with a search. Apps that build on a picked app are restarted with it, in the right order, and the web server is only reloaded, last, so open pages stay signed in. What is not running is left alone unless you switch on **Start what is not running**. Each run lists every service as restarted, failed with the reason, or skipped, **History** keeps the last ten runs, and a failure shows in the bell.
