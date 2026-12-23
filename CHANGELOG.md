@@ -29,6 +29,8 @@ What each Ignis release brings, the newest first.
 ### 📱 Android Apps
 - **Videos play.** Fixed: videos in Android apps, such as YouTube, showed a green picture without the film. They now play with picture and sound.
 - **Your keyboard in Android.** Android takes the layout of the keyboard of the computer you open it with, so umlauts, accents, Y and Z arrive as they are printed on the keys. Another layout can be chosen in the settings.
+- Fixed: Network Shares chosen for Android were empty for its apps. They are now under **Shares** in Android's storage, for reading and, where your account may, for writing.
+- Fixed: the folders of an account's Android data are now protected against links that could have led Ignis to files outside them.
 - Fixed: an app opened from the list was started but not shown while Android was already open.
 - Fixed: when an app could not be installed, no message came. Ignis now says why, for example that an app is made only for ARM processors.
 
