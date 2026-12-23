@@ -147,6 +147,7 @@ What each Ignis release brings, the newest first.
 - **Rules for Ignis's own ports.** If you add a firewall rule that blocks a port Ignis needs itself, such as the web interface or SSH, or an address on all ports, the page now tells you under the rule that Ignis's own ports stay open on home adapters, and where you limit who gets in.
 - The notes of the two firewall rules every Ignis starts with show in your language.
 - Fixed: in a narrow window and on a phone the fields of a firewall rule were too small to use, the note most of all.
+- Fixed: an adapter with a fixed IPv4 address could also ask for an address by DHCP while IPv6 was on, and so get a second address or a second default route.
 
 ### 💾 Backup & Sync
 - Fixed: Backup & Sync came without Ignis Recovery, so a system backup of a computer offered no recovery stick or CD to download and network boot had no recovery to start.
