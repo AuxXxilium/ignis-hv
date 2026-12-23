@@ -30,14 +30,26 @@ What each Ignis release brings, the newest first.
 - **Videos play.** Fixed: videos in Android apps, such as YouTube, showed a green picture without the film. They now play with picture and sound.
 - **Your keyboard in Android.** Android takes the layout of the keyboard of the computer you open it with, so umlauts, accents, Y and Z arrive as they are printed on the keys. Another layout can be chosen in the settings.
 - Fixed: Network Shares chosen for Android were empty for its apps. They are now under **Shares** in Android's storage, for reading and, where your account may, for writing.
-- **Taking over is a fresh start.** When another account takes Android over, it always starts again with that account's shares, also with **One Android for everybody**; before, the shares of the first account stayed visible there. When an account loses its right to a share, its Android stops within a minute.
+- **Everybody has their own Android.** The setting **One Android for everybody** is gone: each account sees only its own apps, files and sign-ins. An Android that was shared so far belongs to the main admin after the update, with everything in it, and the others start with a new one. When another account takes over, Android starts again with that account's shares. An admin can delete an account's Android data, but not look into it.
+- When an account loses its right to a share, its Android stops within a minute.
+- Fixed: the screen of an app that was only watched, such as a long video, broke off for a moment after some minutes.
 - Fixed: the folders of an account's Android data are now protected against links that could have led Ignis to files outside them.
 - Fixed: an app opened from the list was started but not shown while Android was already open.
 - Fixed: when an app could not be installed, no message came. Ignis now says why, for example that an app is made only for ARM processors.
 
+### 👤 Accounts and their data
+- **What belongs to an account goes with it.** When you delete an account, its saved connections in Remote Desktop, its download queue, its calendars and contacts and its sign-in to the chat go too, as Android, Web Browser and Windows profiles already do. A new account with the same name starts empty. Files on shares, downloaded ones too, and messages in shared chats stay. The window that asks before deleting says all this.
+- **Leftovers of deleted accounts.** What accounts deleted before this update left in these apps is set aside. No new account gets it; an admin finds it there as **From deleted accounts** and can delete it, but not look into it.
+- **Remote Desktop: private unless you share.** A connection made in the guided setup now belongs only to whoever made it. On each of your own connections that is shared, the card says so and has the switch to end it.
+- **Download Station: only your own downloads.** Accounts that manage storage no longer see what others download. They see how many downloads each account has, how large and how fast they are, and can pause or remove them.
+
 ### 📁 Network Shares
 - Fixed: accounts that are not allowed to manage storage were not offered their shares in Windows Apps, Android Apps, Download Station and LXC containers, and could not share their folders with a partner in Photos. Everywhere now the rights set for the share under Network Shares count.
 - **Shares stay just files.** Programs in Windows Apps and Android can no longer leave a file on a share that would run with full rights on the appliance, and websites in Web Station cannot start one with more rights than their own.
+
+### 📦 LXC containers
+- Fixed: a container with a Network Share did not start, or could not read or write the share. This works again, and a container restored from a backup gets only the shares that whoever restores it may use.
+- **Read only at first.** A share you add to a container is now read only until you allow writing. Containers you already have keep their setting.
 
 ### ⚡ Performance
 - **Less load at rest.** The services in the background now look at what changed instead of doing all their work again every few seconds: firewall, router and DHCP, Link, the log, AdGuard Home, Git Server, Antivirus, the media server, Video Station and Photos. A small router with nothing else to do uses a fraction of the processor time it did, and open pages of the interface ask for less as well. Changes to the network, to ports or to the firewall take effect as quickly as before.
