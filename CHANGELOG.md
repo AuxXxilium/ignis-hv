@@ -37,6 +37,7 @@ What each Ignis release brings, the newest first.
 
 ### 📁 Network Shares
 - Fixed: accounts that are not allowed to manage storage were not offered their shares in Windows Apps, Android Apps, Download Station and LXC containers, and could not share their folders with a partner in Photos. Everywhere now the rights set for the share under Network Shares count.
+- **Shares stay just files.** Programs in Windows Apps and Android can no longer leave a file on a share that would run with full rights on the appliance, and websites in Web Station cannot start one with more rights than their own.
 
 ### ⚡ Performance
 - **Less load at rest.** The services in the background now look at what changed instead of doing all their work again every few seconds: firewall, router and DHCP, Link, the log, AdGuard Home, Git Server, Antivirus, the media server, Video Station and Photos. A small router with nothing else to do uses a fraction of the processor time it did, and open pages of the interface ask for less as well. Changes to the network, to ports or to the firewall take effect as quickly as before.
