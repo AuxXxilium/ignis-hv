@@ -144,6 +144,32 @@ What each Ignis release brings, the newest first.
 - Fixed: in a narrow window and on a phone the fields of a firewall rule were too small to use, the note most of all.
 - Fixed: an adapter with a fixed IPv4 address could also ask for an address by DHCP while IPv6 was on, and so get a second address or a second default route.
 
+#### The built-in AI in numbers
+
+How it judges findings, compared with fixed rules and with the language model of the AI extension (gemma3:4b), on 115 findings it was not trained on:
+
+| | Fixed rules | gemma3:4b | Built-in AI |
+|---|---|---|---|
+| Harmless traffic wrongly called a threat (of 45) | 24 | 24 | **3** |
+| Harmless traffic recognized as harmless (of 45) | 0 | 1 | **18** |
+| Attacks called a threat (of 70) | 49 | 49 | **59** |
+| Attacks wrongly called harmless (of 70) | 0 | 3 | **0** |
+| Time per finding | - | about 6.5 seconds on eight cores | **about 0.04 milliseconds**, also on a small Intel N95 |
+
+Everything else is **Unclear**: there Ignis leaves the decision to you.
+
+What **Look at all traffic** adds, on slow attacks mixed into the ordinary traffic of real devices:
+
+| Slow attack | Found without it | Listed with it | Rings the bell |
+|---|---|---|---|
+| A device guesses passwords of others, at most five tries a minute | 0 % | **100 %** | 98 % |
+| A device looks for victims, at most six a minute | 2 % | **100 %** | 100 % |
+| Data leaves over hours or days (0.1 to 8 GB) | 13 % | **99 %** | 76 % |
+| Regular contact with an attacker's server, simulated | 0 % | **83 %** | 66 % |
+| Regular contact with an attacker's server, real malware | 0 % | **56 %** | 53 % |
+
+In ordinary traffic of 24 devices over 58 days it listed nothing and never rang the bell. Apart from the real malware, these slow attacks are simulated, so expect somewhat lower values in practice. It does not replace updates, good passwords and backups: a single connection that stays open for hours, for example, is not noticed.
+
 ### 💾 Backup & Sync
 - Fixed: Backup & Sync came without Ignis Recovery, so a system backup of a computer offered no recovery stick or CD to download and network boot had no recovery to start.
 
