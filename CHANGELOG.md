@@ -55,6 +55,7 @@ What each Ignis release brings, the newest first.
 
 ### 🔒 Security updates
 - OpenSSL, OpenSSH, Samba, curl, GnuTLS, Expat and dnsmasq are updated and close known security holes, and so are the previews of Drive and the image recognition of Vision.
+- Ignis Sync: the internal key of Syncthing can no longer be read by other programs on the appliance, such as a website in Web Station.
 
 ### 📦 LXC containers
 - Fixed: a container with a Network Share did not start, or could not read or write the share. This works again, and a container restored from a backup gets only the shares that whoever restores it may use.
