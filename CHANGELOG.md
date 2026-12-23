@@ -2,6 +2,11 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+### 🖥️ Interface
+- **Live updates can rest.** In the menu under your name, **Live updates** stops an open page from asking for new figures after a time without activity that you choose, and it goes on with your next move. Checks, alerts and schedules keep running on the appliance, and a page that plays a video, music or a camera never pauses. The default is **Always**, as before.
+
 ## 26.12.23
 
 *2026-12-23*
