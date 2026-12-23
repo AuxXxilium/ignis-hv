@@ -18,6 +18,8 @@ What each Ignis release brings, the newest first.
 
 ### 🛡️ Firewall
 - **A quieter log.** Late answers of servers to connections that are already closed, common on a router after a restart, are still dropped but no longer logged, and each sender is logged at most a few times an hour.
+- **Failed sign-ins count.** Unusual traffic now knows which addresses keep failing to sign in to SSH, Ignis or an extension. The built-in AI judges a connection flood from such an address a threat at once. It also finds what Sign-in protection does not block: guessing from the internet that is too slow for it, and a device of your own network that keeps trying passwords. A device that only uses an old password is listed as **Unclear**, without the bell.
+- Fixed: Sign-in protection did not see failed SSH sign-ins, so nobody guessing passwords over SSH was blocked. From now on five wrong passwords within ten minutes from the internet block that address for an hour, longer each time, as set under Network & Firewall › Sign-in protection. Your own network is never blocked, unless you changed that there. If you sign in over SSH from outside, a key or an **Always allowed** address keeps you from locking yourself out.
 
 ### ⚡ Performance
 - **Less load at rest.** The services in the background now look at what changed instead of doing all their work again every few seconds: firewall, router and DHCP, Link, the log, AdGuard Home, Git Server, Antivirus, the media server, Video Station and Photos. A small router with nothing else to do uses a fraction of the processor time it did, and open pages of the interface ask for less as well. Changes to the network, to ports or to the firewall take effect as quickly as before.
