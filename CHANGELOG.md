@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.23
+
+*2026-12-23*
 
 ### 🎵 Audio Station
 - **Go on on another device.** Audio Station keeps your queue and the place in the song for your account. Open it in another browser, or in a Subsonic app that keeps its queue on the server (Symfonium, Feishin, Substreamer and others), and it goes on where you stopped; **Play** starts it there. Bookmarks from apps work too.
