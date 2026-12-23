@@ -5,6 +5,7 @@ What each Ignis release brings, the newest first.
 ## Next
 
 ### 🖥️ Interface
+- **Three looks for the menu.** **One UI** is the new default, with a color for each group of the menu; **Corner** marks the open page with a line round its corner, and **Simple** is the look so far. Choose it under **Appearance** in the menu under your name; it applies at once and is kept in this browser. The rows have the same size in all three.
 - **Live updates can rest.** In the menu under your name, **Live updates** stops an open page from asking for new figures after a time without activity that you choose, and it goes on with your next move. Checks, alerts and schedules keep running on the appliance, and a page that plays a video, music or a camera never pauses. The default is **Always**, as before.
 - **Browse instead of typing.** Folder settings of Git Server, Web Station, Mail Server, Surveillance, Download Station and the AI extension have a **Browse** button that opens the folder dialog.
 - **Folders right in the folder dialog.** Wherever Ignis asks for a folder, you can now make a new one, rename one and delete an empty one, without a detour through Storage. Volumes, Network Shares and the appliance's own folders stay protected.
