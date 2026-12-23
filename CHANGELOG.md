@@ -59,6 +59,7 @@ What each Ignis release brings, the newest first.
 - **Your installation moves over by itself** with the update. Settings, the choice of driver and what you switched off stay as they are, and a part that is already current is not downloaded again. If a download fails, what you had goes on working and the page offers to try again; an interrupted download goes on where it stopped.
 - **Without internet**, you can download the part on another computer and upload it on the extension's page.
 - Fixed: Docker containers with an NVIDIA card failed to start with an ldconfig error.
+- Fixed: `docker run --gpus` and GPU reservations in Compose files failed after the NVIDIA driver was installed, until Docker started again.
 - **Runtimes in a group of their own.** On the Extensions page, the runtimes that other apps build on are in a group at the bottom, closed until you open it; updates still show on it. If your machine has an Intel or NVIDIA card and the GPU Support Runtime is not installed, the page suggests it once, and you can hide that.
 
 ### 👁️ Vision Runtime
