@@ -30,9 +30,13 @@ What each Ignis release brings, the newest first.
 - **Videos play.** Fixed: videos in Android apps, such as YouTube, showed a green picture without the film. They now play with picture and sound.
 - **Your keyboard in Android.** Android takes the layout of the keyboard of the computer you open it with, so umlauts, accents, Y and Z arrive as they are printed on the keys. Another layout can be chosen in the settings.
 - Fixed: Network Shares chosen for Android were empty for its apps. They are now under **Shares** in Android's storage, for reading and, where your account may, for writing.
+- **Taking over is a fresh start.** When another account takes Android over, it always starts again with that account's shares, also with **One Android for everybody**; before, the shares of the first account stayed visible there. When an account loses its right to a share, its Android stops within a minute.
 - Fixed: the folders of an account's Android data are now protected against links that could have led Ignis to files outside them.
 - Fixed: an app opened from the list was started but not shown while Android was already open.
 - Fixed: when an app could not be installed, no message came. Ignis now says why, for example that an app is made only for ARM processors.
+
+### 📁 Network Shares
+- Fixed: accounts that are not allowed to manage storage were not offered their shares in Windows Apps, Android Apps, Download Station and LXC containers, and could not share their folders with a partner in Photos. Everywhere now the rights set for the share under Network Shares count.
 
 ### ⚡ Performance
 - **Less load at rest.** The services in the background now look at what changed instead of doing all their work again every few seconds: firewall, router and DHCP, Link, the log, AdGuard Home, Git Server, Antivirus, the media server, Video Station and Photos. A small router with nothing else to do uses a fraction of the processor time it did, and open pages of the interface ask for less as well. Changes to the network, to ports or to the firewall take effect as quickly as before.
