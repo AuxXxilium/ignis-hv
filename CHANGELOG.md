@@ -15,6 +15,7 @@ What each Ignis release brings, the newest first.
 - **Setup at hand.** **Set up Ignis** beside the help on the Overview starts the guided setup again at any time.
 - **Monitor.** Shared graphics memory is shown once, and Intel's integrated graphics show the processor's temperature, whose chip they share. The CPU card shows the processor, its mode and its power beside the title. The graphics card takes less room beside it. Graphics built into the processor are named with its generation, such as Intel Graphics (Wildcat Lake).
 - **Small settings, small window.** The settings of History, Analyzer, Extensions and Update open in a window over the page instead of replacing it.
+- Fixed: when a certificate or a setting of the web server changed while the screen of an app or a console was open, the interface did not answer for up to 15 minutes. It now stays reachable, and the open screen stays connected.
 - Fixed: the gear of some extensions, such as GPU Support Runtime, opened their settings but did not close them again.
 - Fixed: some views of extensions, such as GitHub in the Git Server, had no symbol in the menu.
 
@@ -24,6 +25,12 @@ What each Ignis release brings, the newest first.
 - **Connections kept open for hours.** Many of today's bots hold one quiet connection to whoever commands them. With **Look at all traffic** on, Unusual traffic now also lists it when a device keeps a connection to a new destination open for more than an hour, on a port it never did that on before. It is listed as unclear and does not ring the bell.
 - Fixed: the router's DHCP server did not start when a network with its own DHCP was already running on the appliance, such as a NAT network for machines and containers, LXC or Android Apps.
 - Fixed: Sign-in protection did not see failed SSH sign-ins, so nobody guessing passwords over SSH was blocked. From now on five wrong passwords within ten minutes from the internet block that address for an hour, longer each time, as set under Network & Firewall › Sign-in protection. Your own network is never blocked, unless you changed that there. If you sign in over SSH from outside, a key or an **Always allowed** address keeps you from locking yourself out.
+
+### 📱 Android Apps
+- **Videos play.** Fixed: videos in Android apps, such as YouTube, showed a green picture without the film. They now play with picture and sound.
+- **Your keyboard in Android.** Android takes the layout of the keyboard of the computer you open it with, so umlauts, accents, Y and Z arrive as they are printed on the keys. Another layout can be chosen in the settings.
+- Fixed: an app opened from the list was started but not shown while Android was already open.
+- Fixed: when an app could not be installed, no message came. Ignis now says why, for example that an app is made only for ARM processors.
 
 ### ⚡ Performance
 - **Less load at rest.** The services in the background now look at what changed instead of doing all their work again every few seconds: firewall, router and DHCP, Link, the log, AdGuard Home, Git Server, Antivirus, the media server, Video Station and Photos. A small router with nothing else to do uses a fraction of the processor time it did, and open pages of the interface ask for less as well. Changes to the network, to ports or to the firewall take effect as quickly as before.
