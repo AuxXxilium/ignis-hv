@@ -11,8 +11,9 @@ What each Ignis release brings, the newest first.
 - **Folders right in the folder dialog.** Wherever Ignis asks for a folder, you can now make a new one, rename one and delete an empty one, without a detour through Storage. Volumes, Network Shares and the appliance's own folders stay protected.
 - **Processes in plain words.** Monitor › Processes says what each process is (Web interface, Firewall, Windows shares, Git Server: web server) instead of its command line, which is now in the details.
 - **Setup at hand.** **Set up Ignis** beside the help on the Overview starts the guided setup again at any time.
-- **Monitor.** Shared graphics memory is shown once, and Intel's integrated graphics show the processor's temperature, whose chip they share. Buttons in a card's title line match the labels beside them.
+- **Monitor.** Shared graphics memory is shown once, and Intel's integrated graphics show the processor's temperature, whose chip they share. The CPU card shows the processor, its mode and its power beside the title. Graphics built into the processor are named with its generation, such as Intel Graphics (Wildcat Lake).
 - **Small settings, small window.** The settings of History, Analyzer, Extensions and Update open in a window over the page instead of replacing it.
+- Fixed: the gear of some extensions, such as GPU Support Runtime, opened their settings but did not close them again.
 - Fixed: some views of extensions, such as GitHub in the Git Server, had no symbol in the menu.
 
 ### 🛡️ Firewall
