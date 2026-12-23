@@ -169,6 +169,8 @@ What each Ignis release brings, the newest first.
 - Fixed: a fixed IPv6 address of an LXC container did not stay, and on AlmaLinux and other images with NetworkManager a fixed address left the container without a network. A clone now also gets its own host name.
 - Fixed: LXC containers created after the web server had been restarted from an SSH session did not start.
 - Fixed: a certificate from Let's Encrypt requested from an SSH session could fail, and its renewals after it.
+- Fixed: the Git Server answered every request with an internal server error, on its page, in the browser and for Git over HTTPS.
+- Fixed: right after a system update, an extension could be replaced by a much older version when the new release list could not be reached yet. It now stays as it is until a version that fits is there.
 
 ### 🖥️ Interface
 - **A new layout in columns.** The menu on the left lists the pages, a second column beside it the parts of the page you are on, with a short status such as On, Off or a count, and the rest of the width belongs to the page. A search field on top of the menu finds pages and their parts. A page with only one part has no second column, also for an account that may see only one part of it.
