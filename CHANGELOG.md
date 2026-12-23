@@ -19,6 +19,10 @@ What each Ignis release brings, the newest first.
 ### 🛡️ Firewall
 - **A quieter log.** Late answers of servers to connections that are already closed, common on a router after a restart, are still dropped but no longer logged, and each sender is logged at most a few times an hour.
 
+### ⚡ Performance
+- **Less load at rest.** The services in the background now look at what changed instead of doing all their work again every few seconds: firewall, router and DHCP, Link, the log, AdGuard Home, Git Server, Antivirus, the media server, Video Station and Photos. A small router with nothing else to do uses a fraction of the processor time it did, and open pages of the interface ask for less as well. Changes to the network, to ports or to the firewall take effect as quickly as before.
+- **Honest numbers in Processes.** Monitor › Processes now measures from one refresh to the next, so a service that does almost nothing no longer shows 1.9 %, the list opens faster, and it leaves out its own work.
+
 ## 26.12.23
 
 *2026-12-23*
