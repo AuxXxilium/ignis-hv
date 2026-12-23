@@ -168,7 +168,7 @@ What **Look at all traffic** adds, on slow attacks mixed into the ordinary traff
 | Regular contact with an attacker's server, simulated | 0 % | **83 %** | 66 % |
 | Regular contact with an attacker's server, real malware | 0 % | **56 %** | 53 % |
 
-In ordinary traffic of 24 devices over 58 days it listed nothing and never rang the bell. Apart from the real malware, these slow attacks are simulated, so expect somewhat lower values in practice. It does not replace updates, good passwords and backups: a single connection that stays open for hours, for example, is not noticed.
+In the ordinary traffic of 24 devices, 562 days of traffic added up, it listed nothing and never rang the bell. Apart from the real malware, these slow attacks are simulated, so expect somewhat lower values in practice. It does not replace updates, good passwords and backups: a single connection that stays open for hours, for example, is not noticed.
 
 ### 💾 Backup & Sync
 - Fixed: Backup & Sync came without Ignis Recovery, so a system backup of a computer offered no recovery stick or CD to download and network boot had no recovery to start.
