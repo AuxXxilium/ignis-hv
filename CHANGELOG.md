@@ -46,7 +46,7 @@ What each Ignis release brings, the newest first.
 ### 📁 Network Shares
 - Fixed: accounts that are not allowed to manage storage were not offered their shares in Windows Apps, Android Apps, Download Station and LXC containers, and could not share their folders with a partner in Photos. Everywhere now the rights set for the share under Network Shares count.
 - **Shares stay just files.** Programs in Windows Apps and Android can no longer leave a file on a share that would run with full rights on the appliance, and websites in Web Station cannot start one with more rights than their own.
-- **Require signing.** A new switch in the settings of Drive & Shares, under **How to connect**, lets only connections in that sign every message, so nobody in the network can change the data on its way. It is off at first, because signing costs speed in fast networks. The help says which Windows PCs require signing by themselves and how to turn that off.
+- **Require signing.** A new switch in the settings of Drive & Shares, under **How to connect**, lets only connections in that sign every message, so nobody in the network can change the data on its way. Guests have no password to sign with and stay unsigned. The switch is off at first, because signing costs speed in fast networks. The help says which Windows PCs require signing by themselves and how to turn that off.
 - **A safer signature, which is slower.** With the update of the file server Samba, a signing method that could be forged is gone. Computers that require signing, such as those with Windows 11 Pro from version 24H2 on, now copy noticeably slower in networks faster than about 2.5 Gbit/s. In slower networks and for all other computers nothing changes.
 
 ### 🔐 VPN
