@@ -6,6 +6,9 @@ What each Ignis release brings, the newest first.
 
 ### 🖥️ Interface
 - **Live updates can rest.** In the menu under your name, **Live updates** stops an open page from asking for new figures after a time without activity that you choose, and it goes on with your next move. Checks, alerts and schedules keep running on the appliance, and a page that plays a video, music or a camera never pauses. The default is **Always**, as before.
+- **Browse instead of typing.** Folder settings of Git Server, Web Station, Mail Server, Surveillance, Download Station and the AI extension have a **Browse** button that opens the folder dialog.
+- **Small settings, small window.** The settings of History, Analyzer, Extensions and Update open in a window over the page instead of replacing it.
+- Fixed: some views of extensions, such as GitHub in the Git Server, had no symbol in the menu.
 
 ## 26.12.23
 
