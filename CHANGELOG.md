@@ -53,6 +53,7 @@ What each Ignis release brings, the newest first.
 
 ### 🔐 VPN
 - Fixed: signing in over IKEv2 and over L2TP did not work. Both do again, with the users and the settings you have.
+- Fixed: with the firewall on, devices in your own network, or all devices when Ignis is your router, could sign in over IKEv2 and L2TP, but no data came through.
 
 ### 🔒 Security updates
 - OpenSSL, OpenSSH, Samba, curl, GnuTLS, Expat and dnsmasq are updated and close known security holes, and so are the previews of Drive.
