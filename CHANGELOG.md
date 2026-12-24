@@ -59,6 +59,8 @@ What each Ignis release brings, the newest first.
 ### 🔐 VPN
 - Fixed: signing in over IKEv2 and over L2TP did not work. Both do again, with the users and the settings you have.
 - Fixed: with the firewall on, devices in your own network, or all devices when Ignis is your router, could sign in over IKEv2 and L2TP, but no data came through.
+- Fixed: devices signed in over VPN could not reach your home network when Ignis gets its own address from the router.
+- Fixed: an IPsec tunnel to another place stayed down after **Reconnect**, or when the other side could not be reached at the first try. It now keeps trying until it is up.
 
 ### 🎬 Video
 - Fixed: converting HDR videos to normal colors on AMD graphics could hang the graphics card for a moment, with a broken picture for everything else that used it. Drive and Video Station now use only a way that keeps the card running, and convert on the processor when the card does not manage it.
@@ -72,6 +74,9 @@ What each Ignis release brings, the newest first.
 
 ### 💻 Virtual machines
 - **One Intel graphics card for several machines.** Processors from the 11th to the 14th generation (except Rocket Lake) and the N series, such as the N95, can split their graphics into parts, one for each machine, while Ignis keeps using the card too. Turn it on under **Virtual Machines** › **Host devices**, restart, and choose a part in the settings of a machine. It is off by default, and Ignis says first what works less well with it: image recognition may run on the processor, and AI models should. If the graphics card does not go along, everything starts as before and the bell tells you.
+
+### 🐳 Containers
+- **USB sticks in containers.** Common serial sticks for Zigbee, Z-Wave and smart meters are now recognized by Ignis, so a container can use them, such as Home Assistant or Zigbee2MQTT. Give it the path of the stick, such as /dev/ttyUSB0, under **Advanced** in the form of the container.
 
 ### 📦 LXC containers
 - Fixed: a container with a Network Share did not start, or could not read or write the share. This works again, and a container restored from a backup gets only the shares that whoever restores it may use.
