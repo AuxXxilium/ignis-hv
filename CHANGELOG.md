@@ -18,6 +18,7 @@ What each Ignis release brings, the newest first.
 - Fixed: when a certificate or a setting of the web server changed while the screen of an app or a console was open, the interface did not answer for up to 15 minutes. It now stays reachable, and the open screen stays connected.
 - Fixed: the gear of some extensions, such as GPU Support Runtime, opened their settings but did not close them again.
 - Fixed: some views of extensions, such as GitHub in the Git Server, had no symbol in the menu.
+- Fixed: a Let's Encrypt certificate could not be requested when a container was reachable under a path of Ignis, such as /grafana.
 
 ### 🛡️ Firewall
 - **A quieter log.** Late answers of servers to connections that are already closed, common on a router after a restart, are still dropped but no longer logged, and each sender is logged at most a few times an hour.
