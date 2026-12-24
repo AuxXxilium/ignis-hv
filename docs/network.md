@@ -1,8 +1,8 @@
 # 🌐 Network
 
-Everything about networks is on one page: **Network & Firewall**, in the **Host** group of the sidebar. It has six tabs:
+Everything about networks is on one page: **Network & Firewall**, in the **Host** group of the sidebar. Its parts are listed in a second column beside the sidebar:
 
-| Tab | What it is for |
+| Part | What it is for |
 | :-- | :-- |
 | **Overview** | A map of the internet, Ignis and your networks with their devices, and the firewall's switch |
 | **Networks** | A card for every network card, WiFi card and network of your machines, each with all its settings |
@@ -19,7 +19,7 @@ The router and the firewall have help of their own, behind the **?** of their ta
 
 The **Overview** draws your network: the internet, Ignis with its firewall, and every network as a card with its address range, DHCP and the devices on it. **List** shows the same as a list. A click on a network that hands out addresses opens its devices under **Router & DHCP**, the list filtered to that network; a network without DHCP opens its settings under **Networks**. A right-click (or **⋯**) opens a quick menu, for example to give a device a name or always the same address. Under a network with many devices, **+ 22 more** (or however many there are) shows all of them, the online ones first. While [AdGuard Home](apps/adguard.md) runs, its card sits beside the firewall's, with its share of blocked lookups and **Open AdGuard Home**.
 
-The browser's **Back** and **Forward** buttons move between the tabs of Network & Firewall, as they do between the pages of Ignis.
+The browser's **Back** and **Forward** buttons move between the parts of Network & Firewall, as they do between the pages of Ignis.
 
 **Firewall on**, at the top of the Overview, switches the firewall on or off.
 

@@ -11,15 +11,15 @@ Both share the host's kernel instead of emulating a computer, so they are much l
 
 ### Installing Docker
 
-Docker is an app. Install **Docker** on the **Extensions** page (in the **Apps** group); it starts by itself, and the **Containers** page appears in the sidebar. It comes with **1-Click**, a tab of the Containers page with popular self-hosted apps (Jellyfin, Plex, Immich, Nextcloud, Home Assistant and many more) that sets one up in one click. See [Docker](apps/docker.md).
+Docker is an app. Install **Docker** on the **Extensions** page (in the **Apps** group); it starts by itself, and the **Containers** page appears in the sidebar. It comes with **1-Click**, an entry of the Containers page with popular self-hosted apps (Jellyfin, Plex, Immich, Nextcloud, Home Assistant and many more) that sets one up in one click. See [Docker](apps/docker.md).
 
 Disabling Docker stops it and leaves everything in place: images, containers, volumes and compose projects are all back when you enable it again.
 
-<img alt="The Containers page: eight containers, four of them in the immich compose project" src="../assets/guide/containers.png" width="100%">
+<img alt="The Containers page: the list of containers beside the page, and eight containers, four of them in the immich compose project" src="../assets/guide/containers.png" width="100%">
 
-The page has these tabs:
+The list beside the page (its second column) has these entries:
 
-| Tab | What is there |
+| Entry | What is there |
 | :-- | :-- |
 | **Containers** | Every container with its state, image, ports and buttons: **Logs**, start or stop, and a menu with **Details**, **Edit** (the New container form filled in with its settings), **Update**, **Console** (a shell inside a running container, for administrators), **Run a command…**, **Serve under a path…** and removing it. The containers of a compose project are grouped under it, with **Up**, **Down** and **Logs** for the whole project |
 | **Compose** | Compose projects: **Up**, **Down**, **Update**, **Pull only**, **Logs**, and the compose file to edit |
@@ -30,7 +30,7 @@ The page has these tabs:
 
 Docker's own networks between containers are with every other network under **Network & Firewall › Networks**, where **New network** also makes a Docker network.
 
-The **gear** holds the **Image store** (where Docker keeps its images, which you can move to another storage volume) and the **Registry mirrors**. **Live stats** on the Containers card shows each running container's CPU, memory, network and disk use.
+The **gear** holds the **Image store** (where Docker keeps its images, which you can move to another storage volume) and the **Registry mirrors**. Each running container shows its CPU and memory use on its row.
 
 ### A single container
 
@@ -102,7 +102,7 @@ A new container is **unprivileged**: its root user is nobody on the host, so som
 * **Shut down** asks the container to stop (and stops it after a minute); **Stop now** does not ask; **Pause** freezes it
 * **Console** opens a terminal in the page: **Shell** is a root shell inside, **Login** is the container's own login prompt
 * Containers start with Ignis in the same order list as the machines, and shut down cleanly with them
-* **Live stats** in the header shows what each running container uses
+* Each running container shows what it uses on its row, live
 
 ### Snapshots, backups and clones
 

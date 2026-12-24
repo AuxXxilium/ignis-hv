@@ -2,7 +2,7 @@
 
 A virtual machine is a whole computer inside Ignis: its own processor cores, memory, disks, network card and screen. Windows, Windows Server, Linux and many other systems run in one. Everything about machines is on the **Virtual Machines** page.
 
-<img alt="The Virtual Machines page with six machines, four of them running" src="../assets/guide/machines.png" width="100%">
+<img alt="The Virtual Machines page: the list of machines beside the page, and six machines, four of them running" src="../assets/guide/machines.png" width="100%">
 
 Each machine is a card: its name and description, its state, what it has (cores and memory, firmware, network, disks, passthrough) and, when a guest agent runs inside it, its own name and addresses. A coloured edge shows the state: green while it runs.
 
@@ -126,7 +126,7 @@ The buttons on a card show their icon; rest the pointer on one to see its name.
 
 **Power off** is like pulling the cord and **Reset** like pressing the reset button: both lose unsaved data in the guest.
 
-**Live stats** in the page header is a switch: while it is on, each running machine's card shows its CPU, disk and network use.
+Each running machine's card shows its CPU and memory use as it happens. **Live updates** in the account menu says whether the page keeps refreshing or pauses after a while.
 
 ### Start automatically
 
@@ -183,9 +183,9 @@ A machine can drive a real device directly:
 
 A device you pass through is taken from Ignis while the machine runs and given back when it stops. Do not pass through the disk controller that holds Ignis's own disks.
 
-**Host devices**, the view beside **Machines** on **Virtual Machines**, lists every PCIe and USB device of the host with its **Device group** and its state, and shows which devices can be given to a machine **On its own** and which only together with others (**Moves with others**). **Only those on their own** hides the rest. **Use in VM** and **Return to host** let you test that a device can be taken, without starting a machine. Where the Intel graphics card can split itself (SR-IOV), **Graphics card for several machines** above the list shares it: turn it on, choose the number of parts, restart, and give each machine one part in its settings. It is off by default, and Ignis shows what works less well with it before you turn it on.
+**Host devices**, the entry below the machine list on **Virtual Machines**, lists every PCIe and USB device of the host with its **Device group** and its state, and shows which devices can be given to a machine **On its own** and which only together with others (**Moves with others**). **Only those on their own** hides the rest. **Use in VM** and **Return to host** let you test that a device can be taken, without starting a machine. Where the Intel graphics card can split itself (SR-IOV), **Graphics card for several machines** above the list shares it: turn it on, choose the number of parts, restart, and give each machine one part in its settings. It is off by default, and Ignis shows what works less well with it before you turn it on.
 
-<img alt="Host devices on Virtual Machines: the PCI devices of the host with their device groups" src="../assets/guide/passthrough.png" width="100%">
+<img alt="Host devices on Virtual Machines: the card for sharing an Intel graphics card, switched off, above the PCI devices of the host with their device groups" src="../assets/guide/passthrough.png" width="100%">
 
 ### A whole disk: the disk itself
 

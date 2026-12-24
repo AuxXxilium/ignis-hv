@@ -133,7 +133,7 @@ The browser's **Back** and **Forward** buttons move between the pages you opened
 
 ### The page header
 
-Every page starts with a header: its name, a line about what it is for, and its key numbers. Pages with several parts (System, Storage, Monitor, Network & Firewall) switch between them with the tabs under the header. On the right are the page's buttons. Two of them are on almost every page:
+Every page starts with a header: its name, a line about what it is for, and its key numbers. Pages with several parts show them in a second column right beside the sidebar (the machines and Host devices, the containers and their tools, the parts of Network & Firewall and of System). Storage, Monitor and Extensions have a bar of tabs above the header instead. On the right are the page's buttons. Two of them are on almost every page:
 
 * **?** opens the help for this page. The explanations live there, so the page itself can show your data
 * the **gear** (on pages that have settings) opens the page's settings. It sits right before the **?**

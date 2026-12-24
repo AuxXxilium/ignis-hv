@@ -4,7 +4,7 @@ The settings of Ignis itself, and the pages that show what the host is doing: **
 
 ## The System page
 
-**System** (in the **Host** group) has these tabs, from left to right: **Name & access**, **Time**, **Services**, **CPU & memory**, **Fans**, **Email & notifications**, **API**, **Link**, **Backup & move**, **Update** and **Terminal**. Which of them an account sees follows its permissions. Ignis's own network addresses and **Sign-in protection** are under **Network & Firewall** (see [Network](network.md)).
+**System** (in the **Host** group) lists its parts in a second column beside the sidebar: **Name & access**, **Time**, **Services**, **CPU & memory**, **Fans**, **Email & notifications**, **API**, **Link**, **Backup & move**, **Update** and **Terminal**. Which of them an account sees follows its permissions. Ignis's own network addresses and **Sign-in protection** are under **Network & Firewall** (see [Network](network.md)).
 
 ### Name & access
 

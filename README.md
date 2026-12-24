@@ -258,7 +258,7 @@ Messages, pictures and files between the people who have an account on your Igni
 
 #### 🐳 Docker
 
-Runs containers on the **Containers** page. Its **1-Click** tab sets up self-hosted apps such as Jellyfin, Plex, Immich, Nextcloud and Home Assistant in one click.
+Runs containers on the **Containers** page. Its **1-Click** part sets up self-hosted apps such as Jellyfin, Plex, Immich, Nextcloud and Home Assistant in one click.
 
 **Use it for:** Home Assistant for your smart home; any self-hosted app that comes as a container; compose projects you already have.
 
