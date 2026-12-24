@@ -19,6 +19,9 @@ What each Ignis release brings, the newest first.
 - Fixed: the gear of some extensions, such as GPU Support Runtime, opened their settings but did not close them again.
 - Fixed: some views of extensions, such as GitHub in the Git Server, had no symbol in the menu.
 - Fixed: a Let's Encrypt certificate could not be requested when a container was reachable under a path of Ignis, such as /grafana.
+- **One certificate for everything.** FTPS, the mail server, Web Station and Local Desktop use the certificate of Ignis again instead of one of their own, and take a renewed one without a restart.
+- Fixed: TLS could not be switched on in the MQTT Broker, and FTP and SFTP of Drive & Shares could fail to start after the certificate of Ignis was changed.
+- Fixed: in rare cases Ignis could be reached only over HTTP after its certificate was changed and it was restarted. HTTPS now comes up at every start, and a change of the certificate that fails leaves the one in use as it is and says why.
 
 ### 🛡️ Firewall
 - **A quieter log.** Late answers of servers to connections that are already closed, common on a router after a restart, are still dropped but no longer logged, and each sender is logged at most a few times an hour.
