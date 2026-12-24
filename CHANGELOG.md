@@ -16,6 +16,7 @@ What each Ignis release brings, the newest first.
 - **Monitor.** Shared graphics memory is shown once, and Intel's integrated graphics show the processor's temperature, whose chip they share. The CPU card shows the processor, its mode and its power beside the title. The graphics card takes less room beside it. Graphics built into the processor are named with its generation, such as Intel Graphics (Wildcat Lake).
 - **Small settings, small window.** The settings of History, Analyzer, Extensions and Update open in a window over the page instead of replacing it.
 - Fixed: when a certificate or a setting of the web server changed while the screen of an app or a console was open, the interface did not answer for up to 15 minutes. It now stays reachable, and the open screen stays connected.
+- Fixed: without a graphics card, the screen of an app, such as Web Browser, Remote Desktop, Windows Apps or Android, could stay without a picture or keep connecting again, depending on the height of the browser window.
 - Fixed: the gear of some extensions, such as GPU Support Runtime, opened their settings but did not close them again.
 - Fixed: some views of extensions, such as GitHub in the Git Server, had no symbol in the menu.
 - Fixed: a Let's Encrypt certificate could not be requested when a container was reachable under a path of Ignis, such as /grafana.
