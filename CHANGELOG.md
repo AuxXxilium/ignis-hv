@@ -17,6 +17,7 @@ What each Ignis release brings, the newest first.
 - **Small settings, small window.** The settings of History, Analyzer, Extensions and Update open in a window over the page instead of replacing it.
 - Fixed: when a certificate or a setting of the web server changed while the screen of an app or a console was open, the interface did not answer for up to 15 minutes. It now stays reachable, and the open screen stays connected.
 - Fixed: without a graphics card, the screen of an app, such as Web Browser, Remote Desktop, Windows Apps or Android, could stay without a picture or keep connecting again, depending on the height of the browser window.
+- Fixed: on AMD graphics cards, the screen of an app, such as Android, stopped when the size of the window changed or a phone was turned. On every graphics card, a screen that stayed open also took a little more memory with each change of its size.
 - Fixed: the guided setup of AdGuard Home showed blocking as on when it was off, and turned it on again when you went through it.
 - Fixed: the gear of some extensions, such as GPU Support Runtime, opened their settings but did not close them again.
 - Fixed: some views of extensions, such as GitHub in the Git Server, had no symbol in the menu.
