@@ -24,9 +24,9 @@ What to do when something does not work, and where to find out why.
 
 * Open the **QEMU log** from the machine's menu (**…** on its card). It names what was missing: usually a disk image that moved, a network that no longer exists, or a passthrough device the host still holds
 * **It asks you to lower its memory**: the machine was given more memory than this host can give (for example after an import from a bigger host). A machine gets at most the host's memory less 2 GB. Lower **Memory (MB)** in the editor
-* **The machine stops by itself under load**: the host ran out of memory. Give the machines less memory together, leave **Compressed swap in memory** on (**System › CPU & memory**), and consider **Return freed memory** for Linux machines. The **Monitor** shows how much memory is in use
+* **The machine stops by itself under load**: the host ran out of memory. Give the machines less memory together, leave **Compressed swap in memory** on (**System › Kernel & memory**), and consider **Return freed memory** for Linux machines. The **Monitor** shows how much memory is in use
 * **Windows installer finds no disk**: it needs the virtio drivers. See [Windows and the virtio drivers](machines.md#windows-and-the-virtio-drivers)
-* **Windows crashes with the stop code 0x3D** on a new processor: switch on **Ignore unknown MSRs** under **System › CPU & memory**, or give the machine an older named **CPU** model
+* **Windows crashes with the stop code 0x3D** on a new processor: switch on **Ignore unknown MSRs** under **System › Kernel & memory**, or give the machine an older named **CPU** model
 * **Black screen with a graphics card passed through**: the guest draws on the card's own monitor. Set **Display** on the Passthrough tab to keep the browser console as well
 * **A machine with a passed-through device does not start**: another running machine holds a device from the same group. Only one machine can have a group at a time
 * **Everything is very slow**: check on the **Info** page that KVM is available. Without virtualisation turned on in the BIOS, machines run many times slower

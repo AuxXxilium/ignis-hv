@@ -4,7 +4,7 @@ The settings of Ignis itself, and the pages that show what the host is doing: **
 
 ## The System page
 
-**System** (in the **Host** group) lists its parts in a second column beside the sidebar: **Name & access**, **Time**, **Services**, **CPU & memory**, **Fans**, **Email & notifications**, **API**, **Link**, **Backup & move**, **Update** and **Terminal**. Which of them an account sees follows its permissions. Ignis's own network addresses and **Sign-in protection** are under **Network & Firewall** (see [Network](network.md)).
+**System** (in the **Host** group) lists its parts in a second column beside the sidebar: **Name & access**, **Time**, **Services**, **Kernel & memory**, **Tuning**, **Email & notifications**, **API**, **Single sign-on**, **Link**, **Backup & move**, **Update** and **Terminal**. Which of them an account sees follows its permissions. Ignis's own network addresses and **Sign-in protection** are under **Network & Firewall** (see [Network](network.md)).
 
 ### Name & access
 
@@ -31,26 +31,33 @@ The services Ignis runs, each with **Log**, **Restart**, **Stop** or **Start**, 
 
 * **SSH** is a switch: **Switch on** starts it now and at every start and opens port 22; **Switch off** stops it and closes the port. A new install has it **off**. Signing in over SSH does not ask for the second factor, so switch it on only while you need it
 
-### CPU & memory
+### Kernel & memory
 
-How the processor chooses its clock speed, and how the host uses its memory, for the whole host.
+Settings of the kernel and how the host uses its memory, for the whole host.
 
-* **Governor**: the rule for the clock. `schedutil` is what Ignis asks for and suits a hypervisor; `performance` always runs at the highest clock; `powersave` at the lowest (except on Intel's own driver, where it is a sensible full-range choice)
-* **Scaling driver**: the processor's own driver (the default) or the generic one, from the next restart
-* **Energy performance preference**, **Turbo** and **Frequency limits** (in GHz)
-* **Cores**: a tile per processor thread, marked **P** or **E** on processors with performance and efficiency cores. **Park** takes one out of use
-* **Frequency statistics**: how long each group of cores ran at each clock
-* **Reset to default** puts everything back as after installing
 * **Virtualisation**: **Ignore unknown MSRs**. A guest on a processor newer than the host's kernel knows can crash (Windows with the stop code 0x3D); with this on, it does not. It holds for every machine
+* **CPU vulnerability mitigations** (on unless you turn it off): the kernel's defences against attacks such as Spectre and Meltdown. Off gives some speed, from the next restart; keep it on when machines or containers run software you do not trust
 * **Memory**: how the host makes its memory go further, for every machine at once:
   * **Compressed swap in memory** (on unless you turn it off): when memory runs short, the pages used least are compressed, typically to a third, instead of the host ending a machine to free memory. It takes nothing until it is needed, and up to a quarter of the memory (at most 16 GB) can be swapped into it. The line under it says what it holds now, for example *1.2 GB swapped, held in 410 MB (12 GB at most)*
   * **Merge identical memory of the machines** (off unless you turn it on): pages that are the same in several machines, such as two Windows or two DSM machines, are kept only once. The line under it says how much that saves, for example *Saves 2.4 GB*. It is off by default because the search costs some processor time all the time (at most a quarter of one core), and because a machine can learn a little about another machine's memory this way
 
 How much memory a single machine gets, and whether it gives freed memory back, is set in the machine editor; see [Machines › Memory](machines.md#memory).
 
-### Fans
+### Tuning
 
-For the fans the mainboard lets Ignis drive: **Automatic** leaves them to the board, **Fixed speed** runs a fan at one speed, and **Temperature curve** follows the hottest sensor or one you pick. **Measure** finds where a fan stalls. Ignis never stops a fan, and gives every fan back to the board when the temperature passes its limit or a sensor stops reporting.
+The processor and the fans, as two views.
+
+**CPU**: how the processor chooses its clock speed.
+
+* **Governor**: the rule for the clock. `schedutil` is what Ignis asks for and suits a hypervisor; `performance` always runs at the highest clock; `powersave` at the lowest (except on Intel's own driver, where it is a sensible full-range choice)
+* **Scaling driver**: the processor's own driver (the default) or the generic one, from the next restart
+* **Energy performance preference**, **Turbo** and **Frequency limits** (in GHz)
+* **Cores**: a tile per processor thread, marked **P** or **E** on processors with performance and efficiency cores. **Park** takes one out of use
+* **Reset to default** puts everything back as after installing
+
+The clock speeds as they are now, and how long the cores ran at each, are on the **Monitor**.
+
+**Fans**: for the fans the mainboard lets Ignis drive: **Automatic** leaves them to the board, **Fixed speed** runs a fan at one speed, and **Temperature curve** follows the hottest sensor or one you pick. **Measure** finds where a fan stalls. Ignis never stops a fan, and gives every fan back to the board when the temperature passes its limit or a sensor stops reporting.
 
 ### Email & notifications
 
@@ -71,6 +78,10 @@ Readings for Home Assistant, ioBroker, Prometheus and other programs: the host's
 3. **Connect an app** builds the configuration to paste into Home Assistant and the others; **Test** calls the API the way an app does
 
 **New token** makes a new one and stops the old one at once. JSON by default, or `?format=prometheus` for Prometheus.
+
+### Single sign-on
+
+Sign in to your own apps with your Ignis account: Ignis becomes the sign-in of apps that speak OpenID Connect, two-factor included. Switch on **Let apps sign in with Ignis**, then **Add app** with the redirect address the app names. The app gets the **Discovery** address, its client ID and, for a server-side app, a client secret. For each app you choose who may sign in.
 
 ### Link
 

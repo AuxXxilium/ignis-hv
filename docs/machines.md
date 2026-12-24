@@ -67,7 +67,7 @@ Two more settings sit beside it with **Extended settings** on:
 * **Reservation**: **None** shares the host's memory with every other machine; the host hands it out as the guest uses it. **Reserve** claims all of it before the guest starts, and refuses to start the machine if the host cannot cover it. **Reserve and lock** also keeps it from ever being swapped out. A reserved machine takes a little longer to start
 * **Return freed memory**: memory the guest frees (after a large copy or a build, for example) goes back to the host while the machine runs. **Automatic** does this for Linux guests; **On** and **Off** decide it for this machine. A Windows guest needs the virtio balloon driver for it. It is never used with a reservation or with a passed-through PCI device; the hint under the field says what applies to this machine
 
-How the host itself makes its memory go further (compressed swap, and merging identical memory of several machines) is on **System › CPU & memory**. See [System › CPU & memory](system.md#cpu--memory).
+How the host itself makes its memory go further (compressed swap, and merging identical memory of several machines) is on **System › Kernel & memory**. See [System › Kernel & memory](system.md#kernel--memory).
 
 ### BIOS or UEFI
 

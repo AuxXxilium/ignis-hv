@@ -16,7 +16,7 @@ The screenshots show a made-up home server called `ignis` at `192.168.1.10`, wit
 | [🔐 Users and sign-in](users.md) | Accounts, roles and permissions, who reaches which machine, two-factor sign-in, app passwords, root |
 | [🧩 Apps](apps.md) | The Extensions page: installing, updating and removing apps |
 | [🧭 All apps](apps/README.md) | A page for every app, grouped as the sidebar groups them |
-| [⚙️ System](system.md) | The System pages (Name & access, Time, Services, CPU & memory, Fans, Email & notifications, API, Link, Backup & move, Update, Terminal), Monitor, History, Schedules and the bell |
+| [⚙️ System](system.md) | The System pages (Name & access, Time, Services, Kernel & memory, Tuning, Email & notifications, API, Single sign-on, Link, Backup & move, Update, Terminal), Monitor, History, Schedules and the bell |
 | [🛟 Troubleshooting](troubleshooting.md) | A forgotten password, a machine that stops, where the logs are, getting help |
 
 Every page of Ignis also has its own help behind the **?** button in its header. This guide and that help belong together: the guide shows the way, and the **?** explains the page you are on in detail.

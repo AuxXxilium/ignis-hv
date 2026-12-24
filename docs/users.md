@@ -58,7 +58,7 @@ Every permission says what it allows, and under it which of your apps it opens. 
 | :-- | :-- |
 | **Storage, disks and RAID** | The Storage page: volumes, disk images, ISOs |
 | **Networks, the host's name, addresses and time** | **Network & Firewall › Networks**, and Ignis's own name, addresses and clock |
-| **Device passthrough, and the CPU page** | **Host devices** on Virtual Machines, and **System › CPU & memory** |
+| **Device passthrough, and the CPU page** | **Host devices** on Virtual Machines, and **System › Kernel & memory** and **Tuning** |
 | **Extensions, and Docker's containers** | Installing and managing apps, and the Containers page |
 | **Schedules** | The Schedules page |
 | **System: updates, email, API, protection, restart and shut down** | The System pages |
