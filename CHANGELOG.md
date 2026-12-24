@@ -65,6 +65,9 @@ What each Ignis release brings, the newest first.
 
 ### 🔒 Security updates
 - OpenSSL, OpenSSH, Samba, curl, GnuTLS, Expat and dnsmasq are updated and close known security holes, and so are the previews of Drive.
+- **Web Station.** The web server nginx and the compression library Brotli are updated. They close holes that a visitor of a website, or a server a website asks for data, could have used without signing in.
+- **VPN.** strongSwan, which answers IKEv2 and L2TP/IPsec, is updated and closes security holes. Your users, certificates and settings stay as they are.
+- **Backup & Sync and Link.** rsync, which copies the files, is updated and closes security holes. Copying to and from devices with an older rsync still works.
 - Ignis Sync: the internal key of Syncthing can no longer be read by other programs on the appliance, such as a website in Web Station.
 
 ### 💻 Virtual machines
