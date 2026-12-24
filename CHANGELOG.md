@@ -67,6 +67,9 @@ What each Ignis release brings, the newest first.
 - OpenSSL, OpenSSH, Samba, curl, GnuTLS, Expat and dnsmasq are updated and close known security holes, and so are the previews of Drive.
 - Ignis Sync: the internal key of Syncthing can no longer be read by other programs on the appliance, such as a website in Web Station.
 
+### 💻 Virtual machines
+- **One Intel graphics card for several machines.** Processors from the 11th to the 14th generation (except Rocket Lake) and the N series, such as the N95, can split their graphics into parts, one for each machine, while Ignis keeps using the card too. Turn it on under **Virtual Machines** › **Host devices**, restart, and choose a part in the settings of a machine. It is off by default, and Ignis says first what works less well with it: image recognition may run on the processor, and AI models should. If the graphics card does not go along, everything starts as before and the bell tells you.
+
 ### 📦 LXC containers
 - Fixed: a container with a Network Share did not start, or could not read or write the share. This works again, and a container restored from a backup gets only the shares that whoever restores it may use.
 - **Read only at first.** A share you add to a container is now read only until you allow writing. Containers you already have keep their setting.
