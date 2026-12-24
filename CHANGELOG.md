@@ -54,7 +54,7 @@ What each Ignis release brings, the newest first.
 - Fixed: signing in over IKEv2 and over L2TP did not work. Both do again, with the users and the settings you have.
 
 ### 🔒 Security updates
-- OpenSSL, OpenSSH, Samba, curl, GnuTLS, Expat and dnsmasq are updated and close known security holes, and so are the previews of Drive and the image recognition of Vision.
+- OpenSSL, OpenSSH, Samba, curl, GnuTLS, Expat and dnsmasq are updated and close known security holes, and so are the previews of Drive.
 - Ignis Sync: the internal key of Syncthing can no longer be read by other programs on the appliance, such as a website in Web Station.
 
 ### 📦 LXC containers
