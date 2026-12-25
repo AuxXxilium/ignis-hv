@@ -32,6 +32,7 @@ What each Ignis release brings, the newest first.
 - Fixed: after changing the PHP version of a website, it and other PHP websites answered with error 502 for several seconds.
 - Fixed: moving Web Station's folder to another volume failed with "the copy does not match" while MariaDB was running.
 - Fixed: a website opened for editing right after saving could still show its old settings, and saving again put them back.
+- **Security: compose files.** A compose file can no longer read values of the current sign-in, such as the session cookie, when a project is started.
 
 ## 26.12.24
 
