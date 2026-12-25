@@ -54,6 +54,7 @@ What each Ignis release brings, the newest first.
 - **Leftovers of deleted accounts.** What accounts deleted before this update left in these apps is set aside. No new account gets it; an admin finds it there as **From deleted accounts** and can delete it, but not look into it.
 - **Nothing lost when accounts are missing.** When the list of accounts cannot be read for a moment, or an older backup of it is restored, no app deletes anything any more. What belongs to an account that is missing for a longer time is set aside, also in Android Apps, Web Browser and Windows Apps, and it is back as soon as the account is. Only deleting an account deletes its data.
 - **Remote Desktop: private unless you share.** A connection made in the guided setup now belongs only to whoever made it. On each of your own connections that is shared, the card says so and has the switch to end it.
+- Fixed on 25 December: Remote Desktop did not get its update to this version. Its package has been replaced and now installs correctly; you find the update under **Extensions**.
 - **Download Station: only your own downloads.** Accounts that manage storage no longer see what others download. They see how many downloads each account has, how large and how fast they are, and can pause or remove them.
 
 ### 📁 Network Shares
