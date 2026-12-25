@@ -17,6 +17,11 @@ What each Ignis release brings, the newest first.
 - **Docker: export and import.** A container or a whole compose project becomes one file with its image, settings and volumes, and comes back from it here or on another Ignis. **Schedules** can write such files as backups.
 - **Files inside a container.** Administrators browse, download and upload files and edit small text files in Docker and LXC containers, under **Files** in the menu of the container, also while it is stopped.
 - **LXC: backup without stopping.** On btrfs, and on ZFS for containers with a size limit, a container keeps running during its backup.
+- **Drive: rights for single folders.** Right-click a folder in a share and choose **Rights for this folder**: users and groups get no access, read only, or read and write, for the folder and everything in it. The same holds in Drive, search and share links, over SMB, NFS, FTP and SFTP. Shares without such rights stay as they are.
+- **Shares for groups.** The list of who may use a share takes groups as well.
+- **NFS server.** Linux computers, other hypervisors and players mount a share by NFS version 4. It is off until you turn it on in the settings of **Drive & Shares**. Each share names the computers or networks that may mount it, and for each whether it may write.
+- **Drive: folder tree.** The shares on the left open into their folders. Whoever manages the storage also finds every volume there under **All storage**, without the data of the system, of apps and of other people.
+- **Drive: share a folder on the network with a right-click.** The dialog for a new share opens with the folder filled in. The folder of a single website can be shared too.
 - Fixed: a running LXC container that was backed up by hand stayed off afterwards, and the dialog to restore a backup did not list any.
 - Fixed: **Power off** of a machine could end in "internal error" although it was off.
 - **Web Station: more folders for a PHP website.** A website's PHP can use folders beside its web root, such as `../www_login`, and folders in Network Shares or on other volumes. Visitors cannot open them.
