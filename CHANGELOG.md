@@ -18,6 +18,8 @@ What each Ignis release brings, the newest first.
 - Fixed: when a certificate or a setting of the web server changed while the screen of an app or a console was open, the interface did not answer for up to 15 minutes. It now stays reachable, and the open screen stays connected.
 - Fixed: without a graphics card, the screen of an app, such as Web Browser, Remote Desktop, Windows Apps or Android, could stay without a picture or keep connecting again, depending on the height of the browser window.
 - Fixed: on AMD graphics cards, the screen of an app, such as Android, stopped when the size of the window changed or a phone was turned. On every graphics card, a screen that stayed open also took a little more memory with each change of its size.
+- Fixed: films in the screen of an app, such as YouTube in Android or a video in Web Browser, turned blocky after a while although the network was fast. They now keep their full quality. On a slow or unreliable network the picture still adapts within seconds, and it comes back to full quality afterwards.
+- Fixed: the screens of apps showed slightly wrong colors, most of all reds, on Intel graphics and without a graphics card.
 - Fixed: the guided setup of AdGuard Home showed blocking as on when it was off, and turned it on again when you went through it.
 - Fixed: the gear of some extensions, such as GPU Support Runtime, opened their settings but did not close them again.
 - Fixed: some views of extensions, such as GitHub in the Git Server, had no symbol in the menu.
@@ -42,6 +44,7 @@ What each Ignis release brings, the newest first.
 - Fixed: the screen of an app that was only watched, such as a long video, broke off for a moment after some minutes.
 - Fixed: the folders of an account's Android data are now protected against links that could have led Ignis to files outside them.
 - Fixed: an app opened from the list was started but not shown while Android was already open.
+- Fixed: now and then Android did not finish starting and then ran on the processor instead of the graphics card until the next update. A start that gets stuck now goes on by itself. If the graphics card really fails, Android runs on the processor for that start only, and gives the card up only after three failed starts in a row.
 - Fixed: when an app could not be installed, no message came. Ignis now says why, for example that an app is made only for ARM processors.
 
 ### 👤 Accounts and their data
