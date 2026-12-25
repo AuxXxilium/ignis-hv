@@ -19,6 +19,14 @@ What each Ignis release brings, the newest first.
 - **LXC: backup without stopping.** On btrfs, and on ZFS for containers with a size limit, a container keeps running during its backup.
 - Fixed: a running LXC container that was backed up by hand stayed off afterwards, and the dialog to restore a backup did not list any.
 - Fixed: **Power off** of a machine could end in "internal error" although it was off.
+- **Web Station: more folders for a PHP website.** A website's PHP can use folders beside its web root, such as `../www_login`, and folders in Network Shares or on other volumes. Visitors cannot open them.
+- **Web Station: parts of a website forwarded to other services.** A path such as `/api` can lead to another service, with WebSockets. The website's password protection and its sign-in with Ignis apply there too.
+- **Web Station: response headers for every website**, not only for forwarded ones.
+- **Web Station: more for PHP.** New modules for PostgreSQL, Microsoft SQL Server and LDAP, off until you switch them on. Modules and further php.ini values can be set for each website, or for all of them under **PHP** and **Settings**.
+- **Web Station: certificates to download.** Admins can download a website's certificate or the one of Ignis with its key, as a ZIP or a PFX file, after entering their password again.
+- Fixed: after changing the PHP version of a website, it and other PHP websites answered with error 502 for several seconds.
+- Fixed: moving Web Station's folder to another volume failed with "the copy does not match" while MariaDB was running.
+- Fixed: a website opened for editing right after saving could still show its old settings, and saving again put them back.
 
 ## 26.12.24
 
