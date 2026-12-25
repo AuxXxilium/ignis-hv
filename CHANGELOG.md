@@ -49,6 +49,7 @@ What each Ignis release brings, the newest first.
 - Fixed: Remote Desktop lost the connection to VNC servers that fit their screen to the window, such as TigerVNC, after a few seconds, and such a server could shut Ignis out because the page looked whether it was reachable.
 - Fixed: when you stopped Android while it was still starting, its next start decoded videos on the processor instead of the graphics card.
 - Fixed: signing in took longer with every account; with 150 accounts it was eight seconds.
+- Fixed: with several hundred accounts, the pages of **Drive & Shares** and **Live TV** and sharing a chat in **AI** took up to a minute and more.
 - Fixed: in the dark look, the names of the networks under **WiFi > Join a WiFi** were black on dark grey.
 - Fixed: your own messages in **Chat & Calls** and **AI**, and today in the calendar, were hard to read in white on the light accent color.
 
