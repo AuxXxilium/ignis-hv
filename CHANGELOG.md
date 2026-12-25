@@ -9,7 +9,6 @@ What each Ignis release brings, the newest first.
 - **Accounts from an LDAP server or an Active Directory.** **Users > Directory** takes users and groups from OpenLDAP, FreeIPA, Active Directory or Synology LDAP Server. They sign in to Ignis, its apps, FTP and SFTP with the password they have there, always over an encrypted connection. What they may do is decided in Ignis; a new account may only look at first. Network shares (SMB) take the password after the first sign-in to Ignis, or at once where the server gives out what they need.
 
 ### 📁 Drive & Shares
-- **Rights for single folders.** Right-click a folder in a share and choose **Rights for this folder**: users and groups get no access, read only, or read and write, for the folder and everything in it. The same holds in Drive, search and share links, over SMB, NFS, FTP and SFTP. Shares without such rights stay as they are.
 - **NFS server.** Linux computers, other hypervisors and players mount a share by NFS version 4. It is off until you turn it on in the settings of **Drive & Shares**. Each share names the computers or networks that may mount it, and whether they may write.
 - **Shares for groups.** The list of who may use a share takes groups as well.
 - **Folder tree.** The shares on the left open into their folders. Whoever manages the storage also finds every volume there under **All storage**, without the data of the system, of apps and of other people.
