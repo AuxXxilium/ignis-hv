@@ -4,38 +4,51 @@ What each Ignis release brings, the newest first.
 
 ## Next
 
-- **Groups for accounts.** **Users > Groups** gives several accounts the same permissions and machines at once. What your present accounts may do does not change.
-- **Accounts from an LDAP server or an Active Directory.** **Users > Directory** takes users and groups from OpenLDAP, FreeIPA, Active Directory or Synology LDAP Server. They sign in to Ignis, its apps, FTP and SFTP with the password they have there, always over an encrypted connection. What they may do is decided in Ignis, and a new account may only look at first. Network shares (SMB) take the password after the first sign-in to Ignis, or at once where the server gives out what they need.
-- **Virtual machines and containers start faster.** A start no longer waits for networks that are already up or that the machine does not use; with several bridged networks that took a minute or more.
-- **Web Station: large uploads no longer fill the memory.** Files on their way to a website are kept on the storage volume instead of in memory.
-- **Web Station: no more OPcache warning.** PHP no longer writes "Zend OPcache can't be temporary enabled" to its log.
-- **Drive: deleting, moving, renaming and copying a link now affects the link itself.** The file or folder it leads to stays as it is. Links have a mark in the list, and **Properties** shows where they lead.
-- **Serial numbers of disks.** **Storage** shows each disk's serial number under **Disks** and **Health**, also for the members of an array, so you pull the right one.
-- **Export and back up a virtual machine while it runs.** **Export OVA** and scheduled backups no longer need the machine to be shut down. With the QEMU guest agent in it the copy is clean; without one Ignis says that it is like a copy after a power cut. Free space is checked first, and an export can be canceled at any time. Backup tasks you already have keep shutting the machine down until you turn on **Back up while the machine runs**; new ones have it on. Physical disks passed through to a machine cannot be copied and are left out.
-- **Export a snapshot.** **Snapshots** in the menu of a machine writes the machine as it was at that point to an OVA, also while it runs.
-- **Look at the settings of a running machine.** **View settings** in its menu shows everything without being able to change it.
-- **Docker: export and import.** A container or a whole compose project becomes one file with its image, settings and volumes, and comes back from it here or on another Ignis. **Schedules** can write such files as backups.
-- **Files inside a container.** Administrators browse, download and upload files and edit small text files in Docker and LXC containers, under **Files** in the menu of the container, also while it is stopped.
-- **LXC: backup without stopping.** On btrfs, and on ZFS for containers with a size limit, a container keeps running during its backup.
-- **Drive: rights for single folders.** Right-click a folder in a share and choose **Rights for this folder**: users and groups get no access, read only, or read and write, for the folder and everything in it. The same holds in Drive, search and share links, over SMB, NFS, FTP and SFTP. Shares without such rights stay as they are.
+### 👤 Accounts
+- **Groups.** **Users > Groups** gives several accounts the same permissions and machines at once. What your present accounts may do does not change.
+- **Accounts from an LDAP server or an Active Directory.** **Users > Directory** takes users and groups from OpenLDAP, FreeIPA, Active Directory or Synology LDAP Server. They sign in to Ignis, its apps, FTP and SFTP with the password they have there, always over an encrypted connection. What they may do is decided in Ignis; a new account may only look at first. Network shares (SMB) take the password after the first sign-in to Ignis, or at once where the server gives out what they need.
+
+### 📁 Drive & Shares
+- **Rights for single folders.** Right-click a folder in a share and choose **Rights for this folder**: users and groups get no access, read only, or read and write, for the folder and everything in it. The same holds in Drive, search and share links, over SMB, NFS, FTP and SFTP. Shares without such rights stay as they are.
+- **NFS server.** Linux computers, other hypervisors and players mount a share by NFS version 4. It is off until you turn it on in the settings of **Drive & Shares**. Each share names the computers or networks that may mount it, and whether they may write.
 - **Shares for groups.** The list of who may use a share takes groups as well.
-- **NFS server.** Linux computers, other hypervisors and players mount a share by NFS version 4. It is off until you turn it on in the settings of **Drive & Shares**. Each share names the computers or networks that may mount it, and for each whether it may write.
-- **Drive: folder tree.** The shares on the left open into their folders. Whoever manages the storage also finds every volume there under **All storage**, without the data of the system, of apps and of other people.
-- **Drive: share a folder on the network with a right-click.** The dialog for a new share opens with the folder filled in. The folder of a single website can be shared too.
-- Fixed: a running LXC container that was backed up by hand stayed off afterwards, and the dialog to restore a backup did not list any.
+- **Folder tree.** The shares on the left open into their folders. Whoever manages the storage also finds every volume there under **All storage**, without the data of the system, of apps and of other people.
+- **Share a folder with a right-click.** The dialog for a new network share opens with the folder filled in, also for the folder of a single website.
+- Fixed: deleting, moving, renaming or copying a link in Drive now affects the link itself, not the file or folder it leads to. Links have a mark in the list, and **Properties** shows where they lead.
+
+### 💻 Virtual machines
+- **Export and back up while the machine runs.** **Export OVA** and scheduled backups no longer need the machine to be shut down. With the QEMU guest agent in it the copy is clean; without one Ignis says that it is like a copy after a power cut. Free space is checked first, and an export can be canceled at any time. Backup tasks you already have keep shutting the machine down until you turn on **Back up while the machine runs**. Physical disks passed through to a machine are left out.
+- **Export a snapshot.** **Snapshots** in the menu of a machine writes the machine as it was at that point to an OVA, also while it runs.
+- **Faster start.** Machines and containers no longer wait for networks that are already up or that they do not use; with several bridged networks that took a minute or more.
+- **View settings.** The menu of a running machine shows all its settings without being able to change them.
+- **USB devices, told apart.** The list in the editor of a machine follows what you plug in and shows which devices are in use. Of two sticks with the same id, a machine keeps the one you gave it, and it does not start with a stick that another running machine or container is using. Changing the USB devices of a machine now asks for the same permission as PCI devices.
 - Fixed: **Power off** of a machine could end in "internal error" although it was off.
-- **Web Station: more folders for a PHP website.** A website's PHP can use folders beside its web root, such as `../www_login`, and folders in Network Shares or on other volumes. Visitors cannot open them.
-- **Web Station: parts of a website forwarded to other services.** A path such as `/api` can lead to another service, with WebSockets. The website's password protection and its sign-in with Ignis apply there too.
-- **Web Station: response headers for every website**, not only for forwarded ones.
-- **Web Station: more for PHP.** New modules for PostgreSQL, Microsoft SQL Server and LDAP, off until you switch them on. Modules and further php.ini values can be set for each website, or for all of them under **PHP** and **Settings**.
-- **Web Station: certificates to download.** Admins can download a website's certificate or the one of Ignis with its key, as a ZIP or a PFX file, after entering their password again.
+
+### 📦 Containers
+- **Files inside a container.** Administrators browse, download and upload files and edit small text files in Docker and LXC containers, under **Files** in the menu of the container, also while it is stopped.
+- **Docker: export and import.** A container or a whole compose project becomes one file with its image, settings and volumes, and comes back from it here or on another Ignis. **Schedules** can write such files as backups.
+- **USB sticks in containers.** Docker and LXC containers take serial sticks for Zigbee, Z-Wave and smart meters from a list, in Docker under **Advanced**, in LXC under **Devices**. The stick keeps its name after replugging and restarts, and you say under which path the program finds it, for example in Home Assistant or Zigbee2MQTT.
+- **LXC: backup without stopping.** On btrfs, and on ZFS for containers with a size limit, a container keeps running during its backup.
+- **Security:** a compose file can no longer read values of the current sign-in, such as the session cookie, when a project is started.
+- Fixed: a running LXC container that was backed up by hand stayed off afterwards, and the dialog to restore a backup did not list any.
+
+### 🌐 Web Station
+- **More folders for a PHP website.** Its PHP can use folders beside the web root, such as `../www_login`, and folders in Network Shares or on other volumes. Visitors cannot open them.
+- **Parts of a website forwarded to other services.** A path such as `/api` can lead to another service, with WebSockets. The website's password protection and its sign-in with Ignis apply there too.
+- **More for PHP.** New modules for PostgreSQL, Microsoft SQL Server and LDAP, off until you switch them on. Modules and further php.ini values can be set for each website, or for all of them under **PHP** and **Settings**.
+- **Response headers for every website**, not only for forwarded ones.
+- **Certificates to download.** Admins can download a website's certificate or the one of Ignis with its key, as a ZIP or a PFX file, after entering their password again.
+- Fixed: large uploads to a website filled the memory. They are kept on the storage volume now.
 - Fixed: after changing the PHP version of a website, it and other PHP websites answered with error 502 for several seconds.
 - Fixed: moving Web Station's folder to another volume failed with "the copy does not match" while MariaDB was running.
 - Fixed: a website opened for editing right after saving could still show its old settings, and saving again put them back.
-- **USB devices, told apart.** The list of USB devices in the editor of a machine follows what you plug in and shows which are in use. Of two sticks with the same id, a machine keeps the one you gave it, and it does not start with a stick that another running machine or container is using.
-- **USB sticks in containers.** Docker and LXC containers take serial sticks for Zigbee, Z-Wave and smart meters from a list, in Docker under **Advanced**, in LXC under **Devices**. The stick keeps its name after replugging and restarts, and you say under which path the program finds it, for example in Home Assistant or Zigbee2MQTT.
-- **USB devices need the passthrough permission.** Adding, changing or removing the USB devices of a machine now asks for the same permission as PCI devices. Machines keep the devices they have.
-- **Security: compose files.** A compose file can no longer read values of the current sign-in, such as the session cookie, when a project is started.
+- Fixed: PHP wrote "Zend OPcache can't be temporary enabled" to its log again and again.
+
+### 🧩 More
+- **Serial numbers of disks.** **Storage** shows each disk's serial number under **Disks** and **Health**, also for the members of an array, so you pull the right one.
+- Fixed: Remote Desktop lost the connection to VNC servers that fit their screen to the window, such as TigerVNC, after a few seconds, and such a server could shut Ignis out because the page looked whether it was reachable.
+- Fixed: when you stopped Android while it was still starting, its next start decoded videos on the processor instead of the graphics card.
+- Fixed: on Intel graphics, decoding a video could crash at its end, in Android Apps and in apps that use the Media Runtime.
 
 ## 26.12.24
 
