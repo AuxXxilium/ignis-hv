@@ -65,6 +65,7 @@ What each Ignis release brings, the newest first.
 
 ### 🎬 Video
 - Fixed: converting HDR videos to normal colors on AMD graphics could hang the graphics card for a moment, with a broken picture for everything else that used it. Drive and Video Station now use only a way that keeps the card running, and convert on the processor when the card does not manage it.
+- Fixed: converting a video on Intel graphics could stop now and then at the end of a file.
 
 ### 🔒 Security updates
 - OpenSSL, OpenSSH, Samba, curl, GnuTLS, Expat and dnsmasq are updated and close known security holes, and so are the previews of Drive.
