@@ -49,6 +49,7 @@ What each Ignis release brings, the newest first.
 - Fixed: Remote Desktop lost the connection to VNC servers that fit their screen to the window, such as TigerVNC, after a few seconds, and such a server could shut Ignis out because the page looked whether it was reachable.
 - Fixed: when you stopped Android while it was still starting, its next start decoded videos on the processor instead of the graphics card.
 - Fixed: on Intel graphics, decoding a video could crash at its end, in Android Apps and in apps that use the Media Runtime.
+- Fixed: in the dark look, the names of the networks under **WiFi > Join a WiFi** were black on dark grey.
 
 ## 26.12.24
 
