@@ -2,6 +2,14 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+- **Virtual machines and containers start faster.** A start no longer waits for networks that are already up or that the machine does not use; with several bridged networks that took a minute or more.
+- **Web Station: large uploads no longer fill the memory.** Files on their way to a website are kept on the storage volume instead of in memory.
+- **Web Station: no more OPcache warning.** PHP no longer writes "Zend OPcache can't be temporary enabled" to its log.
+- **Drive: deleting, moving, renaming and copying a link now affects the link itself.** The file or folder it leads to stays as it is. Links have a mark in the list, and **Properties** shows where they lead.
+- **Serial numbers of disks.** **Storage** shows each disk's serial number under **Disks** and **Health**, also for the members of an array, so you pull the right one.
+
 ## 26.12.24
 
 *2026-12-25*
