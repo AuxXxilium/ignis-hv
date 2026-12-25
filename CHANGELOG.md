@@ -11,6 +11,14 @@ What each Ignis release brings, the newest first.
 - **Web Station: no more OPcache warning.** PHP no longer writes "Zend OPcache can't be temporary enabled" to its log.
 - **Drive: deleting, moving, renaming and copying a link now affects the link itself.** The file or folder it leads to stays as it is. Links have a mark in the list, and **Properties** shows where they lead.
 - **Serial numbers of disks.** **Storage** shows each disk's serial number under **Disks** and **Health**, also for the members of an array, so you pull the right one.
+- **Export and back up a virtual machine while it runs.** **Export OVA** and scheduled backups no longer need the machine to be shut down. With the QEMU guest agent in it the copy is clean; without one Ignis says that it is like a copy after a power cut. Free space is checked first, and an export can be canceled at any time. Backup tasks you already have keep shutting the machine down until you turn on **Back up while the machine runs**; new ones have it on. Physical disks passed through to a machine cannot be copied and are left out.
+- **Export a snapshot.** **Snapshots** in the menu of a machine writes the machine as it was at that point to an OVA, also while it runs.
+- **Look at the settings of a running machine.** **View settings** in its menu shows everything without being able to change it.
+- **Docker: export and import.** A container or a whole compose project becomes one file with its image, settings and volumes, and comes back from it here or on another Ignis. **Schedules** can write such files as backups.
+- **Files inside a container.** Administrators browse, download and upload files and edit small text files in Docker and LXC containers, under **Files** in the menu of the container, also while it is stopped.
+- **LXC: backup without stopping.** On btrfs, and on ZFS for containers with a size limit, a container keeps running during its backup.
+- Fixed: a running LXC container that was backed up by hand stayed off afterwards, and the dialog to restore a backup did not list any.
+- Fixed: **Power off** of a machine could end in "internal error" although it was off.
 
 ## 26.12.24
 
