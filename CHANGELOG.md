@@ -4,6 +4,8 @@ What each Ignis release brings, the newest first.
 
 ## Next
 
+- **Groups for accounts.** **Users > Groups** gives several accounts the same permissions and machines at once. What your present accounts may do does not change.
+- **Accounts from an LDAP server or an Active Directory.** **Users > Directory** takes users and groups from OpenLDAP, FreeIPA, Active Directory or Synology LDAP Server. They sign in to Ignis, its apps, FTP and SFTP with the password they have there, always over an encrypted connection. What they may do is decided in Ignis, and a new account may only look at first. Network shares (SMB) take the password after the first sign-in to Ignis, or at once where the server gives out what they need.
 - **Virtual machines and containers start faster.** A start no longer waits for networks that are already up or that the machine does not use; with several bridged networks that took a minute or more.
 - **Web Station: large uploads no longer fill the memory.** Files on their way to a website are kept on the storage volume instead of in memory.
 - **Web Station: no more OPcache warning.** PHP no longer writes "Zend OPcache can't be temporary enabled" to its log.
