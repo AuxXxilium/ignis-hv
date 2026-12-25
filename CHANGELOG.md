@@ -32,6 +32,9 @@ What each Ignis release brings, the newest first.
 - Fixed: after changing the PHP version of a website, it and other PHP websites answered with error 502 for several seconds.
 - Fixed: moving Web Station's folder to another volume failed with "the copy does not match" while MariaDB was running.
 - Fixed: a website opened for editing right after saving could still show its old settings, and saving again put them back.
+- **USB devices, told apart.** The list of USB devices in the editor of a machine follows what you plug in and shows which are in use. Of two sticks with the same id, a machine keeps the one you gave it, and it does not start with a stick that another running machine or container is using.
+- **USB sticks in containers.** Docker and LXC containers take serial sticks for Zigbee, Z-Wave and smart meters from a list, in Docker under **Advanced**, in LXC under **Devices**. The stick keeps its name after replugging and restarts, and you say under which path the program finds it, for example in Home Assistant or Zigbee2MQTT.
+- **USB devices need the passthrough permission.** Adding, changing or removing the USB devices of a machine now asks for the same permission as PCI devices. Machines keep the devices they have.
 - **Security: compose files.** A compose file can no longer read values of the current sign-in, such as the session cookie, when a project is started.
 
 ## 26.12.24

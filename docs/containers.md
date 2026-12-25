@@ -96,7 +96,7 @@ A new container is **unprivileged**: its root user is nobody on the host, so som
 * **CPU limit** (in cores, such as 1.5), **CPU pinning**, **Memory** and **Swap** are limits, not reservations. All four can be changed while it runs: **Limits** on its card
 * Containers join the same networks as the virtual machines, each adapter with DHCP or a fixed address
 * **Shares** puts shared folders into the container. Only shares you may use are offered, and a share you may only read goes in read-only
-* **Devices** gives the container a serial stick, such as one for Zigbee, Z-Wave or a smart meter, by its fixed name, with the path the program looks for. Without the stick the container starts all the same. Any other device needs the permission to pass devices through. Docker containers have the same choice under **Advanced**
+* **Devices** gives the container a serial stick, such as one for Zigbee, Z-Wave or a smart meter, by its fixed name, with the path the program looks for. Without the stick the container starts all the same, but not while another running machine or container is using it. Any other device needs the permission to pass devices through. Docker containers have the same choice under **Advanced**
 
 ### Running it
 

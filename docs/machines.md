@@ -179,7 +179,7 @@ A machine can drive a real device directly:
 * **A graphics card** for gaming, video work or a desktop with full speed. It needs **UEFI**, and VT-d or AMD-Vi turned on in the BIOS. A card and its own HDMI audio belong together: give both to the same machine. **Display** on the Passthrough tab decides whether the browser console stays as well
 * **Other PCI devices**: a network card, a disk controller, a TV card
 * **USB devices**: a Zigbee stick, a licence dongle, a keyboard receiver. They are picked by their id and move to the machine while it runs
-* Two USB devices with the same id are told apart by their serial number. If they have none of their own, leave each in its socket. A machine does not start with a device that another running machine is using
+* Two USB devices with the same id are told apart by their serial number. If they have none of their own, leave each in its socket. A machine does not start with a device that another running machine or container is using. Changing a machine's USB devices needs the permission to pass devices through
 * **A whole disk**: on the **Storage & Boot** tab of the editor, as a **Physical disk**. The guest formats it as its own, so anything on it is lost. See [The disk itself](#a-whole-disk-the-disk-itself) below
 
 A device you pass through is taken from Ignis while the machine runs and given back when it stops. Do not pass through the disk controller that holds Ignis's own disks.
