@@ -48,8 +48,10 @@ What each Ignis release brings, the newest first.
 - **Serial numbers of disks.** **Storage** shows each disk's serial number under **Disks** and **Health**, also for the members of an array, so you pull the right one.
 - Fixed: Remote Desktop lost the connection to VNC servers that fit their screen to the window, such as TigerVNC, after a few seconds, and such a server could shut Ignis out because the page looked whether it was reachable.
 - Fixed: when you stopped Android while it was still starting, its next start decoded videos on the processor instead of the graphics card.
-- Fixed: on Intel graphics, decoding a video could crash at its end, in Android Apps and in apps that use the Media Runtime.
+- Fixed: decoding a video on Intel graphics could crash at its end, in Android Apps and in apps that use the Media Runtime. On newer Intel processors such as Core Ultra and Core 3, version 26.12.24 could still crash with several videos at once.
+- Fixed: signing in took longer with every account; with 150 accounts it was eight seconds.
 - Fixed: in the dark look, the names of the networks under **WiFi > Join a WiFi** were black on dark grey.
+- Fixed: your own messages in **Chat & Calls** and **AI**, and today in the calendar, were hard to read in white on the light accent color.
 
 ## 26.12.24
 
