@@ -48,7 +48,6 @@ What each Ignis release brings, the newest first.
 - **Serial numbers of disks.** **Storage** shows each disk's serial number under **Disks** and **Health**, also for the members of an array, so you pull the right one.
 - Fixed: Remote Desktop lost the connection to VNC servers that fit their screen to the window, such as TigerVNC, after a few seconds, and such a server could shut Ignis out because the page looked whether it was reachable.
 - Fixed: when you stopped Android while it was still starting, its next start decoded videos on the processor instead of the graphics card.
-- Fixed: decoding a video on Intel graphics could crash at its end, in Android Apps and in apps that use the Media Runtime. On newer Intel processors such as Core Ultra and Core 3, version 26.12.24 could still crash with several videos at once.
 - Fixed: signing in took longer with every account; with 150 accounts it was eight seconds.
 - Fixed: in the dark look, the names of the networks under **WiFi > Join a WiFi** were black on dark grey.
 - Fixed: your own messages in **Chat & Calls** and **AI**, and today in the calendar, were hard to read in white on the light accent color.
@@ -123,6 +122,7 @@ What each Ignis release brings, the newest first.
 ### 🎬 Video
 - Fixed: converting HDR videos to normal colors on AMD graphics could hang the graphics card for a moment, with a broken picture for everything else that used it. Drive and Video Station now use only a way that keeps the card running, and convert on the processor when the card does not manage it.
 - Fixed: converting a video on Intel graphics could stop now and then at the end of a file.
+- Fixed on 25 December: on newer Intel processors, such as Core Ultra and Core 3, videos could still crash apps when several were converted at once. The packages of Media Runtime and Android Apps have been replaced; you find both updates under **Extensions**.
 
 ### 🔒 Security updates
 - OpenSSL, OpenSSH, Samba, curl, GnuTLS, Expat and dnsmasq are updated and close known security holes, and so are the previews of Drive.
