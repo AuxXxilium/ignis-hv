@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.24
+
+*2026-12-25*
 
 ### 🖥️ Interface
 - **Three looks for the menu.** **One UI** is the new default, with a color for each group of the menu; **Corner** marks the open page with a line round its corner, and **Simple** is the look so far. Choose it under **Appearance** in the menu under your name; it applies at once and is kept in this browser. The rows have the same size in all three.
