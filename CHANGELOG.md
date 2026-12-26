@@ -5,6 +5,7 @@ What each Ignis release brings, the newest first.
 ## Next
 
 ### 🖥️ Interface
+- **New Overview.** One sentence at the top says whether everything runs, what is wrong and what to do about it. Below it you see your device, whether the internet answers, how much space is free, what runs, what happened last and your apps.
 - **Right-click on links.** Links and the entries of the menu on the left have a menu of Ignis's own: open in a new tab and copy the address.
 - **The board on the Overview shows what is in it.** Lines lead from the picture to the processor, graphics, memory, network adapters and drives, each with its live readings: clock, temperature, power, size or link speed. In a window of the desktop the details stand below the picture, and every row of boxes is filled. With a picture of your own it stays as it was, and on phones the picture stands above the details. NVMe drives are called NVMe. The board is bigger, and long names take a second line.
 - **Details in small pills** on the boxes of the Overview: cores, memory speed, link speed and address, size and kind of a drive. The date of the BIOS is gone.
