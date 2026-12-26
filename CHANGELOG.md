@@ -6,10 +6,24 @@ What each Ignis release brings, the newest first.
 
 ### 🖥️ Interface
 - **Right-click on links.** Links and the entries of the menu on the left have a menu of Ignis's own: open in a new tab and copy the address.
-- **The board on the Overview shows what is in it.** Lines lead from the picture to the processor, graphics, memory, network adapters and drives, each with its live readings: clock, temperature, power, size or link speed. In narrow windows, on phones and with a picture of your own it stays as it was. Network adapters are listed by maker and chip; interface name and driver appear when you point at one.
+- **The board on the Overview shows what is in it.** Lines lead from the picture to the processor, graphics, memory, network adapters and drives, each with its live readings: clock, temperature, power, size or link speed. In a window of the desktop the details stand below the picture, and every row of boxes is filled. On phones and with a picture of your own it stays as it was. NVMe drives are called NVMe. Network adapters are listed by maker and chip; interface name and driver appear when you point at one.
 - **This appliance** has a **Monitor** button. Monitor and Storage open from the Overview on their first page, not on the one last used.
 - **Set up Ignis** is now called **Assistant**. It is also at the top of the help, not at its end.
 - Empty pages no longer show the same buttons twice, and the gear is as tall as the question mark beside it.
+
+### 🌐 Web & Mail
+- **Bring a website back from its backup**, over the old one or as a new website.
+- **Test copy of a website.** Try changes on a copy and take them over when they are right.
+- **Move in from another host.** Websites over FTP or SSH, mailboxes over IMAP.
+- **Visitor statistics** for each website.
+- **Web application firewall**, switched on for each website.
+- **Updates from Git.** A push to the repository updates the website.
+- **Virus check for mail** with the Antivirus app. Infected mail is refused.
+- **Wildcard certificates** through your DNS provider.
+- **Password protection for single folders** of a website.
+- **WordPress** has a maintenance mode and a security check.
+- **Access logs** with the addresses of visitors are deleted after 30 days. The number of days can be changed.
+- The page that confirms new ports for the interface is in your language, its messages too.
 
 ## 26.12.26
 
