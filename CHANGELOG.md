@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.26
+
+*2026-12-26*
 
 ### 👤 Accounts
 - **Groups.** **Users > Groups** gives several accounts the same permissions and machines at once. What your present accounts may do does not change.
