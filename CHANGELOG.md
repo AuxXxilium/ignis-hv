@@ -8,7 +8,7 @@ What each Ignis release brings, the newest first.
 - **Right-click on links.** Links and the entries of the menu on the left have a menu of Ignis's own: open in a new tab and copy the address.
 - **The board on the Overview shows what is in it.** Lines lead from the picture to the processor, graphics, memory, network adapters and drives, each with its live readings: clock, temperature, power, size or link speed. In a window of the desktop the details stand below the picture, and every row of boxes is filled. On phones and with a picture of your own it stays as it was. NVMe drives are called NVMe. Network adapters are listed by maker and chip; interface name and driver appear when you point at one.
 - **This appliance** has a **Monitor** button. Monitor and Storage open from the Overview on their first page, not on the one last used.
-- **Set up Ignis** is now called **Assistant**. It is also at the top of the help, not at its end.
+- **Set up Ignis** is now called **Assistant**. Its symbol stands beside the question mark on the first view of every page and app. In an app with a setup of its own it opens that setup. In the help it is at the top, with its name.
 - Empty pages no longer show the same buttons twice, and the gear is as tall as the question mark beside it.
 
 ### 🌐 Web & Mail
