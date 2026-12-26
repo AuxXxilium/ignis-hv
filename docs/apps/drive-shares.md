@@ -80,6 +80,14 @@ Changes wait in the bar at the bottom until you press **Save** or **Discard**.
 
 FTP, FTPS and SFTP also need the user's **FTP, FTPS and SFTP** permission on the [Users](../users.md) page. SMB follows each share's list alone. While shares are offered, the firewall opens SMB (445) and NetBIOS (137 to 139), and the FTP and SFTP ports while those run. Under **Network & Firewall › Firewall › Access**, behind the gear, the adapter chips switch SMB off for single network adapters, for example the one for guests; Ignis then shows up in the Windows and Mac network only where SMB can be reached.
 
+### NFS for Linux and other servers
+
+Linux computers, other hypervisors and many players mount a share by NFS version 4. It is off until you turn it on in the settings (the gear). Then open a share with its pencil and turn on **Computers may mount this share by NFS**.
+
+* **Who gets in** is decided by the address alone: NFS asks for no user name and no password. Name single computers (192.168.1.20) where you can, or a network (192.168.1.0/24), each with **Read only** or **Read and write**.
+* Whoever works on such a computer reaches this share and nothing else. The share's list of users does not apply to NFS.
+* **Only on the networks I choose** offers NFS on those networks and nowhere else.
+
 ## Good to know
 
 * SMB, FTP and SFTP cannot ask for a second factor: a user with two-factor sign-in opens the shares with the password alone. You can also make app passwords for the shares in your profile (your name at the top right › **My profile**).

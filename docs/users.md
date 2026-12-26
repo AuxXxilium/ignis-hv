@@ -78,6 +78,14 @@ The permissions say what someone may do; **Machines this user may reach** says t
 
 You can set the same thing from the other side, on a machine's **Access** tab in the machine editor: who may reach this one. A user set to **All machines** shows there as ticked and locked, because their access comes from their account.
 
+### Groups
+
+**Users › Groups** gives several accounts the same permissions and machines at once, on top of their own, and can lock pages for all of them. An account may be in several groups; what they give adds up, and a page locked by one of them stays locked. The list of who may use a share takes groups as well: an account's own entry counts first, otherwise **No access** of one group wins.
+
+### Accounts from a directory
+
+**Users › Directory** takes accounts and groups from an LDAP server or an Active Directory. These people sign in to Ignis, its apps, FTP and SFTP with the password they have there; Ignis cannot change it. The connection is always encrypted and the certificate is checked: with a certificate authority of your own, upload its certificate. What an account may do is decided in Ignis, and a new one may only look at first. Network shares (SMB) take the password after the first sign-in to Ignis, or at once where the server gives out what they need.
+
 ### Which pages each account sees
 
 **Pages** at the end of the **Permissions** tab hides pages from an account, also single parts such as **System › Terminal**, a page inside an app (Drive in Drive & Shares, Cloud Sync in Backup & Sync) or a whole app. A hidden page is locked: the account is refused there, also when it opens the page by its address. Every page switches with one click: switching on a page the account may not use yet gives it the permission it needs, and taking a permission away says which pages go with it. **Virtual Machines** and **Info** cannot be hidden.
