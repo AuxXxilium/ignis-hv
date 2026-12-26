@@ -26,6 +26,10 @@ What each Ignis release brings, the newest first.
 - **Access logs** with the addresses of visitors are deleted after 30 days. The number of days can be changed.
 - The page that confirms new ports for the interface is in your language, its messages too.
 
+### 💻 Virtual machines
+- **Restart.** The system in the machine is asked to restart, the power is never cut. If it has not done so after three minutes, the machine keeps running and its card says so.
+- **Shut down** no longer ends a machine the hard way when it is too busy to answer. Only **Power off** does that.
+
 ### 🗂️ Git Server
 - The administration no longer shows two red notes: one about old settings, one about the address when you open the page by IP or by another name.
 
