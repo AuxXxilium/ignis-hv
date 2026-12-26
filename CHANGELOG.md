@@ -51,11 +51,13 @@ What each Ignis release brings, the newest first.
 - Fixed: large uploads to a website filled the memory. They are kept on the storage volume now.
 - Fixed: after changing the PHP version of a website, it and other PHP websites answered with error 502 for several seconds.
 - Fixed: moving Web Station's folder to another volume failed with "the copy does not match" while MariaDB was running.
+- Fixed: after moving Web Station's folder, MariaDB could keep working in the old folder, so the newest data of your databases was only there. A move now takes MariaDB along. If an earlier move left it behind, Web Station says so and offers **Bring the databases over**, and the old copy cannot be removed before that.
 - Fixed: a website opened for editing right after saving could still show its old settings, and saving again put them back.
 - Fixed: PHP wrote "Zend OPcache can't be temporary enabled" to its log again and again.
 - Fixed: websites with password protection answered with an error once somebody had opened Web Station in Ignis.
 - Fixed: updating WordPress, by hand or on a schedule, now updates its plugins and themes too. Before, only WordPress itself was updated. A schedule you already have may therefore update many versions at once on its next run, so back up the website first.
 - **Security:** importing a database dump takes only the data of the database from it. A manipulated dump could reach the system before.
+- **Security:** the tables of a website's database are shown and changed with an account that reaches only this database.
 - **Security:** the login protection for WordPress is written with the rights of the website, so a manipulated website can no longer use it to change files outside its folder.
 
 ### 🧩 More
