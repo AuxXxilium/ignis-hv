@@ -61,6 +61,7 @@ What each Ignis release brings, the newest first.
 ### 🧩 More
 - **Serial numbers of disks.** **Storage** shows each disk's serial number under **Disks** and **Health**, also for the members of an array, so you pull the right one.
 - Fixed: signing in to the web page of the **Git Server** with your Ignis account works again. Its page shows the web address with https:// now, so it opens as copied.
+- Fixed: the page of the **Password Vault** shows its web address with https://, so it opens as copied.
 - Fixed: Remote Desktop lost the connection to VNC servers that fit their screen to the window, such as TigerVNC, after a few seconds, and such a server could shut Ignis out because the page looked whether it was reachable.
 - Fixed: when you stopped Android while it was still starting, its next start decoded videos on the processor instead of the graphics card.
 - Fixed: signing in took longer with every account; with 150 accounts it was eight seconds.
