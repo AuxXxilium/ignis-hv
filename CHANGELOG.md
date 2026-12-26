@@ -7,7 +7,8 @@ What each Ignis release brings, the newest first.
 ### 🖥️ Interface
 - **Right-click on links.** Links and the entries of the menu on the left have a menu of Ignis's own: open in a new tab and copy the address.
 - **The board on the Overview shows what is in it.** Lines lead from the picture to the processor, graphics, memory, network adapters and drives, each with its live readings: clock, temperature, power, size or link speed. In a window of the desktop the details stand below the picture, and every row of boxes is filled. On phones and with a picture of your own it stays as it was. NVMe drives are called NVMe. Network adapters are listed by maker and chip; interface name and driver appear when you point at one.
-- **This appliance** has a **Monitor** button. Monitor and Storage open from the Overview on their first page, not on the one last used.
+- **This appliance** has a **Monitor** button.
+- **Links lead where they say.** A tile, a hint, a notification or a desktop icon opens the page it names, or the first page of an area or app, never the one last used there. **Drivers** in System Health opens the drivers, and a notice about a full volume opens **Storage > Disks**.
 - **Set up Ignis** is now called **Assistant**. Its symbol stands beside the question mark on the first view of every page and app. In an app with a setup of its own it opens that setup. In the help it is at the top, with its name.
 - Empty pages no longer show the same buttons twice, and the gear is as tall as the question mark beside it.
 
@@ -24,6 +25,9 @@ What each Ignis release brings, the newest first.
 - **WordPress** has a maintenance mode and a security check.
 - **Access logs** with the addresses of visitors are deleted after 30 days. The number of days can be changed.
 - The page that confirms new ports for the interface is in your language, its messages too.
+
+### 🗂️ Git Server
+- The administration no longer shows two red notes: one about old settings, one about the address when you open the page by IP or by another name.
 
 ### 🔌 Network
 - **Dynamic DNS with IPv6.** The name can lead to the IPv6 address, beside the IPv4 address or alone. That helps on lines whose provider shares one IPv4 address between customers. Automatic picks what can be reached from outside, and the page says so when a DNS provider takes only IPv4, as ArcDNS does.
