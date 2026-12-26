@@ -29,6 +29,12 @@ What each Ignis release brings, the newest first.
 ### 🗂️ Git Server
 - The administration no longer shows two red notes: one about old settings, one about the address when you open the page by IP or by another name.
 
+### 🔒 Security and memory
+- **Single sign-on, network loop detection and the sign-in of the Git Server** are new programs. They need less than half the memory in most cases and answer faster. Nobody is signed out by the update.
+- **Wrong passwords** sent many at once stay within the limit too, on protected websites and in the Git Server.
+- **Protected websites:** when you take away access or an app password, it counts at once, not after a minute.
+- **Single sign-on:** a sign-in code sent several times at the same moment is accepted once.
+
 ### 🔌 Network
 - **Dynamic DNS with IPv6.** The name can lead to the IPv6 address, beside the IPv4 address or alone. That helps on lines whose provider shares one IPv4 address between customers. Automatic picks what can be reached from outside, and the page says so when a DNS provider takes only IPv4, as ArcDNS does.
 - **VPN over IPv6.** WireGuard and OpenVPN can be reached over an IPv6 address too. The tunnel itself stays IPv4.
