@@ -6,6 +6,7 @@ What each Ignis release brings, the newest first.
 
 ### 🖥️ Interface
 - **New Overview.** One sentence at the top says whether everything runs, what is wrong and what to do about it. Below it you see your device, whether the internet answers, how much space is free, what runs, what happened last and your apps.
+- **A shorter menu.** Apps from A to Z, then this device, then virtual machines and containers. System and Info are now one page, **Settings**, and Extensions is called **All apps**. Restart and shut down have a power button at the top. Old links and bookmarks still work.
 - **Create volume in clear steps.** Pictures show what each file system and RAID level does, how much space you get, how fast it is and how many drives may fail. A good choice is already made, and before anything is erased you see which drives it is.
 - **Right-click on links.** Links and the entries of the menu on the left have a menu of Ignis's own: open in a new tab and copy the address.
 - **The board on the Overview shows what is in it.** Lines lead from the picture to the processor, graphics, memory, network adapters and drives, each with its live readings: clock, temperature, power, size or link speed. In a window of the desktop the details stand below the picture, and every row of boxes is filled. With a picture of your own it stays as it was, and on phones the picture stands above the details. NVMe drives are called NVMe. The board is bigger, and long names take a second line.
