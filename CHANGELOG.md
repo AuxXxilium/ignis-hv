@@ -7,6 +7,9 @@ What each Ignis release brings, the newest first.
 ### 🖥️ Interface
 - **New Overview.** One sentence at the top says whether everything runs, what is wrong and what to do about it. Below it you see your device, whether the internet answers, how much space is free, what runs, what happened last and your apps.
 - **A shorter menu.** Virtual machines and containers first, then your apps from A to Z, then this device. System and Info are now one page, **Settings**, and Extensions is called **All apps**. Restart and shut down have a power button at the top. Old links and bookmarks still work.
+- **Files** has its own entry in the menu, right above Storage. Who saw the files before still sees them, and old links lead there.
+- **Remote access** under Network brings together how you reach Ignis from outside: VPN for your devices with a QR code to scan, Dynamic DNS, the certificate, port forwards and the ports of the interface. The first tab of Settings is now called **General**.
+- Hiding **Single sign-on** for an account is saved now.
 - **Create volume in clear steps.** Pictures show what each file system and RAID level does, how much space you get, how fast it is and how many drives may fail. A good choice is already made, and before anything is erased you see which drives it is.
 - **Storage shows your volumes with their drives.** Each volume has a card of its own: how much space is free, every drive as a picture with its port, size and temperature, and one line that says how many more drives may fail. A drive that has failed is marked where it sits, and the drives that are still free stand at the end.
 - **Networks shows where each adapter leads.** A small picture on every adapter goes from Ignis to the router and the internet. It is marked where the way is broken, and one line says what to check.
