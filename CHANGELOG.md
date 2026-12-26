@@ -6,7 +6,9 @@ What each Ignis release brings, the newest first.
 
 ### 🖥️ Interface
 - **Right-click on links.** Links and the entries of the menu on the left have a menu of Ignis's own: open in a new tab and copy the address.
-- **Set up Ignis** is at the top of the help, not at its end.
+- **The board on the Overview shows what is in it.** Lines lead from the picture to the processor, graphics, memory, network adapters and drives, each with its live readings: clock, temperature, power, size or link speed. In narrow windows, on phones and with a picture of your own it stays as it was.
+- **This appliance** has a **Monitor** button. Monitor and Storage open from the Overview on their first page, not on the one last used.
+- **Set up Ignis** is now called **Assistant**. It is also at the top of the help, not at its end.
 - Empty pages no longer show the same buttons twice, and the gear is as tall as the question mark beside it.
 
 ## 26.12.26
