@@ -32,12 +32,19 @@ What each Ignis release brings, the newest first.
 
 ### 🗂️ Git Server
 - The administration no longer shows two red notes: one about old settings, one about the address when you open the page by IP or by another name.
+- A person no longer gets two Git accounts when two pages open at the same moment.
+- A release that is waiting or has just started is no longer shown as failed.
 
 ### 🔒 Security and memory
 - **Single sign-on, network loop detection and the sign-in of the Git Server** are new programs. They need less than half the memory in most cases and answer faster. Nobody is signed out by the update.
 - **Wrong passwords** sent many at once stay within the limit too, on protected websites and in the Git Server.
 - **Protected websites:** when you take away access or an app password, it counts at once, not after a minute.
 - **Single sign-on:** a sign-in code sent several times at the same moment is accepted once.
+- **Git Server, Status Monitor, MQTT Broker, Download Station and Passwords** run on new programs too and need about 40 to 70 % less memory.
+- **A lost or damaged list of accounts** takes nothing away from anybody. Before, the AI app could delete conversations and Passwords could lock vaults when the list was empty. Conversations go only when an account is really deleted.
+- **Passwords:** somebody who invites themselves can no longer take over a vault that is there already. Only an administrator links an existing vault.
+- **Status Monitor:** the user name and password in a checked address are not sent on when the server redirects to another one. Addresses with umlauts get the warning about the certificate too, and a server with only outdated encryption is named as such.
+- **MQTT Broker:** a stored switch command no longer runs again at every connect, and switches of apps show their new state at once.
 
 ### 🔌 Network
 - **Dynamic DNS with IPv6.** The name can lead to the IPv6 address, beside the IPv4 address or alone. That helps on lines whose provider shares one IPv4 address between customers. Automatic picks what can be reached from outside, and the page says so when a DNS provider takes only IPv4, as ArcDNS does.
