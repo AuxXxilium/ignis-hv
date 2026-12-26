@@ -42,6 +42,9 @@ What each Ignis release brings, the newest first.
 - Fixed: moving Web Station's folder to another volume failed with "the copy does not match" while MariaDB was running.
 - Fixed: a website opened for editing right after saving could still show its old settings, and saving again put them back.
 - Fixed: PHP wrote "Zend OPcache can't be temporary enabled" to its log again and again.
+- Fixed: updating WordPress, by hand or on a schedule, now updates its plugins and themes too. Before, only WordPress itself was updated. A schedule you already have may therefore update many versions at once on its next run, so back up the website first.
+- **Security:** importing a database dump takes only the data of the database from it. A manipulated dump could reach the system before.
+- **Security:** the login protection for WordPress is written with the rights of the website, so a manipulated website can no longer use it to change files outside its folder.
 
 ### 🧩 More
 - **Serial numbers of disks.** **Storage** shows each disk's serial number under **Disks** and **Health**, also for the members of an array, so you pull the right one.
