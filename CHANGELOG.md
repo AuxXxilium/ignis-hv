@@ -25,6 +25,12 @@ What each Ignis release brings, the newest first.
 - **Access logs** with the addresses of visitors are deleted after 30 days. The number of days can be changed.
 - The page that confirms new ports for the interface is in your language, its messages too.
 
+### 🔌 Network
+- **Dynamic DNS with IPv6.** The name can lead to the IPv6 address, beside the IPv4 address or alone. That helps on lines whose provider shares one IPv4 address between customers. Automatic picks what can be reached from outside, and the page says so when a DNS provider takes only IPv4, as ArcDNS does.
+- **VPN over IPv6.** WireGuard and OpenVPN can be reached over an IPv6 address too. The tunnel itself stays IPv4.
+- OpenVPN: devices signed in but reached nothing when the provider's own network was sent into the tunnel.
+- IPv6 switched on in System works at once, without a restart.
+
 ## 26.12.26
 
 *2026-12-26*
