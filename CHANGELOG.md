@@ -2,6 +2,13 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+### 🖥️ Interface
+- **Right-click on links.** Links and the entries of the menu on the left have a menu of Ignis's own: open in a new tab and copy the address.
+- **Set up Ignis** is at the top of the help, not at its end.
+- Empty pages no longer show the same buttons twice, and the gear is as tall as the question mark beside it.
+
 ## 26.12.26
 
 *2026-12-26*
