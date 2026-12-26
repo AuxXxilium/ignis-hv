@@ -31,6 +31,7 @@ What each Ignis release brings, the newest first.
 - **Shut down** no longer ends a machine the hard way when it is too busy to answer. Only **Power off** does that.
 
 ### 🗂️ Git Server
+- **The web interface looks like Ignis**, light or dark as your browser is set, in the accent color you chose in Ignis. **Ignis** in the top bar leads back. A theme you picked yourself stays, and others can still be chosen in your Git settings.
 - The administration no longer shows two red notes: one about old settings, one about the address when you open the page by IP or by another name.
 - A person no longer gets two Git accounts when two pages open at the same moment.
 - A release that is waiting or has just started is no longer shown as failed.
