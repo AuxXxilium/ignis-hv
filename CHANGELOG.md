@@ -39,6 +39,7 @@ What each Ignis release brings, the newest first.
 - A release that is waiting or has just started is no longer shown as failed.
 
 ### 🔒 Security and memory
+- **Folders and file names only for those who need them.** Until now every signed-in account could list folders of the storage through the interface, with the names of pictures and videos in them. The files themselves could not be opened. Now only accounts that set something up with folders can list them.
 - **Single sign-on, network loop detection and the sign-in of the Git Server** are new programs. They need less than half the memory in most cases and answer faster. Nobody is signed out by the update.
 - **Wrong passwords** sent many at once stay within the limit too, on protected websites and in the Git Server.
 - **Audio Station:** an account that may only listen can no longer start a scan or change settings of the app with a crafted request.
