@@ -30,6 +30,8 @@ What each Ignis release brings, the newest first.
 - **VPN over IPv6.** WireGuard and OpenVPN can be reached over an IPv6 address too. The tunnel itself stays IPv4.
 - OpenVPN: devices signed in but reached nothing when the provider's own network was sent into the tunnel.
 - IPv6 switched on in System works at once, without a restart.
+- **Networks for machines:** Ignis keeps its way to the internet when the router gives a bridged network another address.
+- A network card has IPv6 again at once after its bridged network is deleted.
 
 ## 26.12.26
 
