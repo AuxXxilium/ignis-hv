@@ -26,6 +26,16 @@ Install it once, then manage everything from your browser.
 
 ---
 
+## 🚀 Quick start
+
+1. Write the [latest ISO](https://github.com/AuxXxilium/ignis-hv/releases/latest) to a USB stick
+2. Start the machine from it and choose **Install Ignis HV**. It erases the disks you pick
+3. Open the address on the screen in your browser and sign in as `root`
+
+Every step in detail: [Installing](#-installing). What the machine needs: [What you need](#-what-you-need).
+
+---
+
 ## ✨ What Ignis does
 
 Ignis turns a PC or server into a small, dedicated host for virtual machines, containers and apps. You install it from a USB stick, and from then on you do everything in your browser at `https://<your-ignis-address>`. You don't need a desktop or any other program. **Set up Ignis** walks you through the main parts in plain words: the apps you want, the network for your machines, Ignis as your router, email, safe sign-in and nightly snapshots.
