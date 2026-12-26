@@ -38,6 +38,8 @@ What each Ignis release brings, the newest first.
 ### 🔒 Security and memory
 - **Single sign-on, network loop detection and the sign-in of the Git Server** are new programs. They need less than half the memory in most cases and answer faster. Nobody is signed out by the update.
 - **Wrong passwords** sent many at once stay within the limit too, on protected websites and in the Git Server.
+- **Audio Station:** an account that may only listen can no longer start a scan or change settings of the app with a crafted request.
+- **Download Station** also refuses links to devices in your own network that have a public IPv6 address.
 - **Protected websites:** when you take away access or an app password, it counts at once, not after a minute.
 - **Single sign-on:** a sign-in code sent several times at the same moment is accepted once.
 - **Git Server, Status Monitor, MQTT Broker, Download Station and Passwords** run on new programs too and need about 40 to 70 % less memory.
