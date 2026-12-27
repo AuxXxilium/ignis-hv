@@ -57,6 +57,7 @@ What each Ignis release brings, the newest first.
 ### 💻 Virtual machines
 - **New virtual machine** is one short dialog: pick Windows, Linux or something else, upload the installation disc right there, choose a size and a network, then start it and see its screen. Every single setting is still one button away.
 - **New Docker container, new compose project and new LXC container** are short dialogs too. Look up an app or paste the command from its instructions, and its ports and folders are filled in for you. A port that is already taken is swapped for a free one, and at the end you see whether the app stays running or what to look at when it does not. A new LXC container starts from Debian, Ubuntu, Alpine, Fedora or any other system in the list and opens its console.
+- **New task** asks what should happen first: back something up, start or shut something down, take a snapshot, update Docker apps, check the stored data or run a task of an app. Then you pick when, and the last step shows when it runs next.
 - **Restart.** The system in the machine is asked to restart, the power is never cut. If it has not done so after three minutes, the machine keeps running and its card says so.
 - **Shut down** no longer ends a machine the hard way when it is too busy to answer. Only **Power off** does that.
 
