@@ -5,6 +5,7 @@ What each Ignis release brings, the newest first.
 ## Next
 
 ### 🖥️ Interface
+- **Coloured corners in the apps.** A card or a row shows at its corner how the thing stands again: green while it runs or protects, grey while it is off, blue while it works, amber or red when it needs you.
 - **New Overview.** One sentence at the top says whether everything runs, what is wrong and what to do about it. Below it you see your device, whether the internet answers, how much space is free, what runs, what happened last and your apps.
 - **The Overview uses its space.** Cards side by side fill their height with more of your adapters, drives, machines and messages. Each storage volume shows its own free space, its protection and the drives it lies on.
 - **The Monitor says how things are.** One sentence at the top tells you whether everything runs normally, and if not, what to do. Below it you see the load of every core, the memory, every temperature, fans with their speed, and what each network adapter and drive is moving right now. The processor's card says how many cores and threads it has, and how many of them are P and E cores. The clock of each core and names for experts are behind **All details**.
