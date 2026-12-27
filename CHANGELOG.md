@@ -112,6 +112,7 @@ What each Ignis release brings, the newest first.
 - **Linked devices:** protecting a machine and adding a DSM box go step by step, with what happens when one of the devices fails. An address without a port is enough to link.
 - **Apps that need others** list everything that is installed or switched on with them.
 - **Backups and containers:** a scheduled backup says so when its folder is on the same drive as the original, and a new container says so when its app would lose its data at the next update.
+- **Recovery medium:** a restore that broke off in the middle, or whose backup cannot be read, says so and no longer reports the computer as restored.
 - **Router:** devices on different ports of the home network see each other, and a new address range for the home network stays. The DNS is chosen already, others are under More options.
 
 ## 26.12.26
