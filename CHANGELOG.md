@@ -149,7 +149,9 @@ What each Ignis release brings, the newest first.
 > - Do not encrypt a volume that has a read-write SSD cache. It may no longer open after a later restart. If this has happened, erase nothing and leave the SSDs in place: they may hold your newest changes.
 > - Do not remove the SSD cache of a ZFS pool while its SSD is missing. Another drive could be erased instead.
 >
-> Updating from the web interface is safe with encrypted volumes. A corrected version is being prepared.
+> Updating from the web interface is safe with encrypted volumes, but not while encryption is being turned on or off: an update restarts the device. Do not go back to an earlier version during that time either, as it can show such a drive as "free".
+>
+> A corrected version is being prepared.
 
 ### 🔄 Updated apps, 27 December
 - **Backup & Sync 1.4.4.** Fixed: when several backups started or ended at the same moment, the whole list of backups could be lost. The backups themselves were still there.
@@ -221,7 +223,10 @@ What each Ignis release brings, the newest first.
 > **Encrypted volumes and SSD caches**
 >
 > Encryption
-> - Do not turn off encryption on a volume that sits on a single drive. If the device restarts before this has finished, Ignis can continue on the wrong drive and destroy the data on both. If it is already running, let it finish: do not restart, switch off, or add or remove drives.
+> - Do not turn off encryption on any volume for now. If the power fails or the device restarts in the last moments, the volume can be destroyed, or stay locked even with the recovery key.
+> - On a volume that sits on a single drive, a restart at any time before it has finished is dangerous: Ignis can continue on the wrong drive and destroy the data on both.
+> - If turning off encryption is already running, let it finish: do not restart, switch off, or add or remove drives, and make sure the power stays on.
+> - If a volume stays locked after this, erase nothing and do not set it up again. Your data may still be there.
 > - Do not start a device with encrypted volumes from the installation medium, not even to update it. The installer does not recognise encrypted data and offers to erase it.
 > - After a reinstall, an encrypted drive can be shown as "free". Do not set it up again. Your data is still there and can be opened with the recovery key.
 > - If a volume does not open after a restart and its drive is shown as "free", create nothing on it. Your data is still there.
@@ -231,7 +236,9 @@ What each Ignis release brings, the newest first.
 > - Do not encrypt a volume that has a read-write SSD cache. It may no longer open after a later restart. If this has happened, erase nothing and leave the SSDs in place: they may hold your newest changes.
 > - Do not remove the SSD cache of a ZFS pool while its SSD is missing. Another drive could be erased instead.
 >
-> Updating from the web interface is safe with encrypted volumes. A corrected version is being prepared.
+> Updating from the web interface is safe with encrypted volumes, but not while encryption is being turned on or off: an update restarts the device. Do not go back to an earlier version during that time either, as it can show such a drive as "free".
+>
+> A corrected version is being prepared.
 
 ### 🖥️ Interface
 - **Three looks for the menu.** **One UI** is the new default, with a color for each group of the menu; **Corner** marks the open page with a line round its corner, and **Simple** is the look so far. Choose it under **Appearance** in the menu under your name; it applies at once and is kept in this browser. The rows have the same size in all three.
