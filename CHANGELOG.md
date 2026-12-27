@@ -33,6 +33,7 @@ What each Ignis release brings, the newest first.
 - **Links lead where they say.** A tile, a hint, a notification or a desktop icon opens the page it names, or the first page of an area or app, never the one last used there. **Drivers** in System Health opens the drivers, and a notice about a full volume opens **Storage > Disks**.
 - **Set up Ignis** is now called **Assistant**. Its symbol stands beside the question mark on the first view of every page and app. In an app with a setup of its own it opens that setup. In the help it is at the top, with its name.
 - **The Assistant shows what it asks in pictures.** Every part is a short dialog with large cards, like creating a volume: storage, apps, media folders, networks, snapshots, sign-in, email and router. The cards say what is set up already, and at the end you see everything once more before anything changes.
+- **Getting started and the Assistant are one list.** A line in Getting started opens that part of the Assistant, and both agree on what is done.
 - Empty pages no longer show the same buttons twice, and the gear is as tall as the question mark beside it.
 
 ### 🌐 Web & Mail
@@ -80,6 +81,8 @@ What each Ignis release brings, the newest first.
 - IPv6 switched on in System works at once, without a restart.
 - **Networks for machines:** Ignis keeps its way to the internet when the router gives a bridged network another address.
 - A network card has IPv6 again at once after its bridged network is deleted.
+- **New network** is one short dialog for every kind: a picture and a sentence for each, the port, and everything once more before it is created. A VLAN for Ignis itself and several ports as one are in it too.
+- **Router:** devices on different ports of the home network see each other, and a new address range for the home network stays. The DNS is chosen already, others are under More options.
 
 ## 26.12.26
 
