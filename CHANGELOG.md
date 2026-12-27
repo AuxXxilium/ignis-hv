@@ -64,6 +64,7 @@ What each Ignis release brings, the newest first.
 - **New task** asks what should happen first: back something up, start or shut something down, take a snapshot, update Docker apps, check the stored data or run a task of an app. Then you pick when, and the last step shows when it runs next.
 - **SSD cache** and **Encryption** now go step by step. For a cache you see what gets faster and what happens if an SSD fails, and you confirm once more which SSDs are erased. Before a volume is encrypted, Ignis tells you when you need the recovery key and what is lost without it.
 - **Link a host** and **Replicate** now go step by step. You choose which of the two devices shows the code, and if linking fails Ignis says what to do. For copies to another device you pick what, where to and how often.
+- **An app that needs others says so on one page.** You see which apps come along and in which order, and install them all with one button or only the app itself.
 - Fixed: several changes at the same moment could start the detection of unusual traffic more than once.
 - **Restart.** The system in the machine is asked to restart, the power is never cut. If it has not done so after three minutes, the machine keeps running and its card says so.
 - **Shut down** no longer ends a machine the hard way when it is too busy to answer. Only **Power off** does that.
