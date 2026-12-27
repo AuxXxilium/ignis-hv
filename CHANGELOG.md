@@ -41,6 +41,7 @@ What each Ignis release brings, the newest first.
 - **Fewer words on buttons.** Buttons such as New, Edit, Delete, Search, Copy and Stop show only their icon in headers, toolbars and lists, on every page and in every app; point at one to read its name. On an empty page and in dialogs the words stay.
 - **Network disks stay online when a settings file is damaged.** SAN Manager goes back to its last saved copy, your disks and their connections stay as they are, and the bell tells you. In Web Station, a website's folder opens in Files with one press.
 - **Drive & Shares asks what happens to deleted files.** Into a recycle bin, or gone at once: the set-up shows both as pictures.
+- Fixed: a share link without **Download** still offered to save a video, a song or a PDF in the menu of the browser's player. The page now offers no way to save it. What someone can watch can still be recorded, so this is no copy protection.
 - Hiding **Single sign-on** for an account is saved now.
 - **Create volume in clear steps.** Pictures show what each file system and RAID level does, how much space you get, how fast it is and how many drives may fail. A good choice is already made, and before anything is erased you see which drives it is.
 - **Storage shows your volumes with their drives.** Each volume has a card of its own: how much space is free, every drive as a picture with its port, size and temperature, and one line that says how many more drives may fail. A drive that has failed is marked where it sits, and the drives that are still free stand at the end.
