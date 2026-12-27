@@ -108,6 +108,10 @@ What each Ignis release brings, the newest first.
 - **Networks for machines:** Ignis keeps its way to the internet when the router gives a bridged network another address.
 - A network card has IPv6 again at once after its bridged network is deleted.
 - **New network** is one short dialog for every kind: a picture and a sentence for each, the port, and everything once more before it is created. A VLAN for Ignis itself and several ports as one are in it too.
+- **Copies to another device** never fill its storage any more: when the space runs short, the new copy is given up and the earlier ones stay. When a copy fails, the page says why and what to do.
+- **Linked devices:** protecting a machine and adding a DSM box go step by step, with what happens when one of the devices fails. An address without a port is enough to link.
+- **Apps that need others** list everything that is installed or switched on with them.
+- **Backups and containers:** a scheduled backup says so when its folder is on the same drive as the original, and a new container says so when its app would lose its data at the next update.
 - **Router:** devices on different ports of the home network see each other, and a new address range for the home network stays. The DNS is chosen already, others are under More options.
 
 ## 26.12.26
