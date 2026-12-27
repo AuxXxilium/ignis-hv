@@ -88,6 +88,7 @@ What each Ignis release brings, the newest first.
 - **Single sign-on:** a sign-in code sent several times at the same moment is accepted once.
 - **Git Server, Status Monitor, MQTT Broker, Download Station and Passwords** run on new programs too and need about 40 to 70 % less memory.
 - **A lost or damaged list of accounts** takes nothing away from anybody. Before, the AI app could delete conversations and Passwords could lock vaults when the list was empty. Conversations go only when an account is really deleted.
+- **Settings stay when several people or windows are at work at once.** With a page open twice, or two tasks starting in the same minute, UPS, MQTT Broker, SNMP, Backup & Sync and other apps could fall back to their first settings. Looking at a page no longer writes anything. A settings file that cannot be read is kept, and a message says so.
 - **Passwords:** somebody who invites themselves can no longer take over a vault that is there already. Only an administrator links an existing vault.
 - **Status Monitor:** the user name and password in a checked address are not sent on when the server redirects to another one. Addresses with umlauts get the warning about the certificate too, and a server with only outdated encryption is named as such.
 - **MQTT Broker:** a stored switch command no longer runs again at every connect, and switches of apps show their new state at once.
