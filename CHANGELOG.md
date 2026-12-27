@@ -112,6 +112,26 @@ What each Ignis release brings, the newest first.
 
 *2026-12-26*
 
+> [!WARNING]
+> **Encrypted volumes and SSD caches**
+>
+> Encryption
+> - Do not turn off encryption on a volume that sits on a single drive. If the device restarts before this has finished, Ignis can continue on the wrong drive and destroy the data on both. If it is already running, let it finish: do not restart, switch off, or add or remove drives.
+> - Do not start a device with encrypted volumes from the installation medium, not even to update it. The installer does not recognise encrypted data and offers to erase it.
+> - After a reinstall, an encrypted drive can be shown as "free". Do not set it up again. Your data is still there and can be opened with the recovery key.
+> - Keep your recovery key somewhere outside the device.
+>
+> SSD cache
+> - Do not encrypt a volume that has a read-write SSD cache. It may no longer open after a later restart. If this has happened, erase nothing and leave the SSDs in place: they may hold your newest changes.
+> - Do not remove the SSD cache of a ZFS pool while its SSD is missing. Another drive could be erased instead.
+>
+> Updating from the web interface is safe with encrypted volumes. A corrected version is being prepared.
+
+### 🔄 Updated apps, 27 December
+- **Backup & Sync 1.4.4.** Fixed: when several backups started or ended at the same moment, the whole list of backups could be lost. The backups themselves were still there.
+- **Power & UPS 1.1.3, MQTT Broker 2.1.7 and SNMP 5.9.5.4.** Fixed: with the page open twice, the settings could fall back to their first values.
+- You get them under **Extensions**, or by themselves if automatic updates are on.
+
 ### 👤 Accounts
 - **Groups.** **Users > Groups** gives several accounts the same permissions and machines at once. What your present accounts may do does not change.
 - **Accounts from an LDAP server or an Active Directory.** **Users > Directory** takes users and groups from OpenLDAP, FreeIPA, Active Directory or Synology LDAP Server. They sign in to Ignis, its apps, FTP and SFTP with the password they have there, always over an encrypted connection. What they may do is decided in Ignis; a new account may only look at first. Network shares (SMB) take the password after the first sign-in to Ignis, or at once where the server gives out what they need.
@@ -171,6 +191,21 @@ What each Ignis release brings, the newest first.
 ## 26.12.24
 
 *2026-12-25*
+
+> [!WARNING]
+> **Encrypted volumes and SSD caches**
+>
+> Encryption
+> - Do not turn off encryption on a volume that sits on a single drive. If the device restarts before this has finished, Ignis can continue on the wrong drive and destroy the data on both. If it is already running, let it finish: do not restart, switch off, or add or remove drives.
+> - Do not start a device with encrypted volumes from the installation medium, not even to update it. The installer does not recognise encrypted data and offers to erase it.
+> - After a reinstall, an encrypted drive can be shown as "free". Do not set it up again. Your data is still there and can be opened with the recovery key.
+> - Keep your recovery key somewhere outside the device.
+>
+> SSD cache
+> - Do not encrypt a volume that has a read-write SSD cache. It may no longer open after a later restart. If this has happened, erase nothing and leave the SSDs in place: they may hold your newest changes.
+> - Do not remove the SSD cache of a ZFS pool while its SSD is missing. Another drive could be erased instead.
+>
+> Updating from the web interface is safe with encrypted volumes. A corrected version is being prepared.
 
 ### 🖥️ Interface
 - **Three looks for the menu.** **One UI** is the new default, with a color for each group of the menu; **Corner** marks the open page with a line round its corner, and **Simple** is the look so far. Choose it under **Appearance** in the menu under your name; it applies at once and is kept in this browser. The rows have the same size in all three.
