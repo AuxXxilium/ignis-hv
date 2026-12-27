@@ -126,6 +126,7 @@ What each Ignis release brings, the newest first.
 > - Do not turn off encryption on a volume that sits on a single drive. If the device restarts before this has finished, Ignis can continue on the wrong drive and destroy the data on both. If it is already running, let it finish: do not restart, switch off, or add or remove drives.
 > - Do not start a device with encrypted volumes from the installation medium, not even to update it. The installer does not recognise encrypted data and offers to erase it.
 > - After a reinstall, an encrypted drive can be shown as "free". Do not set it up again. Your data is still there and can be opened with the recovery key.
+> - If a volume does not open after a restart and its drive is shown as "free", create nothing on it. Your data is still there.
 > - Keep your recovery key somewhere outside the device.
 >
 > SSD cache
@@ -206,6 +207,7 @@ What each Ignis release brings, the newest first.
 > - Do not turn off encryption on a volume that sits on a single drive. If the device restarts before this has finished, Ignis can continue on the wrong drive and destroy the data on both. If it is already running, let it finish: do not restart, switch off, or add or remove drives.
 > - Do not start a device with encrypted volumes from the installation medium, not even to update it. The installer does not recognise encrypted data and offers to erase it.
 > - After a reinstall, an encrypted drive can be shown as "free". Do not set it up again. Your data is still there and can be opened with the recovery key.
+> - If a volume does not open after a restart and its drive is shown as "free", create nothing on it. Your data is still there.
 > - Keep your recovery key somewhere outside the device.
 >
 > SSD cache
