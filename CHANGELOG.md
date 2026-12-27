@@ -42,7 +42,6 @@ What each Ignis release brings, the newest first.
 - **Dialogs close with the x alone.** Where there is something to save, Save stands at the bottom. Questions keep Cancel and the answer.
 - **Drives under their controller.** The storage check shows which drive hangs on which controller. An SSD cache stands beside the drives of its volume.
 - **Monitor.** The clock statistics show how long the CPU was asleep, and in the history you choose which temperatures the chart shows.
-- **Surveillance: adding a camera from the live view works.** Saving failed there when the Cameras page had not been opened before.
 - **Network disks stay online when a settings file is damaged.** SAN Manager goes back to its last saved copy, your disks and their connections stay as they are, and the bell tells you. In Web Station, a website's folder opens in Files with one press.
 - **Drive & Shares asks what happens to deleted files.** Into a recycle bin, or gone at once: the set-up shows both as pictures.
 - Fixed: a share link without **Download** still offered to save a video, a song or a PDF in the menu of the browser's player. The page now offers no way to save it. What someone can watch can still be recorded, so this is no copy protection.
@@ -207,6 +206,7 @@ What each Ignis release brings, the newest first.
 - Fixed: with several hundred accounts, the pages of **Drive & Shares** and **Live TV** and sharing a chat in **AI** took up to a minute and more.
 - Fixed: in the dark look, the names of the networks under **WiFi > Join a WiFi** were black on dark grey.
 - Fixed: your own messages in **Chat & Calls** and **AI**, and today in the calendar, were hard to read in white on the light accent color.
+- Fixed on 2026-12-27 (**Surveillance** 1.2.11): a camera added from the live view could not be saved. Update the app under Extensions.
 
 ## 26.12.24
 
