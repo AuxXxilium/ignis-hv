@@ -30,6 +30,7 @@ What each Ignis release brings, the newest first.
 - **This appliance** has a **Monitor** button.
 - **Links lead where they say.** A tile, a hint, a notification or a desktop icon opens the page it names, or the first page of an area or app, never the one last used there. **Drivers** in System Health opens the drivers, and a notice about a full volume opens **Storage > Disks**.
 - **Set up Ignis** is now called **Assistant**. Its symbol stands beside the question mark on the first view of every page and app. In an app with a setup of its own it opens that setup. In the help it is at the top, with its name.
+- **The Assistant shows what it asks in pictures.** Every part is a short dialog with large cards, like creating a volume: storage, apps, media folders, networks, snapshots, sign-in, email and router. The cards say what is set up already, and at the end you see everything once more before anything changes.
 - Empty pages no longer show the same buttons twice, and the gear is as tall as the question mark beside it.
 
 ### 🌐 Web & Mail
