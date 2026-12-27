@@ -34,6 +34,7 @@ What each Ignis release brings, the newest first.
 - **Set up Ignis** is now called **Assistant**. Its symbol stands beside the question mark on the first view of every page and app. In an app with a setup of its own it opens that setup. In the help it is at the top, with its name.
 - **The Assistant shows what it asks in pictures.** Every part is a short dialog with large cards, like creating a volume: storage, apps, media folders, networks, snapshots, sign-in, email and router. The cards say what is set up already, and at the end you see everything once more before anything changes.
 - **Getting started and the Assistant are one list.** A line in Getting started opens that part of the Assistant, and both agree on what is done.
+- **The Assistant can do more:** set up a virtual machine, a backup to another disk, remote access, and the time and place of your device.
 - Empty pages no longer show the same buttons twice, and the gear is as tall as the question mark beside it.
 
 ### 🌐 Web & Mail
@@ -51,6 +52,7 @@ What each Ignis release brings, the newest first.
 - The page that confirms new ports for the interface is in your language, its messages too.
 
 ### 💻 Virtual machines
+- **New virtual machine** is one short dialog: pick Windows, Linux or something else, upload the installation disc right there, choose a size and a network, then start it and see its screen. Every single setting is still one button away.
 - **Restart.** The system in the machine is asked to restart, the power is never cut. If it has not done so after three minutes, the machine keeps running and its card says so.
 - **Shut down** no longer ends a machine the hard way when it is too busy to answer. Only **Power off** does that.
 
