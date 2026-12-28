@@ -15,6 +15,8 @@ What each Ignis release brings, the newest first.
 - **Drive & Shares:** the inner files of Ignis Sync, such as .stfolder, no longer show in a synced folder. **How to connect** names only addresses your computers reach, the main one first.
 - **Monitor: the processor as a picture.** Every core is a field that fills with its load, split where a core has two threads. The numbers show when you point at a core. A device with several processors shows each on its own, with its clusters of cores and how busy each cluster is.
 - **Monitor:** a graphics card that is fully busy shows orange instead of red. Only heat turns a card red.
+- **Monitor:** three or more graphics cards stand together, all in the same size.
+- **Monitor:** a RAID shows what is really read and written. On a mirror, writing was counted once for each copy, so it showed twice as much.
 - **Benchmark:** a graphics card that is too old for the NVIDIA drivers, such as a GeForce GTX 570, is named as too old. Before, the result asked for GPU Support Runtime, which does not help with such a card.
 
 ## 26.12.28
