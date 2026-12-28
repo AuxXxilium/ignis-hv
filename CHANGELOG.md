@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.28
+
+*2026-12-28*
 
 ### 🖥️ Interface
 - **Coloured corners in the apps.** A card or a row shows at its corner how the thing stands again: green while it runs or protects, grey while it is off, blue while it works, amber or red when it needs you. On the Overview, Storage and Network show it too, and a word stands there only when something is wrong.
