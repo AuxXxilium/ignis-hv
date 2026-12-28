@@ -4,6 +4,7 @@ What each Ignis release brings, the newest first.
 
 ## Next
 
+- **Virtual machines in pictures.** Every machine is a tile with its screen, its load, its address and the space it takes on its volume. The colour tells the system: blue for Windows, violet to pink for Linux, green for others. Below, you see which processor threads and how much memory each machine has, also where two share a thread, and how each one reaches your network. From seven machines on, those that are off become short lines. A click on a machine shows everything about it.
 - **Benchmark:** a graphics card that is too old for the NVIDIA drivers, such as a GeForce GTX 570, is named as too old. Before, the result asked for GPU Support Runtime, which does not help with such a card.
 
 ## 26.12.28
