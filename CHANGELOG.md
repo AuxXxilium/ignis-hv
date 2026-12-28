@@ -2,6 +2,15 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+**Interface**
+
+- The tabs of a page and of an app stand under its title again, not above it.
+- Overview: the Network card shows whether the firewall and AdGuard Home protect your network, how much the firewall turned away and how many requests AdGuard Home blocked. A click opens the page.
+- Overview: with a picture of your own machine, its parts now stand beside it in boxes with their names, each half the width.
+- AdGuard Home: the "..." button of the statistics is drawn in one piece again.
+
 ## 26.12.28.1
 
 *2026-12-28*
