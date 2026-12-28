@@ -113,6 +113,8 @@ What each Ignis release brings, the newest first.
 - **Passwords:** somebody who invites themselves can no longer take over a vault that is there already. Only an administrator links an existing vault.
 - **Status Monitor:** the user name and password in a checked address are not sent on when the server redirects to another one. Addresses with umlauts get the warning about the certificate too, and a server with only outdated encryption is named as such.
 - **MQTT Broker:** a stored switch command no longer runs again at every connect, and switches of apps show their new state at once.
+- **While a volume is encrypted or decrypted, Ignis stays on.** Restart, shutdown, updates, moving network adapters and the power button are locked until it is finished, and a shutdown time is skipped. The Overview, Storage and the shutdown dialog show the percentage and the time left. A UPS with an empty battery still shuts Ignis down properly, and the work goes on afterwards.
+- Fixed: after a power cut, signing in could fail for every account.
 
 ### 🔌 Network
 - **Dynamic DNS with IPv6.** The name can lead to the IPv6 address, beside the IPv4 address or alone. That helps on lines whose provider shares one IPv4 address between customers. Automatic picks what can be reached from outside, and the page says so when a DNS provider takes only IPv4, as ArcDNS does.
