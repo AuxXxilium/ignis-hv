@@ -18,6 +18,7 @@ What each Ignis release brings, the newest first.
 - **Monitor:** three or more graphics cards stand together, all in the same size.
 - **Monitor:** a RAID shows what is really read and written. On a mirror, writing was counted once for each copy, so it showed twice as much.
 - **Monitor:** memory, temperatures and fans use the whole height of their card.
+- **Overview:** the line beside the latest messages reaches from dot to dot.
 - **Storage:** a RAID 10 says that one drive may fail in each of its pairs. Before, it said "One drive may fail", however many drives it had.
 - **Containers: Clean up** removes the images no container uses, as its question says. Before, it removed nothing. Volumes are not touched by it.
 - **Virtual machines and Linux systems:** when something fails, the reason stays on the page until you close it. An export opens in a folder it may use, and a snapshot shows the right time.
