@@ -11,6 +11,13 @@ What each Ignis release brings, the newest first.
 - Overview: with a picture of your own machine, its parts now stand beside it in boxes with their names, each half the width.
 - AdGuard Home: the "..." button of the statistics is drawn in one piece again.
 
+**Web Station**
+
+- **Who may open a website.** For each website you choose: everybody, only your own network, only certain addresses and networks, or everybody except these. IPv4 and IPv6 both work. If a rule would shut you out yourself, the page says so before it saves.
+- **Paths open to everybody.** With such a rule you can leave single pages or whole folders open, for example the start page and the pictures. The list of websites shows at a glance how many networks and open paths a website has, and the firewall shows the sum.
+- The choice goes along with test copies and backups. Certificates are still renewed. Behind Cloudflare or another proxy, Ignis sees the address of the proxy, not that of the visitor.
+- **Memory per upload:** in the settings, under **General**, **Web server**, **For experts**, you set how much of an upload stays in memory before a temporary file is used. A larger value stops the log line about it.
+
 ## 26.12.28.1
 
 *2026-12-28*
