@@ -17,6 +17,11 @@ What each Ignis release brings, the newest first.
 - **Monitor:** a graphics card that is fully busy shows orange instead of red. Only heat turns a card red.
 - **Monitor:** three or more graphics cards stand together, all in the same size.
 - **Monitor:** a RAID shows what is really read and written. On a mirror, writing was counted once for each copy, so it showed twice as much.
+- **Monitor:** memory, temperatures and fans use the whole height of their card.
+- **Containers: Clean up** removes the images no container uses, as its question says. Before, it removed nothing. Volumes are not touched by it.
+- **Virtual machines and Linux systems:** when something fails, the reason stays on the page until you close it. An export opens in a folder it may use, and a snapshot shows the right time.
+- **Networks:** the network card of a VLAN for machines gets no address of its own any more, and machines in a private network keep their address after a restart.
+- **Accounts with limited rights:** the list of running and past jobs names only the Linux systems the account may see.
 - **Benchmark:** a graphics card that is too old for the NVIDIA drivers, such as a GeForce GTX 570, is named as too old. Before, the result asked for GPU Support Runtime, which does not help with such a card.
 
 ## 26.12.28
