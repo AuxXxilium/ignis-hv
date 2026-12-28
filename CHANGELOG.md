@@ -13,6 +13,7 @@ What each Ignis release brings, the newest first.
 - **Menus in apps:** a long press on a phone opens the menu of what you touched, and it stays open when you lift your finger.
 - **Networks lists only real adapters.** While an LXC container ran, its inner connection stood there as an adapter with an address starting with 169.254, and so did the VPN. Both are gone from the list, and Ignis no longer gives a container's connection such an address.
 - **Drive & Shares:** the inner files of Ignis Sync, such as .stfolder, no longer show in a synced folder. **How to connect** names only addresses your computers reach, the main one first.
+- **Monitor: the processor as a picture.** Every core is a field that fills with its load, split where a core has two threads. The numbers show when you point at a core. A device with several processors shows each on its own, with its clusters of cores and how busy each cluster is.
 - **Monitor:** a graphics card that is fully busy shows orange instead of red. Only heat turns a card red.
 - **Benchmark:** a graphics card that is too old for the NVIDIA drivers, such as a GeForce GTX 570, is named as too old. Before, the result asked for GPU Support Runtime, which does not help with such a card.
 
