@@ -11,6 +11,9 @@ What each Ignis release brings, the newest first.
 - **Machines behind Ignis find names on the internet again.** On an Ignis without IPv6, a machine whose network goes through Ignis (NAT) could not look up any name. A new DSM machine could not download its boot file because of this.
 - **Overview:** a device with several processors says so above its board, for example "2 × EPYC". With many graphics cards, adapters or drives of the same kind, the picture names them together instead of leaving some out.
 - **Menus in apps:** a long press on a phone opens the menu of what you touched, and it stays open when you lift your finger.
+- **Networks lists only real adapters.** While an LXC container ran, its inner connection stood there as an adapter with an address starting with 169.254, and so did the VPN. Both are gone from the list, and Ignis no longer gives a container's connection such an address.
+- **Drive & Shares:** the inner files of Ignis Sync, such as .stfolder, no longer show in a synced folder. **How to connect** names only addresses your computers reach, the main one first.
+- **Monitor:** a graphics card that is fully busy shows orange instead of red. Only heat turns a card red.
 - **Benchmark:** a graphics card that is too old for the NVIDIA drivers, such as a GeForce GTX 570, is named as too old. Before, the result asked for GPU Support Runtime, which does not help with such a card.
 
 ## 26.12.28
