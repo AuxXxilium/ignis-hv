@@ -2,6 +2,10 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+- **Benchmark:** a graphics card that is too old for the NVIDIA drivers, such as a GeForce GTX 570, is named as too old. Before, the result asked for GPU Support Runtime, which does not help with such a card.
+
 ## 26.12.28
 
 *2026-12-28*
