@@ -5,6 +5,8 @@ What each Ignis release brings, the newest first.
 ## Next
 
 - **Virtual machines in pictures.** Every machine is a tile with its screen, its load, its address and the space it takes on its volume. The colour tells the system: blue for Windows, violet to pink for Linux, green for others. Below, you see which processor threads and how much memory each machine has, also where two share a thread, and how each one reaches your network. From seven machines on, those that are off become short lines. A click on a machine shows everything about it.
+- **Containers in pictures.** Your apps stand there with their state and **Open**, your Linux systems below them, and one sentence says how many are running and what needs a look. You see which app uses how much memory and processor, what Docker keeps on your storage and what can be cleaned up, and how each app is reached in your network. Every container has a page of its own with its figures, addresses and tools. With many apps, those that are off become a short list.
+- **Containers: a newer version that is already here.** If a newer image of an app is already downloaded while the container still runs the old one, the page says so. It does not look on the internet for new versions.
 - **Benchmark:** a graphics card that is too old for the NVIDIA drivers, such as a GeForce GTX 570, is named as too old. Before, the result asked for GPU Support Runtime, which does not help with such a card.
 
 ## 26.12.28
