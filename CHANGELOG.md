@@ -19,6 +19,8 @@ What each Ignis release brings, the newest first.
 - **Monitor:** a RAID shows what is really read and written. On a mirror, writing was counted once for each copy, so it showed twice as much.
 - **Monitor:** memory, temperatures and fans use the whole height of their card.
 - **Overview:** the line beside the latest messages reaches from dot to dot.
+- **Pages stay current.** What a page shows is read again every ten seconds while it is open, the drives every fifteen. Before, some pages took up to a minute.
+- Scrollbars are thin and without arrow buttons in Chrome and Edge.
 - **Storage:** a RAID 10 says that one drive may fail in each of its pairs. Before, it said "One drive may fail", however many drives it had.
 - **Containers: Clean up** removes the images no container uses, as its question says. Before, it removed nothing. Volumes are not touched by it.
 - **Virtual machines and Linux systems:** when something fails, the reason stays on the page until you close it. An export opens in a folder it may use, and a snapshot shows the right time.
