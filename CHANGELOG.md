@@ -15,7 +15,7 @@ What each Ignis release brings, the newest first.
 - **The Network card shows your network as a map:** internet, router, the ports in use and Ignis. Ports that work together are one point.
 - The picture of your machine and its values appear much faster, above all on boards with many devices.
 - The temperature is the same everywhere: the one of the processor, unless a drive or a graphics card is too hot.
-- A book and a pencil show what is read and written. **Details** only shows when there is something to say.
+- Arrows from and to the drives show what is read and written. The fans have names like "Front 1" and a bar each, also where only their revolutions are known. **Details** only shows when there is something to say.
 - There is less empty space at the top and at the end of a page.
 - The menu on the left ends after its last entry.
 - Monitor: the sentence at the top speaks of the readings only.
