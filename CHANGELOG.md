@@ -17,6 +17,16 @@ What each Ignis release brings, the newest first.
 **Machines**
 
 - On AMD Ryzen and EPYC up to Zen 4, giving back memory is a little faster, for example when a large machine stops.
+- **Windows machines on AMD processors run more reliably.** On Ryzen and EPYC, a Windows machine could crash with a blue screen in rare cases, sometimes only after days. One known cause of this is gone.
+- On AMD Ryzen and EPYC, machines get their memory faster, for example when a large one starts.
+
+**Network**
+
+- Intel network ports on boards with Core Ultra no longer lose packets because of a power saving state. It is switched off there, which costs very little power.
+
+**Monitor**
+
+- EPYC 9005 processors show the temperature of each group of cores.
 
 ## 26.12.28.2
 
