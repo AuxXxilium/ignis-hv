@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.29
+
+*2026-12-29*
 
 **Your data**
 
