@@ -2,6 +2,33 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+**Security**
+
+- **A deleted or disabled account is out at once.** Until now somebody who was signed in while their account was deleted could have the rights of an administrator for about a second. An account disabled between password and code could still sign in.
+- **A new account with an old name inherits nothing.** Apps that signed in with the deleted account are refused.
+- Open file shares of a disabled or deleted account are closed.
+- The Ignis app may ask you to sign in once more after this update.
+
+**Loading times**
+
+- **Every app answers sooner.** The check in front of each app takes a tenth of the time (196 → 20 ms). Network, Git, Web Station, AdGuard Home, VPN, Downloads, Video, Documents, SAN Manager and SNMP show their content up to half a second sooner.
+- The process list in the Monitor appears sooner and uses less of the processor.
+
+**Look**
+
+- Buttons such as Details, Check now and Statistics are symbols, with their name when you point at them.
+- The most important readings of a page stand as tiles with a small picture. The rings at the top are smaller.
+- The cards for drives, volumes and network ports show with one coloured corner how all of them are. Only the one with a fault is marked inside.
+- Monitor: arrows show what is read and written, received and sent.
+- Overview: a volume with many drives shows four of them and the number of the rest.
+
+**Smaller fixes**
+
+- A few transfer errors at a network port since the start are ordinary and no longer cause a warning.
+- The list of installed apps is kept when the settings could not be read for a moment.
+
 ## 26.12.29
 
 *2026-12-29*
