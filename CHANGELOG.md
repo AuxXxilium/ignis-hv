@@ -20,6 +20,10 @@ What each Ignis release brings, the newest first.
 - **Windows machines on AMD processors run more reliably.** On Ryzen and EPYC, a Windows machine could crash with a blue screen in rare cases, sometimes only after days. One known cause of this is gone.
 - **Large memory pages are ready up to 53 % faster on AMD Ryzen and EPYC** (15.7 → 24 GiB/s). Machines with large memory pages start sooner, above all big ones.
 
+**Storage**
+
+- Small writes on RAID6 are up to 15 % faster.
+
 **Network**
 
 - Intel network ports on boards with Core Ultra no longer lose packets because of a power saving state. It is switched off there, which costs very little power.
