@@ -32,6 +32,12 @@ What each Ignis release brings, the newest first.
 **Monitor**
 
 - EPYC 9005 processors show the temperature of each group of cores.
+- **A gear on every card leads to its settings.** From the temperatures you get straight to the warnings, from the fans to their control, and from the processor, memory, network and storage to theirs.
+
+**Settings**
+
+- Performance: how many threads run is now set in the card **Frequency & cores**, right above the cores. The update interval of schedutil stands beside the governor.
+- Fans: **Hand back to the board** only shows while Ignis controls the fans.
 
 **Smaller fixes**
 
