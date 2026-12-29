@@ -12,11 +12,18 @@ What each Ignis release brings, the newest first.
 - A volume with a problem says which drive it is, with its model and its place. Drives keep their order.
 - The network adapters show their addresses, and controllers have short names.
 - **Check now** stands in the head of the Network card. When the internet was last checked shows when you point at it.
+- **The Network card shows your network as a map:** internet, router, the ports in use and Ignis. Ports that work together are one point.
+- The picture of your machine and its values appear much faster, above all on boards with many devices.
+- The temperature is the same everywhere: the one of the processor, unless a drive or a graphics card is too hot.
+- A book and a pencil show what is read and written. **Details** only shows when there is something to say.
+- There is less empty space at the top and at the end of a page.
 - The menu on the left ends after its last entry.
 - Monitor: the sentence at the top speaks of the readings only.
 
 **Machines**
 
+- The resources show which machine takes how much of your drives, as a bar like the memory.
+- The assistant for a new machine shows the signs of Windows, Windows Server and Linux.
 - On AMD Ryzen and EPYC up to Zen 4, giving back memory is a little faster, for example when a large machine stops.
 - **Windows machines on AMD processors run more reliably.** On Ryzen and EPYC, a Windows machine could crash with a blue screen in rare cases, sometimes only after days. One known cause of this is gone.
 - **Large memory pages are ready up to 53 % faster on AMD Ryzen and EPYC** (15.7 → 24 GiB/s). Machines with large memory pages start sooner, above all big ones.
@@ -27,6 +34,9 @@ What each Ignis release brings, the newest first.
 
 **Network**
 
+- **The Networks page is clearer.** Every port and every network has one card: where it leads, its speed, its address and what uses it. Ports without a cable are short lines below.
+- **One plus for everything new:** home network, private network, isolated, Docker, VLAN and several ports as one, each with a small picture.
+- An entry named "bonding_masters" no longer shows among the adapters.
 - Intel network ports on boards with Core Ultra no longer lose packets because of a power saving state. It is switched off there, which costs very little power.
 
 **Monitor**
