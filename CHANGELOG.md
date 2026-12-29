@@ -11,6 +11,7 @@ What each Ignis release brings, the newest first.
 - The corner of the Network card says the same. The tiles for the firewall and AdGuard Home say "active" or "inactive", with their figures when you point at them, and a DHCP server that has stopped, for example, has a tile there too.
 - A volume with a problem says which drive it is, with its model and its place. Drives keep their order.
 - The network adapters show their addresses, and controllers have short names.
+- **Check now** stands in the head of the Network card. When the internet was last checked shows when you point at it.
 - The menu on the left ends after its last entry.
 - Monitor: the sentence at the top speaks of the readings only.
 
