@@ -4,6 +4,10 @@ What each Ignis release brings, the newest first.
 
 ## Next
 
+**Your data**
+
+- **A failed drive no longer makes its RAID look closed.** In 26.12.28 to 26.12.28.2 the Assistant then offered "Open with the key" for a volume that was running. That brought it up a second time, and new files could be lost. Ignis now refuses this everywhere. A volume that is on the list twice from it is told, only the right one is used, and the second entry can be removed without touching your files.
+
 **Loading times**
 
 - **Files, Backup, Power & UPS and Storage open much faster.** Storage shows its content up to 80 % sooner, the others about 40 to 60 %. When you come back to Backup, Power & UPS or Storage, the content is there at once.
@@ -64,6 +68,8 @@ What each Ignis release brings, the newest first.
 
 ## 26.12.28.2
 
+> **Important:** if a drive in a RAID5, RAID6 or RAID10 has failed or is being replaced, do not use "Open with the key" on the card "RAID array" in Assistant > Storage: new files can be lost. If you see a second volume with "-2" at the end of its name, stop writing to the volume, do not restart, and contact us. Fixed in 26.12.29.
+
 *2026-12-28*
 
 **Interface**
@@ -81,6 +87,8 @@ What each Ignis release brings, the newest first.
 - **Memory per upload:** in the settings, under **General**, **Web server**, **For experts**, you set how much of an upload stays in memory before a temporary file is used. A larger value stops the log line about it.
 
 ## 26.12.28.1
+
+> **Important:** if a drive in a RAID5, RAID6 or RAID10 has failed or is being replaced, do not use "Open with the key" on the card "RAID array" in Assistant > Storage: new files can be lost. If you see a second volume with "-2" at the end of its name, stop writing to the volume, do not restart, and contact us. Fixed in 26.12.29.
 
 *2026-12-28*
 
@@ -109,6 +117,8 @@ What each Ignis release brings, the newest first.
 - **Benchmark:** a graphics card that is too old for the NVIDIA drivers, such as a GeForce GTX 570, is named as too old. Before, the result asked for GPU Support Runtime, which does not help with such a card.
 
 ## 26.12.28
+
+> **Important:** if a drive in a RAID5, RAID6 or RAID10 has failed or is being replaced, do not use "Open with the key" on the card "RAID array" in Assistant > Storage: new files can be lost. If you see a second volume with "-2" at the end of its name, stop writing to the volume, do not restart, and contact us. Fixed in 26.12.29.
 
 *2026-12-28*
 
