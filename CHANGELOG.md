@@ -4,6 +4,10 @@ What each Ignis release brings, the newest first.
 
 ## Next
 
+**Loading times**
+
+- **Files, Backup, Power & UPS and Storage open much faster.** Storage shows its content up to 80 % sooner, the others about 40 to 60 %. When you come back to Backup, Power & UPS or Storage, the content is there at once.
+
 **Overview**
 
 - **How busy it is, beside the picture of your machine.** Processor, memory, temperature, fans, network and drives each have a tile with the figure of right now and a curve of the last hour. Several fans have a row each, with their percentage or their revolutions. Without a recorded history, the curve shows the last minutes.
