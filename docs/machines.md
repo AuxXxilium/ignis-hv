@@ -2,7 +2,7 @@
 
 A virtual machine is a whole computer inside Ignis: its own processor cores, memory, disks, network card and screen. Windows, Windows Server, Linux and many other systems run in one. Everything about machines is on the **Virtual Machines** page.
 
-<img alt="The Virtual Machines page: the list of machines beside the page, and six machines, four of them running" src="../assets/guide/machines.png" width="100%">
+<img alt="The VMs page: the list of machines beside the page, and six machines as tiles, four of them running" src="../assets/guide/machines.png" width="100%">
 
 Each machine is a card: its name and description, its state, what it has (cores and memory, firmware, network, disks, passthrough) and, when a guest agent runs inside it, its own name and addresses. A coloured edge shows the state: green while it runs.
 
@@ -14,7 +14,7 @@ Each machine is a card: its name and description, its state, what it has (cores 
 4. Give it a name, and pick the installer ISO on **Storage & Boot**. The editor makes the system disk with the machine, so a new machine needs only the ISO
 5. **Save**, then **Start** it and open its screen with **Display**
 
-<img alt="A new machine: the Guest OS picked first, with cores, memory and firmware filled in for it" src="../assets/guide/vm-new.png" width="100%">
+<img alt="A new machine: what will run on it, as picture cards" src="../assets/guide/vm-new.png" width="100%">
 
 Nothing has to be right the first time. Change anything the guest system filled in, and every setting can be changed later, while the machine is stopped. A new machine never overwrites the disk of an existing one with the same name.
 
@@ -22,7 +22,7 @@ Every machine keeps its files in a folder of its own, named after it: its disks,
 
 ## The machine editor
 
-<img alt="The machine editor on its General tab, for a Windows 11 machine with TPM 2.0 and Secure Boot" src="../assets/guide/vm-editor-general.png" width="100%">
+<img alt="The machine editor on its General tab, for a Windows Server machine with TPM 2.0" src="../assets/guide/vm-editor-general.png" width="100%">
 
 The editor has these tabs:
 

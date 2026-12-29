@@ -2,7 +2,7 @@
 
 SAN Manager offers storage to other computers over iSCSI. A Windows PC, a Linux server or a VMware or Proxmox host connects to it and sees a disk that behaves like a local one, which it formats with its own file system.
 
-<img alt="SAN Manager on its Overview tab: four targets, five LUNs, two connected initiators, the address to connect to and the sessions" src="../../assets/screenshots/apps/san.png" width="100%">
+<img alt="SAN Manager on its Overview tab: two connected computers, two targets and two LUNs, and the address to connect to" src="../../assets/screenshots/apps/san.png" width="100%">
 
 ## Installing
 

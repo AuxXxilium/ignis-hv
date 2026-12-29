@@ -2,7 +2,7 @@
 
 Download Station downloads web links, torrents and magnet links straight onto your Ignis, into a folder you choose. The downloads run on Ignis, so they carry on with your browser closed and your PC off, and pick up where they stopped after a restart or an update.
 
-<img alt="Download Station: a queue of eight downloads with progress bars, their state, speed and time left, and Pause all, Resume all and Clear finished above" src="../../assets/screenshots/apps/downloads.png" width="100%">
+<img alt="Download Station: downloads with progress bars, their state, speed and time left, and Pause all and Clear finished above" src="../../assets/screenshots/apps/downloads.png" width="100%">
 
 ## Installing
 

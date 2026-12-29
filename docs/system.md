@@ -8,7 +8,7 @@ The settings of Ignis itself, and the pages that show what the host is doing: **
 
 ### Name & access
 
-<img alt="System › Name &amp; access: the hostname, the web interface ports, uploads, shortlinks, Dynamic DNS and the certificate" src="../assets/guide/system-host.png" width="100%">
+<img alt="Settings › General: the hostname, uploads and shortlinks" src="../assets/guide/system-host.png" width="100%">
 
 What this appliance is called, and where its interface answers:
 
@@ -50,14 +50,16 @@ The processor and the fans, as two views.
 **CPU**: how the processor chooses its clock speed.
 
 * **Governor**: the rule for the clock. `schedutil` is what Ignis asks for and suits a hypervisor; `performance` always runs at the highest clock; `powersave` at the lowest (except on Intel's own driver, where it is a sensible full-range choice)
+* **Update interval**: how often `schedutil` may change the clock. It stands beside the governor while `schedutil` is chosen
 * **Scaling driver**: the processor's own driver (the default) or the generic one, from the next restart
 * **Energy performance preference**, **Turbo** and **Frequency limits** (in GHz)
+* **Threads** and **Order**: how many processor threads run, and which ones come on first
 * **Cores**: a tile per processor thread, marked **P** or **E** on processors with performance and efficiency cores. **Park** takes one out of use
 * **Reset to default** puts everything back as after installing
 
 The clock speeds as they are now, and how long the cores ran at each, are on the **Monitor**.
 
-**Fans**: for the fans the mainboard lets Ignis drive: **Automatic** leaves them to the board, **Fixed speed** runs a fan at one speed, and **Temperature curve** follows the hottest sensor or one you pick. **Measure** finds where a fan stalls. Ignis never stops a fan, and gives every fan back to the board when the temperature passes its limit or a sensor stops reporting.
+**Fans**: for the fans the mainboard lets Ignis drive: **Automatic** leaves them to the board, **Fixed speed** runs a fan at one speed, and **Temperature curve** follows the hottest sensor or one you pick. **Measure** finds where a fan stalls. **Hand back to the board**, there while Ignis drives the fans, returns to **Automatic**. Ignis never stops a fan, and gives every fan back to the board when the temperature passes its limit or a sensor stops reporting.
 
 ### Email & notifications
 
@@ -104,7 +106,7 @@ Everything that makes this appliance what it is, its settings, in one file:
 
 ### Update
 
-<img alt="System › Update: the version running, the previous version kept, and a new release to download and stage" src="../assets/guide/system-update.png" width="100%">
+<img alt="Settings › Updates: everything is up to date" src="../assets/guide/system-update.png" width="100%">
 
 * **Published updates** says whether a newer Ignis is out. **Download and stage** fetches it with a progress bar, checks it and unpacks it beside the running system. Your machines keep running, and you can still **Discard** it
 * **Apply and reboot** restarts Ignis into the new version. It becomes the default only if it comes all the way up; if it does not, the next restart brings back the old one
@@ -121,7 +123,7 @@ Your settings, passwords, SSH keys and the host name are carried over. Machines,
 
 ## Monitor
 
-<img alt="Monitor: CPU, memory, disk activity, every processor thread, the graphics cards and memory" src="../assets/guide/monitor.png" width="100%">
+<img alt="Monitor: whether all readings are normal, every processor thread, memory, the graphics cards and the network" src="../assets/guide/monitor.png" width="100%">
 
 **Monitor** (first in the **Host** group) shows what the host is doing right now, read every five seconds while the page is on screen. Everyone signed in can open it.
 
@@ -131,6 +133,8 @@ Your settings, passwords, SSH keys and the host name are carried over. Machines,
 * **Network**: each network card with its current rates
 * **GPU**: each graphics card with load, memory and temperature, as far as its driver tells. A card passed through to a machine is marked as belonging to it
 * **Temperatures** and fans, where the mainboard reports them
+
+The gear on a card leads to the page where what it shows is set.
 
 **Auto-refresh** in the header switches the live readings off and on. The Monitor page has three more tabs:
 

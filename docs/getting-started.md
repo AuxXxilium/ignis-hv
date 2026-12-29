@@ -111,9 +111,18 @@ Go through them one after another or start just one. Most apps have a wizard of 
 
 ## A tour of the interface
 
-<img alt="The Overview: the hardware, the network cards, the drives and what runs" src="../assets/guide/overview.png" width="100%">
+<img alt="The Overview: whether everything runs, a picture of the machine with its parts, how busy it is, the network and the storage" src="../assets/guide/overview.png" width="100%">
 
-The **Overview** is the box at a glance: its key numbers at the top, then **This appliance** with the Ignis version and whether an update is out, a picture of the board, tiles for the processor, board, BIOS, memory, kernel, graphics card and UPS, and every network card (with its driver) and drive (with its type and size). Below are **What's running**, **System Health** and **Recent**, and the apps on this appliance. A line under **Recent** can be marked read with the check beside it, or all at once with **Mark all as read**; it then leaves the card in every browser you sign in from, while the bell keeps it.
+The **Overview** is the box at a glance:
+
+* **The sentence at the top** says whether everything runs. If not, it names what is wrong and what that means, with a button to the right page. It knows about your protection too: a firewall or an AdGuard Home that is switched off, paused or not running. **Details**, there when something needs a look, opens the areas of **System Health**
+* **This appliance** is a picture of your machine with its processor, memory, graphics card, network cards and drives. You can use a picture of your own. **All details** shows the rest: the Ignis version and whether an update is out, the board, the kernel, how long it has been running and a UPS
+* **How busy it is**: the processor, memory, temperature, fans, network and drives, each with the figure of right now and a curve of the last hour
+* **Network**: a map from the internet over your router and the ports in use to Ignis, and whether the firewall and AdGuard Home are active
+* **Storage**: your volumes with their free space and their drives. A volume with a problem says which drive it is
+* **What's running** and your apps
+
+What happened lately is in the **bell** at the top.
 
 ### The sidebar
 

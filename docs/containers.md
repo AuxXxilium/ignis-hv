@@ -15,7 +15,7 @@ Docker is an app. Install **Docker** on the **Extensions** page (in the **Apps**
 
 Disabling Docker stops it and leaves everything in place: images, containers, volumes and compose projects are all back when you enable it again.
 
-<img alt="The Containers page: the list of containers beside the page, and eight containers, four of them in the immich compose project" src="../assets/guide/containers.png" width="100%">
+<img alt="The Containers page: the list of containers beside the page, the apps with their state, Linux systems and what they use" src="../assets/guide/containers.png" width="100%">
 
 The list beside the page (its second column) has these entries:
 

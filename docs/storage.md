@@ -8,7 +8,7 @@ The installer set up one **data volume**, called **Appliance data** in the inter
 
 ## The Storage tab
 
-<img alt="The Storage tab: the volumes at the top, and the disk images with a folder per machine" src="../assets/guide/storage.png" width="100%">
+<img alt="Files: the disk images with a folder per machine, the shares and the volumes on the left" src="../assets/guide/storage.png" width="100%">
 
 The cards at the top lead to **Appliance data**, its **Disk images** and **ISOs**, and each storage volume, with how full each is. Below them is a file browser for disk images, ISOs and machine files. Folders are named for what they hold; rest the pointer on a name to see its full path, and **Copy path** copies it.
 
@@ -34,7 +34,7 @@ A right-click on a file, a folder or the list offers the same.
 
 ## The Disks tab
 
-<img alt="Storage › Disks: the volumes with their layout and settings, and the drives in the box" src="../assets/guide/storage-disks.png" width="100%">
+<img alt="Storage › Drives: the volumes with their free space and their drives, and a free drive" src="../assets/guide/storage-disks.png" width="100%">
 
 **Disks** lists your storage volumes and every drive in the box.
 
@@ -153,7 +153,7 @@ Shared folders for your computers (SMB like a NAS, SFTP, FTPS) and Drive in the 
 
 ## Storage Health
 
-<img alt="Storage Health: the data check, a healthy RAID 1 array and its filesystems" src="../assets/guide/storage-health.png" width="100%">
+<img alt="Storage › Check: the data check, a healthy RAID 1 array and its filesystems" src="../assets/guide/storage-health.png" width="100%">
 
 **Health** shows what a disk's own verdict alone does not: the errors the filesystems, arrays and pools have recorded, storage errors in the system log, each disk's error log and self-tests. Opening the page never wakes a disk that has spun down. Everyone signed in can read it; starting a test needs the storage permission.
 

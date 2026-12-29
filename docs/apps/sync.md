@@ -2,7 +2,7 @@
 
 Ignis Sync keeps folders the same on your Ignis, your phones and your computers. It uses Syncthing: your devices connect to Ignis directly, end-to-end encrypted, with no account and no cloud service in between. A change on one side reaches the others.
 
-<img alt="Ignis Sync: five synced folders with their state, and a device asking to connect at the top" src="../../assets/screenshots/apps/sync.png" width="100%">
+<img alt="Ignis Sync: four synced folders and how they reach your devices" src="../../assets/screenshots/apps/sync.png" width="100%">
 
 ## Installing
 

@@ -2,7 +2,7 @@
 
 Antivirus scans your shares, and if you like the system itself, for viruses, trojans and other malware with ClamAV, the open-source scanner. It scans when you start a scan, on a schedule, and, if you want, every new file as it arrives. Infected files go into a quarantine, and the virus definitions update themselves.
 
-<img alt="Antivirus on its Overview tab: the virus definitions, a clean last scan, two files in quarantine and the scanner loaded and watching new files" src="../../assets/screenshots/apps/antivirus.png" width="100%">
+<img alt="Antivirus on its Overview tab: a clean last scan, the places to scan and the virus definitions" src="../../assets/screenshots/apps/antivirus.png" width="100%">
 
 ## Installing
 

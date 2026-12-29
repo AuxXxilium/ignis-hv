@@ -12,7 +12,7 @@ Install it once, then manage everything from your browser.
 
 <br><br>
 
-<img alt="Ignis: the Virtual Machines page" src="assets/screenshots/machines.png" width="100%">
+<img alt="Ignis: the virtual machines as tiles with their screen, load and address" src="assets/screenshots/machines.png" width="100%">
 
 </div>
 
@@ -108,7 +108,7 @@ Edits Word, Excel and PowerPoint files (and OpenDocument) right in Drive's previ
 
 **Use it for:** working on documents and spreadsheets together without Microsoft 365 or Google Docs; a quick change to a file on your NAS from any browser.
 
-<img alt="Office Editor: ready to edit, with two documents open" src="assets/screenshots/apps/office.png" width="100%">
+<img alt="Office Editor: ready when you open a document" src="assets/screenshots/apps/office.png" width="100%">
 
 #### 🛡️ Antivirus
 
@@ -116,7 +116,7 @@ Scans your shares for viruses with ClamAV: by hand, on a schedule, and new files
 
 **Use it for:** checking what Windows PCs, downloads and guests put on your shares; a scheduled scan of everything at night.
 
-<img alt="Antivirus: definitions, a clean last scan, the quarantine and the scanner watching new files" src="assets/screenshots/apps/antivirus.png" width="100%">
+<img alt="Antivirus: a clean last scan, the places to scan and the virus definitions" src="assets/screenshots/apps/antivirus.png" width="100%">
 
 #### 🗂️ Documents
 
@@ -132,7 +132,7 @@ One page for backups and cloud sync. **Backup** makes encrypted, versioned backu
 
 **Use it for:** the 3-2-1 rule (a USB disk, a second Ignis at a friend's, the cloud); backing up the family's laptops every day; restoring a dead PC's whole disk; keeping a copy of your Google Drive or OneDrive at home; backing up the VMs of an ESXi or Hyper-V host.
 
-<img alt="Backup &amp; Sync: five backup tasks and the cloud sync tasks below them" src="assets/screenshots/apps/backup.png" width="100%">
+<img alt="Backup &amp; Sync: backups with their last run, and the machines below them" src="assets/screenshots/apps/backup.png" width="100%">
 
 #### 🔄 Ignis Sync
 
@@ -140,7 +140,7 @@ Keeps folders the same on your phones and computers, peer to peer and end-to-end
 
 **Use it for:** a folder that is always the same on your laptop, desktop and phone; your phone's photos landing on your NAS by themselves; syncing without any cloud service in between.
 
-<img alt="Ignis Sync: synced folders and a device asking to connect" src="assets/screenshots/apps/sync.png" width="100%">
+<img alt="Ignis Sync: the synced folders and how they reach your devices" src="assets/screenshots/apps/sync.png" width="100%">
 
 #### 🧱 SAN Manager
 
@@ -148,7 +148,7 @@ Offers storage to other computers over iSCSI.
 
 **Use it for:** a disk for a Windows PC or server that behaves like a local one (games, databases, Steam libraries); shared storage for a VMware or Proxmox cluster.
 
-<img alt="SAN Manager: targets, LUNs and two connected initiators" src="assets/screenshots/apps/san.png" width="100%">
+<img alt="SAN Manager: two connected computers, the targets and the LUNs" src="assets/screenshots/apps/san.png" width="100%">
 
 #### ⬇️ Download Station
 
@@ -174,7 +174,7 @@ Your movies and TV shows with posters, played in the browser, and on TVs, consol
 
 **Use it for:** your own Netflix of the films and series you own; watching on the smart TV over DLNA or in a Jellyfin app; continuing a film on another device where you stopped.
 
-<img alt="Video Station: Continue watching and Recently added" src="assets/screenshots/apps/video.png" width="100%">
+<img alt="Video Station: the movies with their covers and filters" src="assets/screenshots/apps/video.png" width="100%">
 
 #### 🎵 Audio Station
 
@@ -182,7 +182,7 @@ Your music by album, artist, genre and folder, with playlists, lyrics and intern
 
 **Use it for:** your music collection on your phone with a Subsonic app; playing on the AV receiver or a networked speaker; internet radio in the browser.
 
-<img alt="Audio Station: recently added and most played albums" src="assets/screenshots/apps/audio.png" width="100%">
+<img alt="Audio Station: recently added albums and something else to listen to" src="assets/screenshots/apps/audio.png" width="100%">
 
 #### 📺 Live TV
 
@@ -190,7 +190,7 @@ Watch TV in the browser from DVB, HDHomeRun and SAT>IP tuners or IPTV playlists,
 
 **Use it for:** one tuner for the whole home; recording a series every week by itself; watching TV on a laptop in any room.
 
-<img alt="Live TV: the programme guide with a recording" src="assets/screenshots/apps/tv.png" width="100%">
+<img alt="Live TV: the programme guide" src="assets/screenshots/apps/tv.png" width="100%">
 
 #### 📹 Surveillance
 
@@ -215,7 +215,7 @@ The image recognition that Photos and Surveillance use. It has no page of its ow
 **Use it for:** a blog or a club's website at home; email addresses for the family or a small business on your own domain; your own DNS for your domains.
 
 <img alt="Web Station: websites with their subdomains, PHP and certificates" src="assets/screenshots/apps/web.png" width="100%">
-<p><img alt="Mail Server: today's mail, services and certificates" src="assets/screenshots/apps/mail.png" width="49%"> <img alt="Web Station's DNS server and zones" src="assets/screenshots/apps/dns.png" width="49%"></p>
+<p><img alt="Mail Server: today's mail and the mailboxes" src="assets/screenshots/apps/mail.png" width="49%"> <img alt="Web Station's DNS server and zones" src="assets/screenshots/apps/dns.png" width="49%"></p>
 <img alt="Webmail: its addresses and the mail servers it reads" src="assets/screenshots/apps/webmail.png" width="100%">
 
 #### 📅 Calendar & Contacts
@@ -234,7 +234,7 @@ Reach your home network from anywhere with WireGuard, OpenVPN, IPsec or Tailscal
 
 **Use it for:** your NAS, cameras and home devices from your phone on the road; safe surfing on hotel WiFi through your home connection; a VM or container that goes online through a VPN provider.
 
-<img alt="VPN: WireGuard, OpenVPN, IKEv2 and Tailscale with the devices connected now" src="assets/screenshots/apps/vpn.png" width="100%">
+<img alt="VPN: the devices connected now and the ways in and out" src="assets/screenshots/apps/vpn.png" width="100%">
 
 #### 🚫 AdGuard Home
 
@@ -272,7 +272,7 @@ Runs containers on the **Containers** page. Its **1-Click** part sets up self-ho
 
 **Use it for:** Home Assistant for your smart home; any self-hosted app that comes as a container; compose projects you already have.
 
-<img alt="Containers: the container list with a compose project" src="assets/screenshots/containers.png" width="100%">
+<img alt="Containers: the apps with their state, Linux systems and what they use" src="assets/screenshots/containers.png" width="100%">
 
 #### 🎮 Game Servers
 
@@ -310,7 +310,7 @@ Reach the PCs, servers and machines on your network in the browser over RDP, VNC
 
 **Use it for:** helping your parents on their PC; your office desktop from a tablet; a server's console without installing anything.
 
-<img alt="Remote Desktop: saved connections in groups, two of them open" src="assets/screenshots/apps/remote.png" width="100%">
+<img alt="Remote Desktop: saved connections in groups, one that does not answer" src="assets/screenshots/apps/remote.png" width="100%">
 
 #### 🪟 Windows Apps
 
@@ -424,7 +424,7 @@ Ignis keeps two things apart: **the system**, which each update replaces as a wh
 
 | Page | What you do there |
 | :-- | :-- |
-| **Overview** | The whole box at a glance: its hardware, what runs, the latest messages and every app, with Getting started and **Set up Ignis** for a new box |
+| **Overview** | The whole box at a glance: one sentence that says whether everything runs, a picture of your machine with its parts, how busy it is, the network with its protection, the storage, what runs and every app, with Getting started and **Set up Ignis** for a new box |
 | **Virtual Machines** | Create, start, stop and edit machines, open their display, take snapshots, clone, import and export. **Host devices**, beside the machines, lists the graphics cards, PCI and USB devices your machines can use |
 | **LXC** | Linux containers from ready images: start, stop, console, snapshots, backups and clones |
 | **Containers** | Run, edit and update containers and compose projects, see their logs and usage, open a console in a container, clean up, and install apps from **1-Click** |
@@ -450,10 +450,10 @@ Pick the look you like from the account menu: a design (Ignis Light, Ignis Dark,
   </tr>
   <tr>
     <td width="50%"><img alt="The machine editor on its General tab" src="assets/screenshots/vm-editor.png"><br><sub><b>Machine editor</b>: CPU, memory, firmware and TPM on one tab</sub></td>
-    <td width="50%"><img alt="Containers: the container list with an immich compose project" src="assets/screenshots/containers.png"><br><sub><b>Containers</b>: containers with their logs, details and updates, beside the machines</sub></td>
+    <td width="50%"><img alt="Containers: the apps with their state, Linux systems and what they use" src="assets/screenshots/containers.png"><br><sub><b>Containers</b>: containers with their logs, details and updates, beside the machines</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img alt="Extensions: apps to download and the ones installed" src="assets/screenshots/extensions.png"><br><sub><b>Extensions</b>: install the apps you want, each updated on its own</sub></td>
+    <td width="50%"><img alt="All apps: the installed apps as icons" src="assets/screenshots/extensions.png"><br><sub><b>Extensions</b>: install the apps you want, each updated on its own</sub></td>
     <td width="50%"><img alt="Network &amp; Firewall on its Networks tab: a card for each network card and each network of the machines" src="assets/screenshots/network-firewall.png"><br><sub><b>Network &amp; Firewall</b>: one card per network, with its address, zone, router and who is on it</sub></td>
   </tr>
   <tr>

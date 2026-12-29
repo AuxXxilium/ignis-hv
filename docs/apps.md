@@ -6,7 +6,7 @@ The list of all apps, with a page for each, is in [All apps](apps/README.md).
 
 ## The Extensions page
 
-<img alt="The Extensions page on its Installed tab: Backup & Sync, Drive & Shares and Photos with their buttons" src="../assets/guide/extensions.png" width="100%">
+<img alt="All apps on its Installed tab: the installed apps as icons" src="../assets/guide/extensions.png" width="100%">
 
 **Extensions** is in the **Host** group of the sidebar. It has three tabs:
 

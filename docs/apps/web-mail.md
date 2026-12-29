@@ -49,7 +49,7 @@ The settings behind the gear hold the **Webspace root** (where websites and data
 
 ### DNS server
 
-<img alt="Web Station's DNS server answering on one network card, with two zones" src="../../assets/screenshots/apps/dns.png" width="100%">
+<img alt="Web Station's DNS server answering for three domains" src="../../assets/screenshots/apps/dns.png" width="100%">
 
 On the **DNS** tab, tick **Run the DNS server for this appliance's domains** and choose the network cards under **Answers on**. The server answers only for your own domains and resolves nothing else. Zones for your websites' and mail domains are made by themselves and kept up to date; **Edit** on a zone shows what to give your domain registrar and lets you add records of your own. A zone matters only once your registrar names this server as the domain's name server.
 
@@ -57,7 +57,7 @@ Web Station's DNS server and [AdGuard Home](adguard.md) can run side by side, ea
 
 ## Mail Server
 
-<img alt="Mail Server: today's mail, its services and certificates" src="../../assets/screenshots/apps/mail.png" width="100%">
+<img alt="Mail Server: today's mail and the mailboxes" src="../../assets/screenshots/apps/mail.png" width="100%">
 
 ### First steps
 

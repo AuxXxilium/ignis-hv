@@ -58,7 +58,7 @@ The other way round, Ignis can follow a UPS that a Synology watches: on the Syno
 
 - Set your box's firmware (BIOS/UEFI) to power on after a power loss ("Restore on AC power loss"). Then the box starts by itself when the UPS switches back on.
 - Give each step of the shutdown order enough time. Machines that are still busy when their time is up are switched off if **Power off machines that do not shut down in time** is on.
-- The **Overview** page shows the UPS as a tile among the system health tiles.
+- The **Overview** page shows the UPS under **All details** of **This appliance**, and says at the top when it needs a look.
 - The settings, the events and the last day of readings survive a system update.
 
 [All apps](README.md) · [Extensions page](../apps.md)

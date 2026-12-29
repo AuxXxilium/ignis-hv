@@ -2,7 +2,7 @@
 
 VPN lets you reach your home network from anywhere, and send chosen networks out through a VPN. It works in two directions. **In**: your phone or laptop connects to Ignis with WireGuard, OpenVPN, IKEv2, L2TP/IPsec or Tailscale, and reaches your NAS, cameras and devices at home. **Out**: Ignis connects to a VPN provider or another site, and the virtual machines or containers you choose go online through that tunnel.
 
-<img alt="VPN: WireGuard, OpenVPN, IKEv2 and Tailscale with the devices connected now" src="../../assets/screenshots/apps/vpn.png" width="100%">
+<img alt="VPN: the devices connected now and the ways in and out" src="../../assets/screenshots/apps/vpn.png" width="100%">
 
 ## Installing
 

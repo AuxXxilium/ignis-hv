@@ -2,7 +2,7 @@
 
 Live TV brings your TV channels to Ignis. Watch them in the browser, record programmes from the programme guide or by series rules, and pass the channels on to Plex, Jellyfin, Kodi and TVs on your network. One tuner serves the whole home: a channel that several people watch or record at the same time is read only once.
 
-<img alt="Live TV: the programme guide with twelve channels and a recording" src="../../assets/screenshots/apps/tv.png" width="100%">
+<img alt="Live TV: the programme guide with twelve channels" src="../../assets/screenshots/apps/tv.png" width="100%">
 
 ## Installing
 

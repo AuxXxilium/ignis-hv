@@ -2,7 +2,7 @@
 
 Reach the PCs, servers and virtual machines on your network in the browser, over RDP, VNC and SSH. You keep saved connections in groups, for yourself or shared with others, with the clipboard, sound, a shared folder and wake-on-LAN. Nothing needs to be installed on the computer you sit at.
 
-<img alt="Remote Desktop: saved connections in groups, two of them open" src="../../assets/screenshots/apps/remote.png" width="100%">
+<img alt="Remote Desktop: saved connections in groups, one that does not answer" src="../../assets/screenshots/apps/remote.png" width="100%">
 
 ## Installing
 

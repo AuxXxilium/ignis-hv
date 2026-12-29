@@ -2,7 +2,7 @@
 
 The Office Editor lets you edit Word, Excel and PowerPoint files (and OpenDocument text, spreadsheets and presentations) right in Drive's viewer, with several people in one document at once. Your changes are saved straight back into the share. It is Collabora Online, the online edition of LibreOffice.
 
-<img alt="Office Editor: Ready to edit, with its memory, two open documents and its version, the When it runs settings and What it is" src="../../assets/screenshots/apps/office.png" width="100%">
+<img alt="Office Editor: ready when you open a document, when it runs and what it can do" src="../../assets/screenshots/apps/office.png" width="100%">
 
 ## Installing
 

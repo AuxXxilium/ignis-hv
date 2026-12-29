@@ -2,7 +2,7 @@
 
 Audio Station plays your music collection: by album, artist, genre and folder, with playlists, favourites, lyrics and internet radio. It plays in the browser, in Subsonic apps on your phone and computer, and on receivers, speakers and TVs on your network.
 
-<img alt="Audio Station: recently added albums, recently played songs and most played albums" src="../../assets/screenshots/apps/audio.png" width="100%">
+<img alt="Audio Station: recently added albums and something else to listen to" src="../../assets/screenshots/apps/audio.png" width="100%">
 
 ## Installing
 

@@ -2,7 +2,7 @@
 
 Documents is a paperless archive. Scans, PDFs and photos of letters are read with text recognition and kept as searchable PDFs, filed by correspondent, type and tags. You find any letter again by a word in it, and everything stays on your Ignis: no text and no picture leaves it.
 
-<img alt="Documents: twelve filed letters as tiles, each with its date, correspondent and tags, and the search and filters above them" src="../../assets/screenshots/apps/documents.png" width="100%">
+<img alt="Documents: filed letters as tiles, with the search and filters above them" src="../../assets/screenshots/apps/documents.png" width="100%">
 
 ## Installing
 

@@ -2,7 +2,7 @@
 
 Video Station is your own streaming service for the movies, TV shows and home videos you own. It lists them with posters and details, plays them in the browser, and offers them to TVs, consoles and players on your network. Jellyfin apps and Infuse play your library too, and everyone in the family keeps their own place to resume from.
 
-<img alt="Video Station: Continue watching, Recently added and Home videos" src="../../assets/screenshots/apps/video.png" width="100%">
+<img alt="Video Station: the movies with their covers and filters" src="../../assets/screenshots/apps/video.png" width="100%">
 
 ## Installing
 

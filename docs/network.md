@@ -25,9 +25,9 @@ The browser's **Back** and **Forward** buttons move between the parts of Network
 
 ## Networks: one card per network
 
-<img alt="Network &amp; Firewall › Networks: a card for each network card, with the bridged network of the machines inside it" src="../assets/guide/network-networks.png" width="100%">
+<img alt="Networks: a card for each port with the bridged network of the machines inside it, the virtual networks and Docker's networks" src="../assets/guide/network-networks.png" width="100%">
 
-**Networks** shows every network card (adapter), WiFi card and network for your machines as a card: its kind, its address, its zone (while the firewall is on), whether the router uses it, and who is attached: virtual machines, LXC containers and Docker networks. **this browser** marks the card your browser reaches Ignis through. A network for your machines that is bridged to a network card, or a VLAN on it, is shown inside that card; a click on it opens it.
+**Networks** has one card for every port and every network: where it leads, its speed, its address and what uses it, such as virtual machines, LXC containers and Docker networks. The ports of a bond stand inside the bond's card, and a network for your machines that is bridged to a network card, or a VLAN on it, inside that card; a click on it opens it. Ports without a cable are short lines below, your machines' own networks and Docker's networks follow.
 
 **Edit**, or a click on a card, opens its settings in one place, in sections shown only where they apply:
 
@@ -40,25 +40,28 @@ The browser's **Back** and **Forward** buttons move between the parts of Network
 | **Links** | Filtered traffic between this network card and another one, while the firewall is on |
 | **WiFi** | For a WiFi card, with the [WiFi](apps/wifi.md) app: the WiFis it serves, or the one it joins |
 
-The **gear** on Networks holds what belongs to no single network: the DNS servers, IPv6, VLANs and bonds, and the WiFi country.
+The **gear** on Networks holds what belongs to no single network: the DNS servers, IPv6 and the WiFi country.
 
 ### Networks for your machines
 
-**+** (**New network**) makes a network for your machines and containers. There are three kinds:
+**+** (**New network**) makes every kind of network. First you say what it is for, then you answer one or two questions; what an expert would choose is filled in already:
 
-| Kind | What the machines get |
+| What for | What you get |
 | :-- | :-- |
-| **Bridged** | The machines sit right on your home network, like any other PC, with addresses from your router |
-| **Isolated** | A private network behind Ignis. Machines on it reach each other and Ignis; with **NAT** switched on they also reach the internet through Ignis, but nothing from outside reaches them |
-| **VLAN** | One tagged VLAN from your switch, on a bridge of its own: every machine on it is in that VLAN |
+| **Join my home network** (Bridge) | The machines sit right on your home network, like any other PC, with addresses from your router |
+| **Internet, but private** (NAT) | A private network behind Ignis: machines on it use the internet, but nobody at home reaches them |
+| **Only between my machines** (Isolated) | No internet and no home network, for example for tests |
+| **For Docker containers** | A network between containers, or one where each container has an address of its own at home |
+| **Part of a divided network** (VLAN) | One tagged VLAN from your switch, for your machines and containers or for Ignis itself |
+| **Several ports as one** (Bond) | Two or more ports joined, so the network carries on when one cable fails |
 
-The starting points are **Bridge to your LAN**, **Private network with internet**, **Isolated network** and **VLAN**. **Remove** in a network's settings deletes it once no running machine is attached.
+**Remove** in a network's settings deletes it once no running machine is attached.
 
 * **Without any network**: a machine's adapter left on **NAT** needs no network at all. The machine reaches out to the internet; nothing reaches in. This is the simplest choice for a test machine
 * **Bridging the card Ignis itself is on** moves Ignis's address onto the new bridge. Ignis is briefly unreachable while that happens, and the old settings come back if it fails. A spare network card avoids that, and is offered first when there is one. A bridged network keeps renewing its address with your router
 * **A network card in a bridged network keeps its settings**: firewall rules, opened ports, DHCP, network boot and the apps that serve on it carry on, on the bridge
 * **VLANs for single machines**: instead of a VLAN network, a machine's adapter can have its own **VLAN** in the machine editor, or **Trunk VLANs** for a router or firewall machine. The switch port then has to carry those VLANs tagged
-* An isolated network has no DHCP server of its own, apart from NAT. Give its machines fixed addresses, or make it a local network of the router (below)
+* A private or isolated network gives its machines their addresses by itself. Switch **Give machines their address automatically** off if you want to set them in each machine
 
 ### Ignis's own addresses
 
@@ -66,10 +69,10 @@ The starting points are **Bridge to your LAN**, **Private network with internet*
 
 A change to the card your browser uses, or to the default route, has to be confirmed with **Keep these settings** within 90 seconds. If your browser cannot reach Ignis anymore and you cannot confirm it, the previous settings come back by themselves.
 
-Behind the gear on **Networks**:
+Two of the choices behind **+** are for Ignis itself:
 
 * **VLAN**: a tagged network on top of a card, so Ignis itself sits on that VLAN. The switch port has to carry the tag
-* **Bond**: two or more cards grouped, so Ignis stays reachable when one loses its cable. The first card is the primary one. The card your browser uses cannot join a bond: build the bond from the spare cards, then move the address to it
+* **Bond** (**Several ports as one**): two or more cards grouped, so Ignis stays reachable when one loses its cable. The first card is the primary one. The card your browser uses cannot join a bond: build the bond from the spare cards, then move the address to it
 
 ### IPv6
 
