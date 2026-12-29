@@ -6,7 +6,9 @@ What each Ignis release brings, the newest first.
 
 **Your data**
 
-- **A failed drive no longer makes its RAID look closed.** In 26.12.28 to 26.12.28.2 the Assistant then offered "Open with the key" for a volume that was running. That brought it up a second time, and new files could be lost. Ignis now refuses this everywhere. A volume that is on the list twice from it is told, only the right one is used, and the second entry can be removed without touching your files.
+- **A volume in use can no longer be opened a second time.** If a failed drive had been taken out of a RAID5, RAID6 or RAID10 with ext4 or btrfs, the Assistant could take the running volume for a closed one and open it again as "<name>-2". Files written afterwards could be lost. This was possible in 26.12.28 to 26.12.28.2. Encrypted and XFS volumes were not affected.
+- If you have such a second volume, Ignis keeps it closed after the update, and the Overview says so. **Remove from the list** on the Storage page takes only the second entry away, your files stay in the first volume.
+- "Open with the key" only starts when you press the button.
 
 **Loading times**
 
@@ -42,6 +44,7 @@ What each Ignis release brings, the newest first.
 
 **Storage**
 
+- While one drive of a RAID is being replaced and another is still missing, the Overview stays red and names the missing one.
 - Small writes on RAID6 are up to 15 % faster.
 
 **Network**
