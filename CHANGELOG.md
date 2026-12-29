@@ -35,6 +35,7 @@ What each Ignis release brings, the newest first.
 **Smaller fixes**
 
 - With the glass look, a window that opens from inside a card always lies in front of the other cards.
+- With the glass look, the windows of the desktop let less of the wallpaper through and are easier to read.
 
 ## 26.12.28.2
 
