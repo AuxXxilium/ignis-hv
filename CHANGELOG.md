@@ -2,6 +2,22 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+**Overview**
+
+- **How busy it is, beside the picture of your machine.** Processor, memory, temperature, fans, network and drives each have a tile with the figure of right now and a curve of the last hour. Without a recorded history, the curve shows the last minutes.
+- **The sentence at the top knows about your protection.** If the firewall or AdGuard Home is switched off, paused or not running, it says so and has the button that takes you there. It no longer says that everything runs in that case. Red means that the firewall is switched on but does not protect you.
+- The corner of the Network card says the same. The tiles for the firewall and AdGuard Home say in words what is wrong, and a DHCP server that has stopped, for example, has a tile there too.
+- A volume with a problem says which drive it is, with its model and its place. Drives keep their order.
+- The network adapters show their addresses, and controllers have short names.
+- The menu on the left ends after its last entry.
+- Monitor: the sentence at the top speaks of the readings only.
+
+**Machines**
+
+- On AMD Ryzen and EPYC up to Zen 4, giving back memory is a little faster, for example when a large machine stops.
+
 ## 26.12.28.2
 
 *2026-12-28*
