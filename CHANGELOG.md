@@ -26,6 +26,8 @@ What each Ignis release brings, the newest first.
 
 - The resources show which machine takes how much of your drives, as a bar like the memory.
 - The assistant for a new machine shows the signs of Windows, Windows Server and Linux.
+- **DSM machines:** the platforms stand there by name with their models under them, as in Arx itself. A green tick or a red minus says whether Synology's services work.
+- With Arx installed, the Assistant offers a new DSM machine. Without it, you find "Synology DSM as a machine" there under Apps.
 - On AMD Ryzen and EPYC up to Zen 4, giving back memory is a little faster, for example when a large machine stops.
 - **Windows machines on AMD processors run more reliably.** On Ryzen and EPYC, a Windows machine could crash with a blue screen in rare cases, sometimes only after days. One known cause of this is gone.
 - **Large memory pages are ready up to 53 % faster on AMD Ryzen and EPYC** (15.7 → 24 GiB/s). Machines with large memory pages start sooner, above all big ones.
