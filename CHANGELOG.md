@@ -28,6 +28,9 @@ What each Ignis release brings, the newest first.
 
 - A few transfer errors at a network port since the start are ordinary and no longer cause a warning.
 - The list of installed apps is kept when the settings could not be read for a moment.
+- **Storage:** a RAID 6 from another system that is not running is recognised, plain or encrypted, and its drives are not offered as free.
+- Storage says whether such a RAID is encrypted or not. Encrypted ones are recognised with every layout.
+- A broken connection while a page loads no longer shows an error message about the desktop.
 
 ## 26.12.29
 
