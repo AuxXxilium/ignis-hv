@@ -18,7 +18,7 @@ What each Ignis release brings, the newest first.
 
 - On AMD Ryzen and EPYC up to Zen 4, giving back memory is a little faster, for example when a large machine stops.
 - **Windows machines on AMD processors run more reliably.** On Ryzen and EPYC, a Windows machine could crash with a blue screen in rare cases, sometimes only after days. One known cause of this is gone.
-- **Large memory pages are ready 53 % faster on AMD Ryzen and EPYC.** On a Ryzen Z1 Extreme, clearing them went from 15.7 to 24 GiB/s. Machines with large memory pages start sooner, above all big ones.
+- **Large memory pages are ready up to 53 % faster on AMD Ryzen and EPYC** (15.7 → 24 GiB/s). Machines with large memory pages start sooner, above all big ones.
 
 **Network**
 
