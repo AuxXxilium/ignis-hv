@@ -32,6 +32,10 @@ What each Ignis release brings, the newest first.
 
 - EPYC 9005 processors show the temperature of each group of cores.
 
+**Smaller fixes**
+
+- With the glass look, a window that opens from inside a card always lies in front of the other cards.
+
 ## 26.12.28.2
 
 *2026-12-28*
