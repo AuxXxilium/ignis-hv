@@ -7,7 +7,7 @@ Chromium, installed once for the apps that show web pages: the [Web Browser](bro
 You do not need to add it yourself. It is installed with the apps that need it, from the [All apps](../apps.md) page, where it is listed under **Runtimes**.
 
 - It requires the [Display Runtime](display-runtime.md), whose graphics libraries and fonts it shares. The **All apps** page installs it too.
-- A Web Browser installed before Ignis 26.12.05 brings the Web Runtime with its next update.
+- A Web Browser installed with an older Ignis brings the Web Runtime with its next update.
 
 ## Good to know
 

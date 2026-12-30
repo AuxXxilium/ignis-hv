@@ -1,6 +1,6 @@
 # 🪟 Windows Apps
 
-Run Windows programs on your Ignis box and use them in your browser, without a Windows licence. Each program, or a few that belong together, lives in an **environment**: a Windows of its own with its own C: drive and Windows version, which sees only the folders and networks you allow. 32-bit and 64-bit programs both work. (Until Ignis 26.12.05 the page called environments bottles; only the word changed.)
+Run Windows programs on your Ignis box and use them in your browser, without a Windows licence. Each program, or a few that belong together, lives in an **environment**: a Windows of its own with its own C: drive and Windows version, which sees only the folders and networks you allow. 32-bit and 64-bit programs both work. (The page called environments bottles before; only the word changed.)
 
 <img alt="Windows Apps: three environments of Windows programs with their icons" src="../../assets/screenshots/apps/winapps.png" width="100%">
 

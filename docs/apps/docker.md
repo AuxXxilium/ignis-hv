@@ -1,6 +1,6 @@
 # 🐳 Docker
 
-Docker runs containers on your Ignis: self-hosted apps such as Home Assistant, any app that comes as a container, and compose projects you already have. It is a package of two parts: **Docker** itself, which brings the built-in **Containers** page to life, and **1-Click**, a tab of that page which installs popular self-hosted apps such as Jellyfin, Immich, Nextcloud and Home Assistant with one click. Until Ignis 26.12.05, 1-Click was a page of its own called **App Station**.
+Docker runs containers on your Ignis: self-hosted apps such as Home Assistant, any app that comes as a container, and compose projects you already have. It is a package of two parts: **Docker** itself, which brings the built-in **Containers** page to life, and **1-Click**, a tab of that page which installs popular self-hosted apps such as Jellyfin, Immich, Nextcloud and Home Assistant with one click. 1-Click was a page of its own called **App Station** before.
 
 <img alt="Containers › 1-Click: the catalog of self-hosted apps and the apps you installed" src="../../assets/guide/containers-1click.png" width="100%">
 
