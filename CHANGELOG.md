@@ -13,6 +13,7 @@ What each Ignis release brings, the newest first.
 - Local Desktop: touch and pen turn with the picture.
 - Local Desktop: the box's own screen opens in the desktop layout again.
 - **iPhone and iPad: a long press opens the menu** of a file, a machine, an app and every other row, without marking the text under your finger.
+- Overview: beside a picture of your own, the boxes with the hardware are in even rows.
 - Benchmark: the shared result no longer has a "Loader" line. "OS" names Ignis and its version.
 - **AI: other apps now reach your AI over HTTPS**, with the certificate of your Ignis. If you already have tokens, HTTP stays on until you turn it off under Other apps.
 
