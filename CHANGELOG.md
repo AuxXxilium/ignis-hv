@@ -19,6 +19,7 @@ What each Ignis release brings, the newest first.
 - **Overview: choosing a picture of your own works again.** Larger pictures never arrived before.
 - Overview: beside a picture of your own, the boxes with the hardware are in even rows.
 - **Web Station: wildcard certificates with an external DNS.** Ignis now looks at the public name servers of your domain, not at the DNS of your own network, and says what it waits for. Records to copy, "Check now" and "Try again" help when you enter them by hand. With one lasting record they renew by themselves.
+- Unusual traffic: with "Look at all traffic", a connection a device keeps open to a new place is listed after half an hour instead of an hour, also on ports 8080 and 8443.
 - Benchmark: the shared result no longer has a "Loader" line. "OS" names Ignis and its version.
 - **AI: other apps now reach your AI over HTTPS**, with the certificate of your Ignis. If you already have tokens, HTTP stays on until you turn it off under Other apps.
 
