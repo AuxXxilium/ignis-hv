@@ -4,6 +4,8 @@ What each Ignis release brings, the newest first.
 
 ## Next
 
+**With this release Ignis moves from alpha to beta.** Everything planned for the first stage is in: storage, network and router, virtual machines and containers, apps and backup. Things can still go wrong, so keep a backup of what matters to you, and tell us what you find.
+
 - **Ignis speaks Turkish (Türkçe)**, the interface, all extensions, the recovery screens and the Ignis app. English fills in whatever is missing. Corrections are welcome.
 - **Link, Hosts:** every linked device shows its readings, and the gear chooses which.
 - Arc Control's Fleet shows more values of an Ignis host.
