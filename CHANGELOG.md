@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.31
+
+*2026-12-31*
 
 **With this release Ignis moves from alpha to beta.** Everything planned for the first stage is in: storage, network and router, virtual machines and containers, apps and backup. Things can still go wrong, so keep a backup of what matters to you, and tell us what you find.
 
