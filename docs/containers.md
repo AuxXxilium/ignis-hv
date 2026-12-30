@@ -1,9 +1,9 @@
 # 📦 Containers
 
-Ignis runs two kinds of containers, each on its own page:
+Ignis runs two kinds of containers, both on the **Containers** page:
 
-* **Docker containers** on the **Containers** page: one service each (a media server, a database, a web app), usually from a ready image. This is what most self-hosted apps ship as
-* **LXC containers** on the **LXC** page: whole Linux systems with their own services and users, that start in a second
+* **Docker containers**: one service each (a media server, a database, a web app), usually from a ready image. This is what most self-hosted apps ship as
+* **LXC containers**, also on the **Containers** page (**LXC** in its second column): whole Linux systems with their own services and users, that start in a second
 
 Both share the host's kernel instead of emulating a computer, so they are much lighter than a virtual machine. They are also less isolated: a container is a process on Ignis with a restricted view. Use a [virtual machine](machines.md) when you need Windows, another kernel or real isolation.
 
@@ -11,7 +11,7 @@ Both share the host's kernel instead of emulating a computer, so they are much l
 
 ### Installing Docker
 
-Docker is an app. Install **Docker** on the **Extensions** page (in the **Apps** group); it starts by itself, and the **Containers** page appears in the sidebar. It comes with **1-Click**, an entry of the Containers page with popular self-hosted apps (Jellyfin, Plex, Immich, Nextcloud, Home Assistant and many more) that sets one up in one click. See [Docker](apps/docker.md).
+Docker is an app. Install **Docker** from **All apps**. It starts by itself, and its parts appear on the **Containers** page. It comes with **1-Click**, a list of popular self-hosted apps (Jellyfin, Plex, Immich, Nextcloud, Home Assistant and many more) that sets one up in one click. See [Docker](apps/docker.md).
 
 Disabling Docker stops it and leaves everything in place: images, containers, volumes and compose projects are all back when you enable it again.
 
@@ -21,14 +21,15 @@ The list beside the page (its second column) has these entries:
 
 | Entry | What is there |
 | :-- | :-- |
-| **Containers** | Every container with its state, image, ports and buttons: **Logs**, start or stop, and a menu with **Details**, **Edit** (the New container form filled in with its settings), **Update**, **Console** (a shell inside a running container, for administrators), **Run a command…**, **Serve under a path…** and removing it. The containers of a compose project are grouped under it, with **Up**, **Down** and **Logs** for the whole project |
+| **LXC** | Your [LXC containers](#lxc-containers) |
+| **Docker containers** | Every container with its state, image, ports and buttons: **Logs**, start or stop, and a menu with **Details**, **Edit** (the New container form filled in with its settings), **Update**, **Console** (a shell inside a running container, for administrators), **Run a command…**, **Serve under a path…** and removing it. The containers of a compose project are grouped under it, with **Up**, **Down** and **Logs** for the whole project |
 | **Compose** | Compose projects: **Up**, **Down**, **Update**, **Pull only**, **Logs**, and the compose file to edit |
 | **1-Click** | Popular self-hosted apps to install in one click (see below) |
 | **Images** | The images on Ignis, and **Pull** for new ones, with a search on Docker Hub and the list of a repository's versions |
 | **Volumes** | Docker's named volumes and which containers use them; **Measure sizes** finds out what each holds |
 | **Disk** | What images, containers, volumes and the build cache take, and **Prune** to remove what nothing uses |
 
-Docker's own networks between containers are with every other network under **Network & Firewall › Networks**, where **New network** also makes a Docker network.
+Docker's own networks between containers are with every other network under **Network › Networks**, where **New network** also makes a Docker network.
 
 The **gear** holds the **Image store** (where Docker keeps its images, which you can move to another storage volume) and the **Registry mirrors**. Each running container shows its CPU and memory use on its row.
 

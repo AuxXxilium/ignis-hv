@@ -6,7 +6,7 @@ The Office Editor lets you edit Word, Excel and PowerPoint files (and OpenDocume
 
 ## Installing
 
-Install **Office Editor** from the [Extensions](../apps.md) page. It is a helper for [Drive & Shares](drive-shares.md): you open and edit your documents in Drive, not on the Office Editor's own page. Install Drive & Shares too if you have not yet.
+Install **Office Editor** from the [All apps](../apps.md) page. It is a helper for [Drive & Shares](drive-shares.md): you open and edit your documents in Drive, not on the Office Editor's own page. Install Drive & Shares too if you have not yet.
 
 Memory: while it runs, it takes about 400 to 600 MB, and more for each open document. By default it only runs while someone edits.
 
@@ -41,7 +41,7 @@ The Office Editor's own page only shows how it runs. The **?** on the page opens
 * It handles up to 10 documents and 20 connections at once.
 * **Stop** ends the editor even while people are editing: whatever they have not saved yet is lost. The page asks first.
 * The fonts (Liberation, DejaVu, Carlito and Caladea) have the same widths as the fonts Microsoft Office uses, so pages keep their layout.
-* If a document does not open, look at the Office Editor's log on the [Extensions](../apps.md) page.
+* If a document does not open, look at the Office Editor's log on the [All apps](../apps.md) page.
 * The Office Editor keeps no copies of your documents, so backing up your shares with [Backup & Sync](backup-sync.md) covers them.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

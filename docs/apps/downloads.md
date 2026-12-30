@@ -6,7 +6,7 @@ Download Station downloads web links, torrents and magnet links straight onto yo
 
 ## Installing
 
-Install **Download Station** from the [Extensions](../apps.md) page. It needs nothing else.
+Install **Download Station** from the [All apps](../apps.md) page. It needs nothing else.
 
 With [Drive & Shares](drive-shares.md) you can save downloads into a share, so you reach them over the network and in Drive. Make sure the folder you download to has enough free space.
 
@@ -66,4 +66,4 @@ The **Schedules** page has **Pause all downloads**, **Resume all downloads** and
 * Your downloads are ordinary files in the folder they were saved to; Download Station keeps no copy of its own.
 * An update keeps the queue, the settings and the list of finished downloads. **Uninstall** removes them, but never the downloaded files.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

@@ -1,6 +1,6 @@
 # 🔐 Users and sign-in
 
-Who may sign in to Ignis, what each person may do, which machines they reach, and how sign-ins are protected. Accounts are managed on the **Users** page (in the **Host** group), which only accounts with the permission to manage accounts see.
+Who may sign in to Ignis, what each person may do, which machines they reach, and how sign-ins are protected. Accounts are managed on the **Users** page (in the **This device** group), which only accounts with the permission to manage accounts see.
 
 <img alt="The Users page: root, alex as administrator, sam as operator and a disabled guest account" src="../assets/guide/users.png" width="100%">
 
@@ -20,7 +20,7 @@ An Ignis account is not an account on the host's Linux system: it gives no SSH o
 
 The editor is one dialog with three tabs and one **Save**:
 
-* **Account**: **Name** and **Password**. A name cannot be changed later. A password needs at least 8 characters, with three of these four: lowercase, uppercase, digits, symbols. **This account may sign in**: switch it off to disable the account without deleting it. A disabled account is refused at the sign-in page, with the same answer as a wrong password. **Role**: the starting point for the permissions
+* **Account**: **Name** and **Password**. A name cannot be changed later. A password needs at least 8 characters, with three of these four: lowercase, uppercase, digits, symbols. **This account may sign in**: switch it off to disable the account without deleting it. It is signed out at once, its open file shares are closed, and the sign-in page refuses it with the same answer as a wrong password. **Role**: the starting point for the permissions
 * **Permissions**: **Machines this user may reach** (**All machines**, also the ones made later, or **Only these**, a list of the virtual machines and LXC containers), what the account may do, and the **Pages** it is shown. A hidden page is locked for the account, also when it is opened by its address. Switching on a page the account may not use yet gives it the permission it needs and says so
 * **Profile**: display name, email address, note and picture
 
@@ -57,13 +57,13 @@ Every permission says what it allows, and under it which of your apps it opens. 
 | Permission | Allows |
 | :-- | :-- |
 | **Storage, disks and RAID** | The Storage page: volumes, disk images, ISOs |
-| **Networks, the host's name, addresses and time** | **Network & Firewall › Networks**, and Ignis's own name, addresses and clock |
-| **Device passthrough, and the CPU page** | **Host devices** on Virtual Machines, and **System › Kernel & memory** and **Tuning** |
+| **Networks, the host's name, addresses and time** | **Network › Networks**, and Ignis's own name, addresses and clock |
+| **Device passthrough, and the CPU page** | **Host devices** on Virtual Machines, and **Settings › Kernel & memory** and **Tuning** |
 | **Extensions, and Docker's containers** | Installing and managing apps, and the Containers page |
 | **Schedules** | The Schedules page |
 | **System: updates, email, API, protection, restart and shut down** | The System pages |
-| **Start and stop host services (SSH, SMB…), and the fans** | System › Services and Fans |
-| **A root shell** | System › Terminal: full control of the host |
+| **Start and stop host services (SSH, SMB…), and the fans** | Settings › Services and Fans |
+| **A root shell** | Settings › Terminal: full control of the host |
 | **Manage accounts** | The Users page |
 | **Network boot** | Offering Ignis Recovery and boot images to computers on the network |
 | **FTP, FTPS and SFTP** | Signing in over FTP, FTPS and SFTP to the shares the account may use |
@@ -88,7 +88,7 @@ You can set the same thing from the other side, on a machine's **Access** tab in
 
 ### Which pages each account sees
 
-**Pages** at the end of the **Permissions** tab hides pages from an account, also single parts such as **System › Terminal**, a page inside an app (Drive in Drive & Shares, Cloud Sync in Backup & Sync) or a whole app. A hidden page is locked: the account is refused there, also when it opens the page by its address. Every page switches with one click: switching on a page the account may not use yet gives it the permission it needs, and taking a permission away says which pages go with it. **Virtual Machines** and **Info** cannot be hidden.
+**Pages** at the end of the **Permissions** tab hides pages from an account, also single parts such as **Settings › Terminal**, a page inside an app (Drive in Drive & Shares, Cloud Sync in Backup & Sync) or a whole app. A hidden page is locked: the account is refused there, also when it opens the page by its address. Every page switches with one click: switching on a page the account may not use yet gives it the permission it needs, and taking a permission away says which pages go with it. **VMs** and **Info** cannot be hidden.
 
 ### Each account's own data
 
@@ -100,7 +100,7 @@ A new account with the name of a deleted one starts empty: nothing of the delete
 
 * Deleting the account you are signed in with
 * Removing, demoting or disabling the last administrator that can sign in. Make another account an administrator first
-* Deleting an account ends its sessions at once
+* Deleting an account ends its sessions at once and closes its open file shares. Apps that signed in with it are refused
 
 ## Your own account
 
@@ -124,10 +124,10 @@ With two-factor sign-in, Ignis asks for a code from an app on your phone after t
 4. Keep the **eight recovery codes** somewhere safe. Each signs you in once without the app
 
 * **Don't ask again on this device for 30 days**, ticked at the code step, skips the code in a browser you trust. **Trusted devices** in the same dialog lists those browsers and forgets them. A new password, new recovery codes or turning two-factor off forgets them all
-* **Code by email**: with email set up (**System › Email & notifications**) and an email address in **My profile**, you can also sign in with a code sent by email
+* **Code by email**: with email set up (**Settings › Notifications**) and an email address in **My profile**, you can also sign in with a code sent by email
 * Lost your phone and your recovery codes? An administrator presses **Turn off two-factor sign-in** on your row. You then sign in with your password alone and can set it up again
 
-Signing in over SSH does not ask for the second factor. Switch SSH on only while you need it (**System › Services**).
+Signing in over SSH does not ask for the second factor. Switch SSH on only while you need it (**Settings › Services**).
 
 ### My profile
 
@@ -153,11 +153,11 @@ The password an app password keeps for SMB and for music players is stored encry
 
 ## Tokens for other programs
 
-Home Assistant, Prometheus and similar programs read Ignis's readings through the monitoring API with a **token**, not with an account. The API only reads; nothing can be changed through it. It is set up on **System › API**; see [System › API](system.md#api).
+Home Assistant, Prometheus and similar programs read Ignis's readings through the monitoring API with a **token**, not with an account. The API only reads; nothing can be changed through it. It is set up on **Settings › API**; see [API](system.md#api).
 
 ## Protection against guessing
 
-An address that fails to sign in too often is blocked for a while, at the sign-in page and over SSH. The limits and the blocked addresses are on **Network & Firewall › Sign-in protection**; see [Network](network.md#sign-in-protection).
+An address that fails to sign in too often is blocked for a while, at the sign-in page and over SSH. The limits and the blocked addresses are on **Network › Sign-in protection**; see [Network](network.md#sign-in-protection).
 
 ---
 

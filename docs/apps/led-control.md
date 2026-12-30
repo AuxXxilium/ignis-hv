@@ -6,7 +6,7 @@ Drives the front panel LEDs of UGREEN NAS boxes, so their lights show what your 
 
 ## Installing
 
-Install **LED Control** from the [Extensions](../apps.md) page, in the **Misc** group. It only works on a UGREEN NAS box (see the list below). On any other computer it finds no LED controller and does nothing.
+Install **LED Control** from the [All apps](../apps.md) page, in the **Apps** group. It only works on a UGREEN NAS box (see the list below). On any other computer it finds no LED controller and does nothing.
 
 ## Supported models
 
@@ -32,7 +32,7 @@ Not yet tried on a real box: the DXP2800 GT, DXP4800 GT, DH2600 and the iDX mode
 
 ## First steps
 
-Open **LED Control** in the sidebar, under **Misc**. The LEDs start in **Auto** mode right away. Check the **Bays** list: flash each bay once to see that the right LED lights for each disk, and fix the map if not (see below).
+Open **LED Control** in the sidebar, under **Apps**. The LEDs start in **Auto** mode right away. Check the **Bays** list: flash each bay once to see that the right LED lights for each disk, and fix the map if not (see below).
 
 ## What you find on its page
 
@@ -73,4 +73,4 @@ The **?** on the page has the full help.
 - The page needs the system permission (see [Users](../users.md)).
 - The mode and your bay map survive a system update. **Uninstall** removes them.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

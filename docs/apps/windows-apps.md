@@ -6,7 +6,7 @@ Run Windows programs on your Ignis box and use them in your browser, without a W
 
 ## Installing
 
-Install **Windows Apps** from the [Extensions](../apps.md) page. It requires the [Display Runtime](display-runtime.md), the screen the programs run on and the graphics card they draw with; the Extensions page installs it with Windows Apps. The programs draw on a free graphics card when there is one, otherwise on the processor.
+Install **Windows Apps** from the [All apps](../apps.md) page. It requires the [Display Runtime](display-runtime.md), the screen the programs run on and the graphics card they draw with; the **All apps** page installs it with Windows Apps. The programs draw on a free graphics card when there is one, otherwise on the processor.
 
 Who may do what:
 
@@ -85,8 +85,8 @@ An environment reaches its own C: drive, the shared folder of whoever opens it, 
 - Stopping a session loses whatever its programs have not saved.
 - A session nobody has open is stopped after the idle time under **Settings** › **Sessions**.
 - Nothing listens on the network: the screens are reached only through the Ignis interface, by a signed-in user with the permission.
-- If the header says **Incomplete**, the Display Runtime is missing or off: install or turn it on on the Extensions page.
+- If the header says **Incomplete**, the Display Runtime is missing or off: install or turn it on on the **All apps** page.
 - The **Environments folder** under **Settings** › **Folders** can move the environments to a volume or share with Unix permissions (ext4, XFS, Btrfs or ZFS) while every environment is stopped. **Users' shared folders** can be put on a share, so Drive and SMB reach the files too; each user then gets a subfolder named after them.
 - Environments, their settings and the fonts stay through an update and when you uninstall the app; installing it again brings them back. Only **Delete** on an environment removes it.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

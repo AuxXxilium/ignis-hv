@@ -6,7 +6,7 @@ SAN Manager offers storage to other computers over iSCSI. A Windows PC, a Linux 
 
 ## Installing
 
-Install **SAN Manager** from the [Extensions](../apps.md) page. It needs nothing else, but it needs space: each disk you offer is either a file on a storage volume or a whole disk or partition of your Ignis.
+Install **SAN Manager** from the [All apps](../apps.md) page. It needs nothing else, but it needs space: each disk you offer is either a file on a storage volume or a whole disk or partition of your Ignis.
 
 ## A few words first
 
@@ -59,4 +59,4 @@ The page has three tabs. The **?** on the page opens the full help. The badge in
 * Turning the app off takes every target down and keeps all data. **Uninstall** removes the targets only; the LUN files and disks stay.
 * **Delete LUN** offers to delete the file as well (ticked). A disk itself is never touched.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

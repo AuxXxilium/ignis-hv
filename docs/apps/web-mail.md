@@ -6,7 +6,7 @@ Web & Mail is one package with three parts. **Web Station** hosts your websites 
 
 ## Installing
 
-Install **Web & Mail** from the [Extensions](../apps.md) page. One switch turns the whole package on or off, updates it and removes it. Its three parts appear as tabs at the top of its page: **Web Station**, **Mail Server** and **Webmail**.
+Install **Web & Mail** from the [All apps](../apps.md) page. One switch turns the whole package on or off, updates it and removes it. Its three parts appear as tabs at the top of its page: **Web Station**, **Mail Server** and **Webmail**.
 
 - **Requires:** the [Media Runtime](media-runtime.md), for PHP's international text support and the mail server's spam filter. It is installed with the package.
 - **Works better with:** [Calendar & Contacts](calendar-contacts.md), so mailboxes have an address book in Webmail.
@@ -53,7 +53,7 @@ The settings behind the gear hold the **Webspace root** (where websites and data
 
 On the **DNS** tab, tick **Run the DNS server for this appliance's domains** and choose the network cards under **Answers on**. The server answers only for your own domains and resolves nothing else. Zones for your websites' and mail domains are made by themselves and kept up to date; **Edit** on a zone shows what to give your domain registrar and lets you add records of your own. A zone matters only once your registrar names this server as the domain's name server.
 
-Web Station's DNS server and [AdGuard Home](adguard.md) can run side by side, each on its own network card: for example the DNS server on the card that faces the internet, and AdGuard Home on your home network's. **Give to Web Station DNS** hands a card over from AdGuard Home. The DNS server's network cards are chosen here, not with the adapter chips under **Network & Firewall**.
+Web Station's DNS server and [AdGuard Home](adguard.md) can run side by side, each on its own network card: for example the DNS server on the card that faces the internet, and AdGuard Home on your home network's. **Give to Web Station DNS** hands a card over from AdGuard Home. The DNS server's network cards are chosen here, not with the adapter chips under **Network**.
 
 ## Mail Server
 
@@ -127,4 +127,4 @@ Each part's page has its own **?** button that explains every part in more detai
 - On the **Schedules** page, the package offers **Dump the databases**, **Back up a website** (its files and databases as one `.tar.gz` into a folder you choose), **Update WordPress** and **Back up the mailboxes**. **Back up now** on a website does the same at once.
 - **Uninstall** keeps your websites, databases, certificates, mail and Webmail's user settings, so installing again finds everything. The interface stays on the ports it was moved to: use **Back to 80 and 443** in Web Station's settings first if you want it back there.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

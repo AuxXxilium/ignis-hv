@@ -6,29 +6,29 @@ Drive & Shares is one page for your shared folders. In the browser (**Drive**) y
 
 ## Installing
 
-Install **Drive & Shares** from the [Extensions](../apps.md) page. It is a package: Drive (the files in the browser) and the network shares come together, and one switch turns both on or off.
+Install **Drive & Shares** from the [All apps](../apps.md) page. It is a package: Drive (the files in the browser) and the network shares come together, and one switch turns both on or off.
 
 It works better with:
 
 * [Office Editor](office.md): edit Word, Excel and PowerPoint files right in Drive's viewer.
 * The [Media Runtime](media-runtime.md): converting videos, music and pictures, and thumbnails of videos and large pictures.
 
-The network shares use Ignis's own SMB server. If shares do not show up, check that **SMB** is on under **System › Services** (see [System](../system.md)), and, with the firewall on, that its adapter chip is lit under **Network & Firewall › Firewall › Access** (the gear there, **Advanced settings**).
+The network shares use Ignis's own SMB server. If shares do not show up, check that **SMB** is on under **Settings › Services** (see [System](../system.md)), and, with the firewall on, that its adapter chip is lit under **Network › Protection** (the gear there, **Advanced settings**).
 
 ## First steps
 
-1. Open **Drive & Shares** from the sidebar (under **Files**).
+1. Open **Files** in the sidebar (under **This device**).
 2. Press the **+** beside the **Shares** heading on the left (**New share**). Give it a **Name** (for example `Family`) and pick a **Folder** with **Browse**. It can be on the data volume or another storage volume. A folder that does not exist yet is made when you save.
 3. Under **Who may use it**, set the access twice: **On the network (SMB, FTP and SFTP)** and **In Drive**. Each Ignis user gets **No access**, **Read only** or **Read and write**. In Drive, **Everyone else** sets the default and you can set single users apart from it.
 4. **Save**. The share appears on the left, and on the network.
 
 People sign in to the shares with their **Ignis user** and its password, the same account as for the web interface. There are no separate share accounts. You make users on the [Users](../users.md) page.
 
-## What you find on its page
+## What you find on the Files page
 
-The page has four tabs. Its settings sit behind the gear, and the **?** next to it opens the full help.
+Your shares and files are on the **Files** page. The list on its left has everything; the **?** opens the full help.
 
-* **Files**: your shares on the left, each with **Read and write** or **Read only** and its free space, and its pencil in its row to change it. Open folders with a double-click; switch between **List** and **Grid**. **New folder** and **Upload** add things (you can also drop files and whole folders on the list). Select items to get **Download**, **Share**, **Move**, **Copy**, **Convert**, **Rename**, **Properties** and **Delete**; a right-click offers the same. **Search this folder** searches the folder and everything below it by name.
+* **Shares**: each with its free space, and a pencil to change it. Open folders with a double-click; switch between **List** and **Grid**. **New folder** and **Upload** add things (you can also drop files and whole folders on the list). Select items to get **Download**, **Share**, **Move**, **Copy**, **Convert**, **Rename**, **Properties** and **Delete**; a right-click offers the same. The search looks through the folder and everything below it by name.
 * **Shared by me**: every link you made, also the links of Photos and Video Station, with how often it was opened and downloaded. **Copy**, **QR code**, **Open**, **Edit**, **Pause** / **Resume**, **Log** and **Delete**.
 * **Recycle bin**: what was deleted in Drive. **Restore** puts items back where they were, **Delete for good** removes them, **Empty** clears the bin.
 * **Conversions**: what is waiting, being converted and done, with **Cancel** and **Try again**. **Convert a folder** and **Add folder** (convert new files in a folder) ask which folder; a whole share can be converted too.
@@ -78,7 +78,7 @@ Changes wait in the bar at the bottom until you press **Save** or **Discard**.
 * **Share links**: `https://192.168.1.10/s/...`. They work wherever the web interface can be reached; from the internet only if you open the interface (or Web Station) to it.
 * **The Ignis app** for Windows, macOS and Linux opens Drive too (see [Tools](../../tools/README.md)).
 
-FTP, FTPS and SFTP also need the user's **FTP, FTPS and SFTP** permission on the [Users](../users.md) page. SMB follows each share's list alone. While shares are offered, the firewall opens SMB (445) and NetBIOS (137 to 139), and the FTP and SFTP ports while those run. Under **Network & Firewall › Firewall › Access**, behind the gear, the adapter chips switch SMB off for single network adapters, for example the one for guests; Ignis then shows up in the Windows and Mac network only where SMB can be reached.
+FTP, FTPS and SFTP also need the user's **FTP, FTPS and SFTP** permission on the [Users](../users.md) page. SMB follows each share's list alone. While shares are offered, the firewall opens SMB (445) and NetBIOS (137 to 139), and the FTP and SFTP ports while those run. Under **Network › Protection**, behind the gear, the adapter chips switch SMB off for single network adapters, for example the one for guests; Ignis then shows up in the Windows and Mac network only where SMB can be reached.
 
 ### NFS for Linux and other servers
 
@@ -101,4 +101,4 @@ Linux computers, other hypervisors and many players mount a share by NFS version
 * Files deleted in Drive go to a recycle bin of their share. Files deleted over SMB are kept only if **Recycle bin** is on for that share.
 * Shares, their access lists and Drive's links survive system updates and app updates. **Uninstall** removes Drive's settings and every share link.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

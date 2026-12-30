@@ -1,6 +1,6 @@
 # 🧭 All apps
 
-Every app Ignis offers, grouped as the sidebar and the **Extensions** page group them. You install them on the **Extensions** page; how that works is on [Apps and the Extensions page](../apps.md).
+Apps by what they are for. You install them from **All apps**; how that works is on [Apps](../apps.md). In the sidebar, your apps are under **Apps**, from A to Z.
 
 Each app's page in Ignis also has its own help behind the **?** in its header.
 
@@ -42,7 +42,7 @@ Each app's page in Ignis also has its own help behind the **?** in its header.
 | [🔐 VPN](vpn.md) | Reach your home network from anywhere with WireGuard, OpenVPN, IPsec or Tailscale, or send machines through a VPN |
 | [🚫 AdGuard Home](adguard.md) | Blocks ads and trackers for the whole network as its DNS server |
 | [⚡ Speedtest](speedtest.md) | Measures your internet connection and keeps a history |
-| [📶 WiFi](wifi.md) | A WiFi card as an access point, or Ignis on a WiFi network. Set up under **Network & Firewall › Networks** |
+| [📶 WiFi](wifi.md) | A WiFi card as an access point, or Ignis on a WiFi network. Set up under **Network › Networks** |
 
 ## 🧩 Apps
 
@@ -70,11 +70,11 @@ What other apps run on. They install themselves with the apps that need them.
 | [🟩 NVIDIA GPU](nvidia.md) | The NVIDIA driver, for containers and apps on an NVIDIA card (GeForce GTX 16, RTX 20 and newer) |
 | [🟩 NVIDIA GPU Legacy](nvidia.md#nvidia-gpu-legacy) | NVIDIA's driver 580 for older cards, from GeForce GTX 750 to GTX 1080 Ti and Quadro M and P |
 
-## ⚙️ Misc
+## ⚙️ Other
 
 | App | What it does |
 | :-- | :-- |
-| [🔋 UPS](ups.md) | Watches your UPS and shuts everything down in order when the power fails |
+| [🔋 Power & UPS](ups.md) | Watches your UPS and shuts everything down in order when the power fails |
 | [💡 LED Control](led-control.md) | The front panel LEDs of UGREEN NAS boxes |
 | [🗄️ Arx DSM](arx-dsm.md) | Synology DSM machines with the Arx loader |
 

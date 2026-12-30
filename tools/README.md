@@ -27,7 +27,7 @@ Brings a computer back from its backup on Ignis: start the computer from Ignis R
 |---|---|
 | [ignis-recovery.iso](https://github.com/AuxXxilium/ignis-hv/releases/download/tools-26.12.17/ignis-recovery.iso) | Burn it, or write it to a USB stick (the same file works for both, e.g. with Rufus or balenaEtcher). Starts on BIOS and UEFI computers |
 
-You can also start Ignis Recovery **over the network** without any stick: switch on **Network & Firewall › Network boot** on Ignis and start the computer from the network. The **Backup & Sync** page offers the same image for download.
+You can also start Ignis Recovery **over the network** without any stick: switch on **Network › Network boot** on Ignis and start the computer from the network. The **Backup & Sync** page offers the same image for download.
 
 ## ✅ Checksums
 

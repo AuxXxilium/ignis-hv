@@ -6,7 +6,7 @@ Photos shows the pictures and videos in the folders you choose: as a timeline, b
 
 ## Installing
 
-Install Photos from the [Extensions](../apps.md) page.
+Install Photos from the [All apps](../apps.md) page.
 
 - **Requires:** the [Media Runtime](media-runtime.md), for pictures, HEIC photos, video details and posters. It is installed with Photos.
 - **Works better with:**
@@ -78,4 +78,4 @@ The **?** button on the page explains every part in more detail.
 - Back up your photo folders with [Backup & Sync](backup-sync.md). Albums, people and favourites are not in those folders.
 - Updates keep everything. **Uninstall** leaves your photos untouched and removes only the thumbnails. Albums, favourites, people and shared links come back if you install Photos again.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

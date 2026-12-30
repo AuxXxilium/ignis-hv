@@ -6,7 +6,7 @@ VPN lets you reach your home network from anywhere, and send chosen networks out
 
 ## Installing
 
-Install **VPN** from the [Extensions](../apps.md) page. It needs no other app.
+Install **VPN** from the [All apps](../apps.md) page. It needs no other app.
 
 Ignis's own internet connection never moves into a tunnel, so the web interface stays reachable whatever you connect. Everything in VPN is IPv4.
 
@@ -61,4 +61,4 @@ Profiles carry the address and port they were made with. After you change either
 * An Ignis update keeps the settings, private keys, certificates and users' passwords. Disabling VPN takes every tunnel down and keeps the settings.
 * **Keep keys and settings if this extension is uninstalled** is on by default: uninstalling keeps the keys and settings, and installing VPN again brings them back, so every device set up before still connects. With it off, uninstalling deletes them, and every device has to be set up again.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

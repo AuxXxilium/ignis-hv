@@ -1,6 +1,6 @@
 # 🖥️ Virtual machines
 
-A virtual machine is a whole computer inside Ignis: its own processor cores, memory, disks, network card and screen. Windows, Windows Server, Linux and many other systems run in one. Everything about machines is on the **Virtual Machines** page.
+A virtual machine is a whole computer inside Ignis: its own processor cores, memory, disks, network card and screen. Windows, Windows Server, Linux and many other systems run in one. Everything about machines is on the **VMs** page.
 
 <img alt="The VMs page: the list of machines beside the page, and six machines as tiles, four of them running" src="../assets/guide/machines.png" width="100%">
 
@@ -8,15 +8,15 @@ Each machine is a card: its name and description, its state, what it has (cores 
 
 ## Creating a machine
 
-1. Put the installer ISO of your operating system on Ignis: **Storage › ISOs**, then **Upload** (see [Storage](storage.md))
-2. On **Virtual Machines**, press **+** (**New machine**) in the page header
-3. Pick the **Guest OS** first: **Windows 11**, **Windows 10**, **Older Windows (7, 8.1)**, **Windows Server**, **Linux** or **Other / not set**. The machine is filled in for that system, for example Windows 11 with a TPM 2.0, Secure Boot, 4 cores, 8 GB of memory and a 64 GB disk
-4. Give it a name, and pick the installer ISO on **Storage & Boot**. The editor makes the system disk with the machine, so a new machine needs only the ISO
-5. **Save**, then **Start** it and open its screen with **Display**
+1. Put the installer ISO of your operating system on Ignis: **Files › ISOs**, then **Upload** (see [Storage](storage.md))
+2. On **VMs**, press **+** (**New machine**) in the page header
+3. Pick what will run on it: **Windows 11**, **Linux**, **Windows Server**, **Something else** or one of the older systems. **Import a machine** is there too
+4. Pick or upload the installer ISO, give the machine a name, and choose its size and network
+5. Check the summary and finish. You can start it and open its screen at once
 
 <img alt="A new machine: what will run on it, as picture cards" src="../assets/guide/vm-new.png" width="100%">
 
-Nothing has to be right the first time. Change anything the guest system filled in, and every setting can be changed later, while the machine is stopped. A new machine never overwrites the disk of an existing one with the same name.
+Nothing has to be right the first time. Every setting can be changed later in the editor, while the machine is stopped. A new machine never overwrites the disk of an existing one with the same name.
 
 Every machine keeps its files in a folder of its own, named after it: its disks, its UEFI settings and its TPM. On the **Storage** page these folders are marked **Machine folder**.
 
@@ -28,7 +28,7 @@ The editor has these tabs:
 
 | Tab | What you set there |
 | :-- | :-- |
-| **General** | **Guest OS**, name and description, **Architecture**, **Cores**, **CPU** model, **Memory (MB)**, **Firmware** (BIOS or UEFI), **TPM**, **Secure Boot**; with **Extended settings** on also **Chipset** and **System UUID** |
+| **General** | **Guest OS**, name and description, **Architecture**, **Cores**, **CPU** model, **Memory (GB)**, **Firmware** (BIOS or UEFI), **TPM**, **Secure Boot**; with **Extended settings** on also **Chipset** and **System UUID** |
 | **Storage & Boot** | The disks: a new disk image, an **Existing image** or a whole **Physical disk**, each with its **Interface**, **Format** and size. Also the **CD/DVD drives** (**Add drive** adds another one, for example for the Windows drivers) and what to **Boot from** |
 | **Network** | Network adapters: the **Network** they are on, the **Model**, the **MAC address** and a **VLAN** |
 | **Display** | The **Display adapter** and the **Serial console** |
@@ -60,14 +60,14 @@ With **Extended settings** on, **Sockets** says how many separate processor chip
 
 ### Memory
 
-**Memory (MB)** is how much memory the guest sees. Ignis keeps 2 GB of the host's memory for itself, so a machine can be given at most the rest: the hint under the field says how much, and how much is free right now. A machine set higher than this host can give (for example one imported from a bigger host) asks you to lower it before it starts.
+**Memory (GB)** is how much memory the guest sees. Ignis keeps 2 GB of the host's memory for itself, so a machine can be given at most the rest: the hint under the field says how much, and how much is free right now. A machine set higher than this host can give (for example one imported from a bigger host) asks you to lower it before it starts.
 
 Two more settings sit beside it with **Extended settings** on:
 
 * **Reservation**: **None** shares the host's memory with every other machine; the host hands it out as the guest uses it. **Reserve** claims all of it before the guest starts, and refuses to start the machine if the host cannot cover it. **Reserve and lock** also keeps it from ever being swapped out. A reserved machine takes a little longer to start
 * **Return freed memory**: memory the guest frees (after a large copy or a build, for example) goes back to the host while the machine runs. **Automatic** does this for Linux guests; **On** and **Off** decide it for this machine. A Windows guest needs the virtio balloon driver for it. It is never used with a reservation or with a passed-through PCI device; the hint under the field says what applies to this machine
 
-How the host itself makes its memory go further (compressed swap, and merging identical memory of several machines) is on **System › Kernel & memory**. See [System › Kernel & memory](system.md#kernel--memory).
+How the host itself makes its memory go further (compressed swap, and merging identical memory of several machines) is on **Settings › Kernel & memory**. See [Kernel & memory](system.md#kernel--memory).
 
 ### BIOS or UEFI
 
@@ -89,7 +89,7 @@ Windows 11 installs without any workaround:
 
 A new machine gets fast virtio devices, and Windows has no drivers for them. The Windows installer then shows **no disk to install to**. That is not a fault:
 
-1. Download the virtio-win ISO (the **?** of the editor links to it) and upload it to **Storage › ISOs**
+1. Download the virtio-win ISO (the **?** of the editor links to it) and upload it to **Files › ISOs**
 2. Add it as a second drive with **Add drive** on **Storage & Boot**
 3. In the Windows installer choose **Load driver** and pick `vioscsi` from that drive for the disk
 4. After the installation, install everything on the drive: the network driver, the balloon driver and the guest agent
@@ -99,7 +99,7 @@ A new machine with a Windows **Guest OS** starts with exactly that: its disk on 
 ## Installing an operating system
 
 1. Start the machine with the ISO in its CD/DVD drive
-2. Press **Display** to open its screen and install as on a real PC
+2. Press **Screen** to open its screen and install as on a real PC
 3. When the installation is done, remove the ISO from the drive in the editor, or leave the drive empty
 
 A running machine's menu has **CD/DVD drives**: insert an ISO, change it or eject it without stopping the machine. Only the drives the machine was started with can take a disc.
@@ -108,7 +108,7 @@ Install the **guest agent** in every machine if you can (on Linux the package is
 
 ## The screen in the browser
 
-**Display** opens the machine's screen in a window of its own. Its toolbar has **Send Ctrl+Alt+Del**, **Fit to window**, the keyboard layout of the machine (pick one when it differs from yours, so what you type arrives as typed), **Shut down**, **Reset**, **Power off** and **Reconnect**. If your browser blocks the window, allow pop-ups for your Ignis address.
+**Screen** opens the machine's screen in a window of its own. Its toolbar has **Send Ctrl+Alt+Del**, **Fit to window**, the keyboard layout of the machine (pick one when it differs from yours, so what you type arrives as typed), **Shut down**, **Reset**, **Power off** and **Reconnect**. If your browser blocks the window, allow pop-ups for your Ignis address.
 
 The screen can only be opened by someone signed in to Ignis who may use that machine's console.
 
@@ -119,7 +119,7 @@ The buttons on a card show their icon; rest the pointer on one to see its name.
 | Button | What it does |
 | :-- | :-- |
 | **Start** | Starts the machine |
-| **Display** | Opens its screen |
+| **Screen** | Opens its screen |
 | **Shut down** | Asks the guest to shut down cleanly, through the guest agent or the power button |
 | **Edit** | Opens the editor (the machine has to be stopped to change it) |
 | **…** | The menu with the rest: **Power off**, **Reset**, **Pause** and **Resume**, **CD/DVD drives**, **Snapshots**, **Clone**, **Export JSON**, **Export OVA**, **Reset firmware**, the **Serial console** or **QEMU log**, **Delete**. A right-click on the card opens it too |
@@ -143,7 +143,7 @@ A **snapshot** keeps a machine's disks as they are, so you can go back to that m
 > [!IMPORTANT]
 > A snapshot is not a backup: it lives in the same file on the same host. For a real backup, use **Export OVA** or a backup task.
 
-A **backup** is a complete copy of the machine as an `.ova` file in a folder you choose, ideally on another volume or disk. Make them on a timetable on the **Schedules** page with the action **Back up as an OVA**, and Ignis deletes old ones by count, age or size. A running machine is shut down for its backup and started again afterwards. See [System › Schedules](system.md#schedules).
+A **backup** is a complete copy of the machine as an `.ova` file in a folder you choose, ideally on another volume or disk. Make them on a timetable on the **Schedules** page with the action **Back up as an OVA**, and Ignis deletes old ones by count, age or size. A running machine is shut down for its backup and started again afterwards. See [Schedules](system.md#schedules).
 
 **Backup & Sync** can also back up your machines' folders elsewhere; see [Backup & Sync](apps/backup-sync.md).
 
@@ -184,7 +184,7 @@ A machine can drive a real device directly:
 
 A device you pass through is taken from Ignis while the machine runs and given back when it stops. Do not pass through the disk controller that holds Ignis's own disks.
 
-**Host devices**, the entry below the machine list on **Virtual Machines**, lists every PCIe and USB device of the host with its **Device group** and its state, and shows which devices can be given to a machine **On its own** and which only together with others (**Moves with others**). **Only those on their own** hides the rest. **Use in VM** and **Return to host** let you test that a device can be taken, without starting a machine. Where the Intel graphics card can split itself (SR-IOV), **Graphics card for several machines** above the list shares it: turn it on, choose the number of parts, restart, and give each machine one part in its settings. It is off by default, and Ignis shows what works less well with it before you turn it on.
+**Host devices**, the entry below the machine list on **VMs**, lists every PCIe and USB device of the host with its **Device group** and its state, and shows which devices can be given to a machine **On its own** and which only together with others (**Moves with others**). **Only those on their own** hides the rest. **Use in VM** and **Return to host** let you test that a device can be taken, without starting a machine. Where the Intel graphics card can split itself (SR-IOV), **Graphics card for several machines** above the list shares it: turn it on, choose the number of parts, restart, and give each machine one part in its settings. It is off by default, and Ignis shows what works less well with it before you turn it on.
 
 <img alt="Host devices on Virtual Machines: the card for sharing an Intel graphics card, switched off, above the PCI devices of the host with their device groups" src="../assets/guide/passthrough.png" width="100%">
 
@@ -209,7 +209,7 @@ With the **Media Runtime** app installed (most apps that need graphics bring it)
 
 * Open the **QEMU log** from the machine's menu. It names what was missing: usually a disk image, a network or a passthrough device the host still holds
 * A black screen with a graphics card passed through means the guest draws on the card's own monitor. Set **Display** on the Passthrough tab to keep the browser console as well
-* If everything is slow, check on the **Info** page that KVM is available (virtualisation turned on in the BIOS)
+* If everything is slow, check under **Settings › Host check** that KVM is available (virtualisation turned on in the BIOS)
 
 More in [Troubleshooting](troubleshooting.md).
 

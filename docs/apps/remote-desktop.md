@@ -6,7 +6,7 @@ Reach the PCs, servers and virtual machines on your network in the browser, over
 
 ## Installing
 
-Install **Remote Desktop** from the [Extensions](../apps.md) page. It requires the [Display Runtime](display-runtime.md), the screen the connections run on; the Extensions page installs it with Remote Desktop.
+Install **Remote Desktop** from the [All apps](../apps.md) page. It requires the [Display Runtime](display-runtime.md), the screen the connections run on; the **All apps** page installs it with Remote Desktop.
 
 To use Remote Desktop, an account needs the **Graphical console** permission (see [Users](../users.md)).
 
@@ -59,7 +59,7 @@ The **?** on the page has the full help.
 - **Linux servers** with xrdp over RDP, **Linux desktops** and a **Mac's screen sharing** over VNC.
 - **A terminal** on a Linux or Unix computer, your router or a switch over SSH.
 - **Wake-on-LAN**: enter the computer's MAC address in the connection, and a **Wake** button appears. It sends a wake-up packet on every network of your Ignis box, so a PC that is off can be started before you connect. Wake-on-LAN must be switched on in that PC's firmware (BIOS/UEFI), and the PC can take a minute to start.
-- **Your Ignis machines** need no connection here: their console is on the [Virtual Machines](../machines.md) page.
+- **Your Ignis machines** need no connection here: their console is on the [VMs](../machines.md) page.
 
 The remote computer is reached from your Ignis box, not from your browser. So when you are away and signed in to Ignis, you can still reach the "Office PC" at home. The screen comes to your browser on its own port (6176 unless you change it); for use from outside your home network, see [Display Runtime](display-runtime.md).
 
@@ -68,7 +68,7 @@ The remote computer is reached from your Ignis box, not from your browser. So wh
 - A connection that nobody has watched for the idle time ends by itself. So does one whose program ends, for example when you sign out of Windows.
 - A connection can only reach its own computer and port, nothing else on your network (also over IPv6).
 - Opening the same connection again in a second tab takes over your earlier one.
-- If the page says Remote Desktop runs on the Display Runtime, install or start the Display Runtime on the Extensions page.
+- If the page says Remote Desktop runs on the Display Runtime, install or start the Display Runtime on the **All apps** page.
 - Saved passwords and keys are stored encrypted. Your connections and the app's settings stay when you uninstall the app.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

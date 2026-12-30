@@ -6,7 +6,7 @@ Audio Station plays your music collection: by album, artist, genre and folder, w
 
 ## Installing
 
-Install Audio Station from the [Extensions](../apps.md) page.
+Install Audio Station from the [All apps](../apps.md) page.
 
 - **Requires:** the [Media Runtime](media-runtime.md), for reading and converting music and for the one DLNA server that Video Station, Audio Station and Photos share. It is installed with Audio Station.
 - **Works better with:** [Drive](drive-shares.md), for sharing albums and playlists by link.
@@ -88,4 +88,4 @@ With [Drive](drive-shares.md) installed, **Share** on an album or playlist makes
 - **Rescan the music library** can be put on the **Schedules** page. Back up the music folders themselves with [Backup & Sync](backup-sync.md).
 - Updates keep everything. **Uninstall** keeps everyone's playlists, favourites, play counts, radio stations and lyrics, and the settings; installing Audio Station again uses them.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

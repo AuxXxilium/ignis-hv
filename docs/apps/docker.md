@@ -6,9 +6,9 @@ Docker runs containers on your Ignis: self-hosted apps such as Home Assistant, a
 
 ## Installing
 
-Install **Docker** from the [Extensions](../apps.md) page. It needs no other app. The package includes:
+Install **Docker** from the [All apps](../apps.md) page. It needs no other app. The package includes:
 
-* **Docker**: Docker Engine with Compose and buildx, in Docker's own release. It is updated on its own when Docker ships a fix, apart from Ignis. It has no page of its own: once installed, the **Containers** page appears, and **Open** on the Extensions page leads there.
+* **Docker**: Docker Engine with Compose and buildx, in Docker's own release. It is updated on its own when Docker ships a fix, apart from Ignis. It has no page of its own: once installed, the **Containers** page appears, and **Open** on the **All apps** page leads there.
 * **1-Click**: the **1-Click** tab of the **Containers** page. It has no sidebar entry; old links and bookmarks to App Station open this tab.
 
 One switch turns the whole package on or off, updates and removes it. Docker starts by itself once installed.
@@ -47,13 +47,13 @@ Each 1-Click app has its own web address on its own port, for example Jellyfin a
 ## Good to know
 
 * Containers share the host's kernel. They are lighter than virtual machines and less isolated. Use a [virtual machine](../machines.md) for another operating system or real isolation.
-* **Docker is not running**: turn the Docker package on under Extensions. **Install** on the 1-Click tab stays greyed out until Docker runs.
+* **Docker is not running**: turn the Docker package on under **All apps**. **Install** on the 1-Click tab stays greyed out until Docker runs.
 * **port … is not free**: another app or service holds that port. Choose another under **Options**. Plex (32400) and Home Assistant (8123) use the host's network and cannot move to another port.
 * **Partly running**: one of the app's containers stopped. Press **Start** again and read that container's log on the **Containers** tab.
-* The 1-Click apps speak plain HTTP on their own ports. With the firewall on, their ports are open on your home network, and on an adapter facing the internet only if you switch that on for the app under **Network & Firewall › Firewall › Access**. Do not open an app to the internet unless it is ready for that.
+* The 1-Click apps speak plain HTTP on their own ports. With the firewall on, their ports are open on your home network, and on an adapter facing the internet only if you switch that on for the app under **Network › Protection**. Do not open an app to the internet unless it is ready for that.
 * The **Image store** card, behind the gear on the **Containers** page, can move Docker's images, containers and volumes to a storage volume. The new store starts empty: nothing is copied, and the old one stays until you remove it.
 * Disabling or uninstalling Docker stops it and leaves everything in place. Images, containers, volumes, compose projects and the 1-Click apps' data are all there again when you enable it, and a system update keeps them too.
 * To reach a container under a web address of its own name instead of its port, add a website of the type **Reverse proxy** in [Web Station](web-mail.md).
 * To clean up regularly, add the task **Clean up unused images** on the **Schedules** page. It removes images left over by updates, or every image no container uses, and optionally the build cache. Containers, volumes and networks are never touched.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

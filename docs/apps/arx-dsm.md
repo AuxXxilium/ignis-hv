@@ -1,18 +1,18 @@
 # 🗄️ Arx DSM
 
-Sets up virtual machines that run Synology DSM with the [Arx](https://github.com/AuxXxilium/arx) loader, and keeps their loader up to date. Use it for Synology's own apps in a virtual machine beside Ignis. The machines it makes are ordinary Ignis machines: they also show on the **Virtual Machines** page, where you start, stop and edit them like any other.
+Sets up virtual machines that run Synology DSM with the [Arx](https://github.com/AuxXxilium/arx) loader, and keeps their loader up to date. Use it for Synology's own apps in a virtual machine beside Ignis. The machines it makes are ordinary Ignis machines: they also show on the **VMs** page, where you start, stop and edit them like any other.
 
 <img alt="Arx DSM: four DSM machines, one with a loader update" src="../../assets/screenshots/apps/dsm.png" width="100%">
 
 ## Installing
 
-Install **Arx DSM** from the [Extensions](../apps.md) page, in the **Misc** group. It needs nothing else. A DSM machine needs at least 4 GB of memory and room for its data disks.
+Install **Arx DSM** from the [All apps](../apps.md) page, in the **Apps** group. It needs nothing else. A DSM machine needs at least 4 GB of memory and room for its data disks.
 
 To create DSM machines, an account must be allowed to create machines and disks (see [Users](../users.md)).
 
 ## First steps
 
-1. Open **Arx DSM** in the sidebar, under **Misc**.
+1. Open **Arx DSM** in the sidebar, under **Apps**.
 2. Under **New DSM machine**, give it a **Name**, the **Processor threads** and the **Memory (GB)**.
 3. Pick the **Model**. The models are grouped by platform, the recommended one first. The note under the form says what the model is, for example how many threads DSM uses on it and which DSM version it installs.
 4. Pick the **Network**: a bridge puts DSM on your network like a real NAS (see [Network](../network.md)); **NAT (reachable only through Ignis)** works without one.
@@ -38,16 +38,16 @@ The **?** on the page has the full help.
 
 ## Adding disks later
 
-Whole physical disks are added afterwards on the [Virtual Machines](../machines.md) page: open the machine's **Edit** and add them with **Physical disk**. Switch on **The disk itself (model, serial, S.M.A.R.T.)** for each, so DSM sees the disk's real model and serial number and reads its S.M.A.R.T. values and temperature, and can watch its own disks as on a real Synology. NVMe disks are always emulated.
+Whole physical disks are added afterwards on the [VMs](../machines.md) page: open the machine's **Edit** and add them with **Physical disk**. Switch on **The disk itself (model, serial, S.M.A.R.T.)** for each, so DSM sees the disk's real model and serial number and reads its S.M.A.R.T. values and temperature, and can watch its own disks as on a real Synology. NVMe disks are always emulated.
 
 ## Good to know
 
 - Without an **Arc Patch** model, the machine gets a random serial number and MAC address, and Synology's online services (QuickConnect, DDNS, push notifications) do not work with it. The models marked **Arc Patch** have a fixed identity those services accept.
 - A wrong tweak can stop DSM from starting. Turn one on only if you know your hardware needs it. If it happens, switch it off in the loader's setup page (port 7080 of the machine's address) and build the loader again.
 - If a machine says **The loader is waiting in its setup (port 7080)**, open port 7080 of the machine's address in a browser and finish there.
-- If DSM does not come up, the machine's log on the **Virtual Machines** page shows the loader's progress and why.
+- If DSM does not come up, the machine's log on the **VMs** page shows the loader's progress and why.
 - A setup that fails removes the disks it made; the reason is in **Recent activity**.
 - Back up a machine like any other virtual machine, or with DSM's own backup tools inside it.
-- Uninstalling Arx DSM leaves the machines and their disks as they are. Their cards on **Virtual Machines** then say the app is not installed, and installing it again picks them up.
+- Uninstalling Arx DSM leaves the machines and their disks as they are. Their cards on **VMs** then say the app is not installed, and installing it again picks them up.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

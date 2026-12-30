@@ -1,23 +1,24 @@
-# ⚙️ System
+# ⚙️ Settings and monitoring
 
-The settings of Ignis itself, and the pages that show what the host is doing: **System**, **Monitor**, **Schedules**, the bell and **Info**.
+The settings of Ignis itself, and the pages that show what the host is doing: **Settings**, **Monitor**, **Schedules** and the bell.
 
-## The System page
+## The Settings page
 
-**System** (in the **Host** group) lists its parts in a second column beside the sidebar: **Name & access**, **Time**, **Services**, **Kernel & memory**, **Tuning**, **Email & notifications**, **API**, **Single sign-on**, **Link**, **Backup & move**, **Update** and **Terminal**. Which of them an account sees follows its permissions. Ignis's own network addresses and **Sign-in protection** are under **Network & Firewall** (see [Network](network.md)).
+**Settings** (in the **This device** group) lists its parts in a second column beside the sidebar: **General**, **Time**, **Notifications**, **Updates**, **Performance** and **About**, and under **Advanced** **Services**, **Logs**, **Drivers**, **Host check**, **Kernel & memory**, **Single sign-on**, **API**, **Link** and **Terminal**. Which of them an account sees follows its permissions. Networks, remote access and **Sign-in protection** are on the **Network** page (see [Network](network.md)), and the settings backup is on the **Backup** page.
 
-### Name & access
+### General
 
 <img alt="Settings › General: the hostname, uploads and shortlinks" src="../assets/guide/system-host.png" width="100%">
 
-What this appliance is called, and where its interface answers:
-
 * **Hostname**: the name Ignis answers to on your network. **Change the hostname** applies it at once
-* **Web interface ports**: **HTTP port** (8080 on a new install; it only sends the browser on to HTTPS) and **HTTPS port** (8443). A changed port is used a moment after saving, and the card says where to reconnect
 * **Uploads**: **Largest upload**, the biggest single file the interface takes (an ISO, a system update, an app package). 4 GB unless you choose otherwise
-* **Shortlinks**: short addresses of your own that open a page straight away: a name such as `photos` after your Ignis address (`https://192.168.1.10:8443/photos`) opens Photos, `/download` could open Download Station. **+** adds one
-* **Dynamic DNS**: a host name that always points at your public internet address, even when your provider changes it. Pick the provider (ArcDNS.tech is free for Ignis, and DuckDNS, No-IP, Dynu, deSEC, Cloudflare, Namecheap and others are ready to pick), enter the name and its password or token. Your router still has to forward the ports
-* **Certificate**: the web interface's certificate, made by Ignis's own certificate authority. Download the authority (the download button on the card) and install it once on each device, and the browser trusts Ignis without a warning. The **?** says how for Windows, macOS, iPhone and iPad, Android, Linux and Firefox. This authority can only vouch for private addresses and local names, never for a website on the internet. A certificate from Let's Encrypt renews itself 30 days before it ends; when a renewal fails, the bell says so and it is tried again every 12 hours
+* **Shortlinks**: short addresses of your own that open a page straight away: a name such as `photos` after your Ignis address (`https://192.168.1.10:8443/photos`) opens Photos. **+** adds one
+
+The web interface's ports, the certificate and Dynamic DNS are under **Network › Remote access**:
+
+* **Web interface ports**: **HTTP port** (8080 on a new install; it only sends the browser on to HTTPS) and **HTTPS port** (8443)
+* **Dynamic DNS**: a host name that always points at your public internet address, even when your provider changes it. Pick the provider (ArcDNS.tech is free for Ignis, and many others are ready to pick), enter the name and its password or token. Your router still has to forward the ports
+* **Certificate**: made by Ignis's own certificate authority. Download the authority and install it once on each device, and the browser trusts Ignis without a warning. The **?** says how for each system. This authority can only vouch for private addresses and local names, never for a website on the internet. A certificate from Let's Encrypt renews itself; when a renewal fails, the bell says so and it is tried again
 
 ### Time
 
@@ -43,7 +44,7 @@ Settings of the kernel and how the host uses its memory, for the whole host.
 
 How much memory a single machine gets, and whether it gives freed memory back, is set in the machine editor; see [Machines › Memory](machines.md#memory).
 
-### Tuning
+### Performance
 
 The processor and the fans, as two views.
 
@@ -61,7 +62,7 @@ The clock speeds as they are now, and how long the cores ran at each, are on the
 
 **Fans**: for the fans the mainboard lets Ignis drive: **Automatic** leaves them to the board, **Fixed speed** runs a fan at one speed, and **Temperature curve** follows the hottest sensor or one you pick. **Measure** finds where a fan stalls. **Hand back to the board**, there while Ignis drives the fans, returns to **Automatic**. Ignis never stops a fan, and gives every fan back to the board when the temperature passes its limit or a sensor stops reporting.
 
-### Email & notifications
+### Notifications
 
 * **Mail server**: the server Ignis sends email through (sign-in codes, alerts). Pick your provider (Gmail, Outlook, iCloud, GMX, web.de, Yahoo) and the server settings fill in; add your address and an app password. With the Mail Server of Web & Mail installed, **This appliance's Mail Server** sets it up in one step. **Send a test email** checks it
 * **Send notifications by email**: to one address
@@ -87,33 +88,36 @@ Sign in to your own apps with your Ignis account: Ignis becomes the sign-in of a
 
 ### Link
 
-Linked Ignis hosts show each other's machines and can start and stop them, so one browser tab manages them all.
+Linked Ignis hosts can be looked after from one of them. To link two:
 
-1. On the host to be added, open **Link** and press **Show link code**. The code works once and for ten minutes
+1. On the host to be added, open **Settings › Link** and press **Show link code**. The code works once and for ten minutes
 2. On the other host, press **Link a host** and enter the first host's address and the code
 
-The clocks of the hosts must agree within five minutes (keep **Time** on automatic).
+The clocks of the hosts must agree within five minutes (keep **Time** on automatic). The page has three views:
 
-**High availability** gives a machine a standby copy on a second host. Its host copies it there on a timetable (**Copy every (s)**), and if the host stops answering for the time you set, the standby starts the last copy. **Move** shuts a machine down, makes a last copy and starts it on the standby. It needs SSH switched on on every host, and three votes: a third linked host, or a **witness** address every host can always reach (your router by default). A machine with a passed-through device or a whole disk cannot be protected. Whatever a machine wrote after its last copy is lost when the standby takes over.
+* **Hosts**: every linked host with its version, updates, machines, storage and health. Pick one, or press **Manage**, to update or restart it, look after its apps, machines, containers and services, and read its alerts and log. **Open** opens its interface. You need an account of the same name there, with the rights for what you do
+* **Replication**: copies shares and machines to a linked host on a timetable. It also shows what other hosts copy here
+* **High availability**: gives a machine a standby copy on a second host. If its host stops answering for the time you set, the standby starts the last copy. **Move** shuts a machine down, makes a last copy and starts it on the standby. It needs SSH switched on on every host, and three votes: a third linked host, or a **witness** address every host can always reach (your router by default). A machine with a passed-through device or a whole disk cannot be protected. Whatever a machine wrote after its last copy is lost when the standby takes over
 
-### Backup & move
+### Settings backup
 
-Everything that makes this appliance what it is, its settings, in one file:
+**Backup › Move** keeps everything that makes this appliance what it is, its settings, in one file:
 
 * **Back up the settings** downloads the file. Give it a passphrase and it is encrypted with it (AES-256; without the passphrase it cannot be restored); without one, anyone with the file can read the password hashes and keys in it. **Keep a copy here** keeps one on the appliance too. The last five copies are kept, and one is made before every restore
 * **Restore or move here** takes a backup file. **Restore** puts everything back as it was, for this appliance or one rebuilt on the same hardware; machines, networks and tasks made since are kept. **Move to this machine** is for new hardware: the network, storage volumes, CPU policy, link and licence of the new machine stay as they are. Either one is applied at the next restart
-* **Move machines** sends machines over the network to a host linked under **Link**
+* **Move machines** sends machines over the network to a host linked under **Settings › Link**
 
-### Update
+### Updates
 
 <img alt="Settings › Updates: everything is up to date" src="../assets/guide/system-update.png" width="100%">
 
-* **Published updates** says whether a newer Ignis is out. **Download and stage** fetches it with a progress bar, checks it and unpacks it beside the running system. Your machines keep running, and you can still **Discard** it
-* **Apply and reboot** restarts Ignis into the new version. It becomes the default only if it comes all the way up; if it does not, the next restart brings back the old one
-* **Check automatically** asks for new releases every few hours up to once a week and tells you under the bell. Nothing is installed without you
-* Whether the apps are updated after a system update is set in the gear of the **Extensions** page (see [Apps](apps.md#updates-of-apps))
+* The top of the page says whether everything is up to date. **Look for updates** asks now
+* **Download** fetches a new Ignis, checks it and unpacks it beside the running system. Your machines keep running, and you can still **Discard** it
+* **Restart now** restarts Ignis into the new version. If it does not come all the way up, the next restart brings back the old one
+* **Update all apps** updates your apps (see [Apps](apps.md#updates-of-apps))
+* The **gear** sets what happens by itself, such as looking for new releases. Ignis itself is never installed without you
 * **Go back to this version** restarts into the previous system, which is kept for one update. Once you are happy with an update you can remove it to free the space
-* **Install an update** takes an update file from your computer or from an address instead
+* An update file from your computer or from an address can be installed too
 
 Your settings, passwords, SSH keys and the host name are carried over. Machines, disk images, networks, users and app data are never touched by an update. An update needs about 900 MB free on the system volume.
 
@@ -125,7 +129,7 @@ Your settings, passwords, SSH keys and the host name are carried over. Machines,
 
 <img alt="Monitor: whether all readings are normal, every processor thread, memory, the graphics cards and the network" src="../assets/guide/monitor.png" width="100%">
 
-**Monitor** (first in the **Host** group) shows what the host is doing right now, read every five seconds while the page is on screen. Everyone signed in can open it.
+**Monitor** (in the **This device** group) shows what the host is doing right now, read every five seconds while the page is on screen. Everyone signed in can open it.
 
 * **CPU**: every processor thread with its load and clock. One busy machine shows as one full bar, where an average would hide it
 * **Memory**: in use, cache and free. Swap that keeps moving means the machines were given more memory than the host has
@@ -146,7 +150,7 @@ The gear on a card leads to the page where what it shows is set.
 
 <img alt="Schedules: a nightly backup, a weekly snapshot, a disabled shutdown, the monthly data check and a compose update" src="../assets/guide/schedules.png" width="100%">
 
-**Schedules** (in the **Host** group) runs tasks at set times. **+** adds a task; **Templates** in the header has ready ones (**Snapshot each night**, **Back up each week**, **Check the data each month**). A task can:
+**Schedules** (in the **This device** group) runs tasks at set times. **+** adds a task; **Templates** in the header has ready ones (**Snapshot each night**, **Back up each week**, **Check the data each month**). A task can:
 
 * **Start** a machine, **shut it down**, **take a snapshot** or **back it up as an OVA** into a folder you pick
 * start, shut down, snapshot or back up an **LXC container**
@@ -167,18 +171,18 @@ The page also lists every other timer of the box, read-only, so everything that 
 
 The bell in the top bar collects Ignis's messages: an update that is out, a machine that started by itself, a finished upload or backup, a disk with errors, an address that was blocked. A number on the bell says how many are new. **Dismiss** removes one, **Clear all notifications** every one.
 
-Each account is told what its permissions cover: disk and storage warnings go to accounts with the storage permission, the firewall's self-check to network, scheduled tasks to schedules, extensions to extensions, updates, certificates and the rest of the hardware to system, and what an app reports to those who can open that app. Where messages also go by email or to a webhook is set on **System › Email & notifications** (above).
+Each account is told what its permissions cover: disk and storage warnings go to accounts with the storage permission, the firewall's self-check to network, scheduled tasks to schedules, extensions to extensions, updates, certificates and the rest of the hardware to system, and what an app reports to those who can open that app. Where messages also go by email or to a webhook is set on **Settings › Notifications** (above).
 
-## Info
+## About, Host check, Drivers and Logs
 
-**Info** (last in the **Host** group) shows what this Ignis can do on this host:
+These parts of **Settings** show what this Ignis can do on this host:
 
-* **What this QEMU can do** and **What this host can do**: whether virtualisation, passthrough and the other features are available. A missing host feature is usually a BIOS setting
-* **Bundled software**: the versions of what Ignis ships
-* **Driver Check**: every storage, network, WiFi, display and USB device with its driver, and for a device without one, why (and which app carries its driver, such as WiFi, Live TV or NVIDIA GPU)
-* **System log**: the log of this start, with search, and **Boot** for how the machine started
-* **Download logs**: one zip for a bug report, with passwords, keys, tokens, email addresses and serial numbers replaced. Look through it before you post it in public
-* **Copy report**: the versions and capabilities, for any bug report
+* **About**: this install and the versions of the software Ignis ships
+* **Host check**: whether virtualisation, passthrough and the other features are available. A missing host feature is usually a BIOS setting
+* **Drivers**: every storage, network, WiFi, display and USB device with its driver, and for a device without one, why (and which app carries its driver, such as WiFi, Live TV or NVIDIA GPU)
+* **Logs**: the log of this start, with search, and how the machine started. **Download logs** makes one zip for a bug report, with passwords, keys, tokens, email addresses and serial numbers replaced. Look through it before you post it in public
+
+**Copy report**, on **About** and **Host check**, copies the versions and capabilities for any bug report.
 
 ---
 

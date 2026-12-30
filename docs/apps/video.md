@@ -6,7 +6,7 @@ Video Station is your own streaming service for the movies, TV shows and home vi
 
 ## Installing
 
-Install Video Station from the [Extensions](../apps.md) page.
+Install Video Station from the [All apps](../apps.md) page.
 
 - **Requires:** the [Media Runtime](media-runtime.md), for details, artwork, subtitles, the player, converting (on the graphics card when there is one) and the DLNA server. It is installed with Video Station.
 - **Works better with:** [Drive](drive-shares.md), for sharing videos by link and converting files.
@@ -86,4 +86,4 @@ With [Drive](drive-shares.md) installed, **Share** on a video's page makes a lin
 - Back up the video folders themselves with [Backup & Sync](backup-sync.md).
 - Updates keep everything. **Uninstall** removes the index, the artwork, everyone's resume points and watched marks, and the settings, including the TMDB key. Your videos are not touched. The DLNA server's settings belong to the Media Runtime.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

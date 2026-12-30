@@ -6,7 +6,7 @@ Surveillance records your IP cameras on your Ignis box, without a cloud subscrip
 
 ## Installing
 
-Install Surveillance from the [Extensions](../apps.md) page.
+Install Surveillance from the [All apps](../apps.md) page.
 
 - **Requires:** the [Media Runtime](media-runtime.md), for recording, motion detection, stills and exports, on the graphics card instead of the processor when there is one. It is installed with Surveillance.
 - **Works better with:** the [Vision Runtime](vision.md), for recognising people, vehicles, faces and number plates.
@@ -61,4 +61,4 @@ On the **Cameras** tab, **Add alert** in the **Alerts** card chooses what to wat
 - Updates keep the cameras' settings, the **People** and **Plates** lists and the alert history; **Uninstall** removes them. Recordings and saved pictures stay after an uninstall; delete them yourself if you no longer want them.
 - On the **Schedules** page, Surveillance adds **Set recording**, **Recognition on or off** and **Alerts on or off**, for example to record only at night.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

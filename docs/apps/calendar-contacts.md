@@ -6,7 +6,7 @@ Calendar & Contacts keeps your calendars, tasks and contacts on your Ignis box a
 
 ## Installing
 
-Install Calendar & Contacts from the [Extensions](../apps.md) page. It needs no other app.
+Install Calendar & Contacts from the [All apps](../apps.md) page. It needs no other app.
 
 It works better with the Mail Server from [Web & Mail](web-mail.md): mailboxes can then sign in with their mail address and mail password, and Webmail shows their contacts.
 
@@ -76,4 +76,4 @@ After that it syncs every 15 minutes. **Sync now** runs at once, and **Disconnec
 - **Export** gives a **Calendar file (.ics)**, a **Contacts file (.vcf)** or a **Spreadsheet (CSV)**: an easy copy to keep elsewhere. **Import** takes `.ics`, `.vcf` and CSV exports from Google, Outlook and other apps (up to 32 MB).
 - **Delete** on a calendar or address book removes it with every entry, here and on every device that syncs it.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

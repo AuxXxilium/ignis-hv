@@ -6,7 +6,7 @@ Run Android apps on your Ignis box and use them in your browser: as a whole Andr
 
 ## Installing
 
-Install **Android Apps** from the [Extensions](../apps.md) page. It requires the [Display Runtime](display-runtime.md), the screen Android runs on; the Extensions page installs it with Android Apps.
+Install **Android Apps** from the [All apps](../apps.md) page. It requires the [Display Runtime](display-runtime.md), the screen Android runs on; the **All apps** page installs it with Android Apps.
 
 Android draws on an Intel or AMD graphics card when one is free. With an NVIDIA card or none, it draws on the processor: it works, just more slowly.
 
@@ -74,4 +74,4 @@ Only one Android runs on the box at a time. If someone else has it open, the scr
 - A system update and uninstalling Android Apps keep the Android systems, every user's apps and Android data, and the settings: installing it again brings them back.
 - Files Android apps save to a share belong to that share; back them up with it (see [Backup & Sync](backup-sync.md)).
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

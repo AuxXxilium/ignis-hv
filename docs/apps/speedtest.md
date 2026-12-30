@@ -6,7 +6,7 @@ Speedtest measures how fast your Ignis box's internet connection is: download, u
 
 ## Installing
 
-Install **Speedtest** from the [Extensions](../apps.md) page. It needs no other app. Its page is for accounts with the System permission.
+Install **Speedtest** from the [All apps](../apps.md) page. It needs no other app. Its page is for accounts with the System permission.
 
 Ookla's program is not part of the app. It is downloaded from Ookla when it is first needed (about 1.1 MB) and checked before every run.
 
@@ -34,9 +34,9 @@ To test regularly, add the task **Run a speed test** on the **Schedules** page. 
 * **Latency while loaded** much higher than **Ping** means the line's buffers fill up under load.
 * A scheduled test never accepts Ookla's terms itself. It fails until someone has run the first test on the page.
 * Only one test or download runs at a time. A test that has not finished after four minutes is stopped.
-* **The download failed**: Ignis could not reach Ookla. Check its internet access under **Network & Firewall › Networks**, and the DNS servers behind the gear there.
+* **The download failed**: Ignis could not reach Ookla. Check its internet access under **Network › Networks**, and the DNS servers behind the gear there.
 * A firewall that blocks outgoing connections to Ookla's servers makes every test fail.
 * Updates keep Ookla's program, the acceptance of its terms, the chosen server and the history. Uninstalling deletes them, so the next installation starts with the download and the terms again.
 * **Withdraw** takes back the acceptance. The program stays downloaded, but no test runs, scheduled or not, until someone accepts the terms again.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

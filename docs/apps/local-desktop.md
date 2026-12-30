@@ -6,12 +6,12 @@ The Ignis desktop on a monitor plugged into the box itself. You get the same des
 
 ## Installing
 
-Install **Local Desktop** from the [Extensions](../apps.md) page, in the **Apps** group. It requires:
+Install **Local Desktop** from the [All apps](../apps.md) page, in the **Apps** group. It requires:
 
 - the [Display Runtime](display-runtime.md), which draws the screen;
 - the [Web Runtime](web-runtime.md), which is the Chromium that shows the desktop.
 
-The Extensions page installs both with it. Its page is for accounts with the System permission.
+The **All apps** page installs both with it. Its page is for accounts with the System permission.
 
 ## First steps
 
@@ -47,4 +47,4 @@ The **?** on the page has the full help.
 - The Local Desktop starts again by itself when the box's certificate is renewed or the interface moves to another port.
 - Nothing of a sign-in is kept on the box's screen.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

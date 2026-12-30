@@ -6,7 +6,7 @@ Documents is a paperless archive. Scans, PDFs and photos of letters are read wit
 
 ## Installing
 
-Install **Documents** from the [Extensions](../apps.md) page. It brings the [Media Runtime](media-runtime.md) with it, which it uses to read pictures and scans.
+Install **Documents** from the [All apps](../apps.md) page. It brings the [Media Runtime](media-runtime.md) with it, which it uses to read pictures and scans.
 
 It works better with [Drive & Shares](drive-shares.md): the archive lives in a share, and Drive's viewer shows office files and Markdown inside Documents. You need at least one share before you can start.
 
@@ -59,4 +59,4 @@ A document belongs to the user who added it. Its owner can share it with other u
 * The archive folder holds each document twice: the file as it came (**Originals**) and the searchable PDF (**Searchable**), by year, named with the document's number and title. As it is a share, [Backup & Sync](backup-sync.md) backs it up and Drive shows it.
 * Removing the app keeps the index (the text, the filing, who sees what).
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

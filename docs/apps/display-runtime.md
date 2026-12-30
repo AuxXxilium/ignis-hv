@@ -6,7 +6,7 @@ The screen the Web Browser, Windows Apps, Android Apps, Remote Desktop and the [
 
 ## Installing
 
-You rarely add it yourself: it is installed with the apps that need it, from the [Extensions](../apps.md) page, where it is listed in the **Runtimes** group.
+You rarely add it yourself: it is installed with the apps that need it, from the [All apps](../apps.md) page, where it is listed under **Runtimes**.
 
 - It requires the [Media Runtime](media-runtime.md), which is installed with it. The graphics drivers it draws with (Mesa for OpenGL and Vulkan) live there, once for every app.
 - With an NVIDIA graphics card, also install [NVIDIA GPU](nvidia.md) (or [NVIDIA GPU Legacy](nvidia.md#nvidia-gpu-legacy) for an older card): without it, NVIDIA cards are not used for drawing.
@@ -39,11 +39,11 @@ On your home network you need to do nothing. For use from outside, forward the p
 
 ## Good to know
 
-- The runtime is built for each Ignis release. After an Ignis update, the Extensions page brings the one for the new release.
+- The runtime is built for each Ignis release. After an Ignis update, the **All apps** page brings the one for the new release.
 - While the Display Runtime is off or removed, the Web Browser, Windows Apps, Android Apps, Remote Desktop and the Local Desktop cannot start a session.
 - A session drawn on the processor works, but uses processor time and is slower with video and 3D.
 - With Intel SR-IOV, the host keeps the physical card while its virtual parts go to machines, so that card stays usable here.
 - Each app screen can be shown only in the page of the app that started it, to a signed-in user. The picture is encrypted on its way to your browser.
 - It stores nothing of yours, so removing it removes only programs.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

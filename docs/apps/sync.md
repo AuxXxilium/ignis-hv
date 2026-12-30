@@ -6,7 +6,7 @@ Ignis Sync keeps folders the same on your Ignis, your phones and your computers.
 
 ## Installing
 
-Install **Ignis Sync** from the [Extensions](../apps.md) page. It needs nothing else.
+Install **Ignis Sync** from the [All apps](../apps.md) page. It needs nothing else.
 
 On each phone or computer you want to sync, install a Syncthing app:
 
@@ -68,4 +68,4 @@ When a device offers a folder of its own, a notice **… offers the folder …**
 * Updates and **Uninstall** keep Ignis's identity (its device ID and key), its pairings and its settings: paired devices still know your Ignis, and installing again brings back the same ID.
 * **Remove** on a folder or a device never deletes files, on Ignis or on the devices.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

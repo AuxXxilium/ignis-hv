@@ -6,7 +6,7 @@ AdGuard Home blocks ads, trackers and other unwanted sites for every device on y
 
 ## Installing
 
-Install **AdGuard Home** from the [Extensions](../apps.md) page. It needs no other app. Its page is for accounts allowed to start and stop host services.
+Install **AdGuard Home** from the [All apps](../apps.md) page. It needs no other app. Its page is for accounts allowed to start and stop host services.
 
 AdGuard Home answers DNS on port 53. If another DNS server on Ignis already uses that port, it cannot start there (see [Good to know](#good-to-know)).
 
@@ -52,10 +52,10 @@ On the **Schedules** page, AdGuard Home offers two tasks: **Protection on or off
 
 * While AdGuard Home is stopped, devices that use only it cannot look up any name, also while Ignis restarts.
 * A device whose ads are not blocked is not asking AdGuard Home. Check its DNS server and look for it in the **Query log**. A browser with its own secure DNS switched on goes around any DNS server on your network.
-* **port 53 is in use by dnsmasq**: turn dnsmasq off under **System › Services**, then enable AdGuard Home again. If another program answers DNS on a network card, untick that card under **Network adapters**.
+* **port 53 is in use by dnsmasq**: turn dnsmasq off under **Settings › Services**, then enable AdGuard Home again. If another program answers DNS on a network card, untick that card under **Network adapters**.
 * AdGuard Home and Web Station's DNS server can run side by side, each on its own network card. On the cards AdGuard Home keeps, lookups for your Web Station domains are passed on to Web Station.
 * While AdGuard Home is not running, the page shows only **Network adapters**, **AdGuard's own interface** and **AdGuard Home program**, because a taken port or card is the usual reason it does not start.
 * AdGuard's own interface reaches more than this page and speaks plain HTTP unless you switch encryption on in its own settings. Leave **Reachable from the network** off if you do not use it, and never open its port to the internet.
-* Updates keep the settings, query log, statistics and block lists. **Uninstall** on the Extensions page deletes all of it.
+* Updates keep the settings, query log, statistics and block lists. **Uninstall** on the **All apps** page deletes all of it.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

@@ -4,7 +4,7 @@ Chat & Calls brings messages, pictures and files, in twos or in groups, and voic
 
 ## Installing
 
-Install **Chat & Calls** from the [Extensions](../apps.md) page. It needs no other app.
+Install **Chat & Calls** from the [All apps](../apps.md) page. It needs no other app.
 
 Every Ignis user already has a chat account: it is made the first time they open Chat, or someone writes to them. They sign in with their Ignis sign-in. To add people, create Ignis users on the **Users** page (see [Users](../users.md)). Nobody without an Ignis account can join.
 
@@ -31,7 +31,7 @@ The **?** on the page opens its help. The settings sit behind the gear beside it
 * **The Ignis app**: its **Chat** tab has the same conversations and calls, on phones and computers.
 * **A new browser or device**: your messages are locked there until you trust it. On the new one choose **Approve from another device**: it shows a QR code and 16 numbers. On a device you already use, open the gear, choose **Add a device**, and scan the code or type the numbers. Or enter your recovery key on the new one. After that it keeps the key, and signing in to Ignis there shows your messages without asking.
 * **Element, FluffyChat and other Matrix apps** can show your conversations too. Open the gear: under **Other chat apps** you find the **Homeserver** address and your **User name**. Depending on your Ignis, they sign in with a password you make there with **Make a password** (shown only once; a new one signs the other apps out), or with what you chose in your profile under **Sign-in for other apps**. Enter your recovery key in those apps as their Security Key to read older messages.
-* Phone apps accept only a trusted certificate: give Ignis one under **System › Name & access**, or they cannot connect.
+* Phone apps accept only a trusted certificate: give Ignis one under **Network › Remote access**, or they cannot connect.
 * **Calls** go straight between your device and Ignis: on your network, over the [VPN](vpn.md), or anywhere Ignis's ports TCP 7881 and UDP 7882 can be reached. The firewall opens them while Chat runs. Calls work in the browser and the Ignis app only, not in other Matrix apps.
 
 ## Good to know
@@ -43,4 +43,4 @@ The **?** on the page opens its help. The settings sit behind the gear beside it
 * Messages, pictures, files and calls are end-to-end encrypted on your devices. Ignis forwards only what it cannot read: a stolen disk, a backup, other users and admins see nothing. Ignis never holds your key.
 * Uninstalling Chat & Calls keeps the conversations.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

@@ -6,7 +6,7 @@ The base of everything media and graphics, installed once instead of in every ap
 
 ## Installing
 
-You do not need to add it yourself. It is installed by itself with the first app that needs it, from the [Extensions](../apps.md) page. It is listed there in the **Runtimes** group.
+You do not need to add it yourself. It is installed by itself with the first app that needs it, from the [All apps](../apps.md) page. It is listed there under **Runtimes**.
 
 These apps use it: [Video Station](video.md), [Audio Station](audio.md), [Photos](photos.md), [Documents](documents.md), [Live TV](live-tv.md), [Surveillance](surveillance.md), [Drive](drive-shares.md), [Web & Mail](web-mail.md) and the [Display Runtime](display-runtime.md).
 
@@ -42,8 +42,8 @@ See [Virtual Machines](../machines.md) for the machine editor.
 ## Good to know
 
 - The apps above require it, so keep it installed while you use any of them. While it is off, recording in Surveillance and converting in Video Station, Photos and the others stop, the app screens draw on the processor, and machines lose the **VirtIO GPU (3D)** display.
-- The 3D part fits only the Ignis release it was built for. After an Ignis update, **VirtIO GPU (3D)** is off until the Media Runtime for the new release is installed from the Extensions page; FFmpeg keeps working meanwhile.
+- The 3D part fits only the Ignis release it was built for. After an Ignis update, **VirtIO GPU (3D)** is off until the Media Runtime for the new release is installed from the **All apps** page; FFmpeg keeps working meanwhile.
 - An update applies to the next conversion that starts; one already running, such as a camera recording, carries on.
 - It holds no data of yours, only the programs and libraries the apps use, and the DLNA server's settings.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

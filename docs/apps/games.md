@@ -6,7 +6,7 @@ Game Servers runs dedicated servers for multiplayer games on your Ignis: Minecra
 
 ## Installing
 
-Install **Game Servers** from the [Extensions](../apps.md) page. It requires [Docker](docker.md), because every server runs as a container; the Extensions page installs Docker with it.
+Install **Game Servers** from the [All apps](../apps.md) page. It requires [Docker](docker.md), because every server runs as a container; the **All apps** page installs Docker with it.
 
 Setting up a server downloads the game, so Ignis needs internet access. Game servers can use a lot of memory: the wizard suggests a memory limit for each game.
 
@@ -49,7 +49,7 @@ For friends outside your home, forward the server's ports on your router (`192.1
 
 * Minecraft keeps running during a backup. Games that cannot be copied while running are stopped for it and started again.
 * Creating a Minecraft server accepts the Minecraft EULA.
-* **No Docker** in the header: install and turn on [Docker](docker.md) on the Extensions page.
+* **No Docker** in the header: install and turn on [Docker](docker.md) on the **All apps** page.
 * A server that stays **Not set up**, or a job that **Failed**: open the server; the box above its tabs shows what went wrong.
 * A game that sets its ports in its own config file: add them under **Ports** with **Add a port**, so the firewall opens them.
 * An account that may not manage services sees only the **Console** and **Activity** tabs.
@@ -57,4 +57,4 @@ For friends outside your home, forward the server's ports on your router (`192.1
 * Old backups are removed by the limits in **Settings**; the newest always stays.
 * **Delete** asks whether to remove **The server only** (its files and backups stay) or **The server and its files**, which cannot be undone. Uninstalling Game Servers stops the servers but keeps their settings, worlds and backups; installing it again brings them back.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

@@ -1,4 +1,4 @@
-# 🔋 UPS
+# 🔋 Power & UPS
 
 Watches the UPS (uninterruptible power supply) your Ignis box runs on. When the power fails, it shuts down your machines, containers and apps in the order you choose, then Ignis, before the battery is empty, and starts them again when the power is back. Other devices on the same UPS, such as a Synology, can follow it through Ignis and shut down too.
 
@@ -6,7 +6,7 @@ Watches the UPS (uninterruptible power supply) your Ignis box runs on. When the 
 
 ## Installing
 
-Install **UPS** from the [Extensions](../apps.md) page, in the **Misc** group. You need a UPS connected one of three ways:
+Install **Power & UPS** from the [All apps](../apps.md) page, in the **Apps** group. You need a UPS connected one of three ways:
 
 - by **USB cable** to your Ignis box,
 - through the UPS's own **network card** (SNMP),
@@ -16,7 +16,7 @@ Ignis uses Network UPS Tools (NUT), which knows most UPS brands.
 
 ## First steps
 
-1. Open **UPS** in the sidebar, under **Misc**, and go to the **Connection** tab.
+1. Open **Power & UPS** in the sidebar, under **Apps**, and go to the **Connection** tab.
 2. Pick how the UPS is connected:
    - **USB cable**: the UPSes on the USB ports are listed with their driver; **Use this one** fills it in, and **Search again** looks once more. **usbhid-ups** fits most UPSes (APC, Eaton, CyberPower and many more), even many that are not listed.
    - **Network card (SNMP)**: the address of the UPS's network card, the **SNMP version** and the **Community** (v1, v2c) or user and passwords (v3).
@@ -30,7 +30,7 @@ Ignis uses Network UPS Tools (NUT), which knows most UPS brands.
 
 Whether the box runs on mains power or on battery, the battery charge and the load. **Now** shows the battery, runtime left, load and voltages, with **Test the battery** to start the UPS's own battery test. **The UPS** shows its model, connection, driver and the result of the last battery test. **The last day** draws one reading a minute. **Events** lists when the power went and came back, a low battery, a UPS that cannot be reached and every shutdown.
 
-Each event also goes to the bell, and by email or webhook as **System › Email & notifications** sends it on (see [System](../system.md)).
+Each event also goes to the bell, and by email or webhook as **Settings › Notifications** sends it on (see [System](../system.md)).
 
 ### Shutdown
 
@@ -61,4 +61,4 @@ The other way round, Ignis can follow a UPS that a Synology watches: on the Syno
 - The **Overview** page shows the UPS under **All details** of **This appliance**, and says at the top when it needs a look.
 - The settings, the events and the last day of readings survive a system update.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

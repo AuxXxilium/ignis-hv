@@ -6,7 +6,7 @@ Live TV brings your TV channels to Ignis. Watch them in the browser, record prog
 
 ## Installing
 
-Install Live TV from the [Extensions](../apps.md) page.
+Install Live TV from the [All apps](../apps.md) page.
 
 - **Requires:** the [Media Runtime](media-runtime.md), for watching in the browser, converting channels that are not sent as H.264 (for example MPEG-2 from DVB, on the graphics card when there is one) and DVB channels. It is installed with Live TV.
 - **Works better with:** [Video Station](video.md), whose library then shows your recordings.
@@ -63,4 +63,4 @@ The **Port** is 5004 unless you change it. Under **On these networks**, tick the
 - Each programme is recorded into a folder of its own and saved as MKV when it ends, copied without losing quality. Back up the recordings folder with [Backup & Sync](backup-sync.md) like any other.
 - **Uninstall** keeps the channels, the guide, your rules and your recordings, for a later install.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

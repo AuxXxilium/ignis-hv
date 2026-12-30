@@ -1,16 +1,16 @@
 # 🗄️ Storage
 
-Everything about disks and space is on the **Storage** page (in the **Host** group of the sidebar, beside **Monitor**). It has four tabs: **Storage** (your files: disk images, ISOs and machine folders), **Disks** (volumes, drives and adding storage), **Health** and **Analyzer**.
+Disks and space are on two pages in the **This device** group of the sidebar. **Files** holds your files: shares, disk images, ISOs and machine folders. **Storage** has three tabs: **Drives** (volumes, drives and adding storage), **Usage** and **Check**.
 
 ## Where your data lives
 
 The installer set up one **data volume**, called **Appliance data** in the interface. It holds your machines, disk images, ISOs, containers, apps and settings, apart from the system, so an update never touches it. You can add more disks later as **storage volumes**.
 
-## The Storage tab
+## The Files page
 
 <img alt="Files: the disk images with a folder per machine, the shares and the volumes on the left" src="../assets/guide/storage.png" width="100%">
 
-The cards at the top lead to **Appliance data**, its **Disk images** and **ISOs**, and each storage volume, with how full each is. Below them is a file browser for disk images, ISOs and machine files. Folders are named for what they hold; rest the pointer on a name to see its full path, and **Copy path** copies it.
+The list on the left leads to your shares and to **Appliance data**, its **Disk images** and **ISOs**, and each storage volume, with how much is free. Beside it is a file browser. Folders are named for what they hold; rest the pointer on a name to see its full path, and **Copy path** copies it.
 
 ### Disk images and ISOs
 
@@ -30,13 +30,13 @@ A right-click on a file, a folder or the list offers the same.
 * **qcow2** grows as the guest writes, so the size you choose is a ceiling, and it can hold snapshots. **raw** is slightly faster but takes its full size at once. Choose qcow2 unless you have a reason not to
 * A folder marked **Machine folder** belongs to the machine of that name: its disks, its UEFI settings and its TPM. It cannot be renamed
 * A disk or ISO that a machine still uses cannot be deleted. Remove it from the machine first
-* The largest file you can upload is 4 GB unless you change it under **System › Name & access › Uploads**. An upload that breaks off halfway leaves the old file untouched
+* The largest file you can upload is 4 GB unless you change it under **Settings › General › Uploads**. An upload that breaks off halfway leaves the old file untouched
 
-## The Disks tab
+## The Drives tab
 
 <img alt="Storage › Drives: the volumes with their free space and their drives, and a free drive" src="../assets/guide/storage-disks.png" width="100%">
 
-**Disks** lists your storage volumes and every drive in the box.
+**Drives** lists your storage volumes and every drive in the box.
 
 **+** (**Add storage**) turns disks that Ignis does not use into a new volume. Only free disks are offered: anything Ignis runs from, or that holds a mounted volume or an array, is never listed.
 
@@ -122,7 +122,7 @@ It works on ext4, XFS and btrfs volumes. On a ZFS volume the SSDs join the pool 
 
 ### Encryption
 
-The **Encryption** card on the **Disks** tab encrypts **Appliance data** and every ext4 or btrfs volume, one switch each, like FileVault on a Mac. Nothing is copied or erased: the volume is encrypted where it is, while your machines keep running on it.
+The **Encryption** card on the **Drives** tab encrypts **Appliance data** and every ext4 or btrfs volume, one switch each, like FileVault on a Mac. Nothing is copied or erased: the volume is encrypted where it is, while your machines keep running on it.
 
 * Turned on, it starts at the next restart and then runs in the background. The card shows how far it got. A power cut in between does no harm: it carries on at the next start
 * You get a **recovery key** once, 48 digits. **Download** or copy it and keep it somewhere other than the appliance. **New recovery key** replaces it, and the old one stops working
@@ -155,7 +155,7 @@ Shared folders for your computers (SMB like a NAS, SFTP, FTPS) and Drive in the 
 
 <img alt="Storage › Check: the data check, a healthy RAID 1 array and its filesystems" src="../assets/guide/storage-health.png" width="100%">
 
-**Health** shows what a disk's own verdict alone does not: the errors the filesystems, arrays and pools have recorded, storage errors in the system log, each disk's error log and self-tests. Opening the page never wakes a disk that has spun down. Everyone signed in can read it; starting a test needs the storage permission.
+**Check** shows what a disk's own verdict alone does not: the errors the filesystems, arrays and pools have recorded, storage errors in the system log, each disk's error log and self-tests. Opening the page never wakes a disk that has spun down. Everyone signed in can read it; starting a test needs the storage permission.
 
 ### The data check
 
@@ -172,13 +172,13 @@ A mirror or a RAID 5 keeps a second copy of everything, but only the copy that i
 * **Cable errors** usually mean a cable or a port, not the disk
 * **Self-test**: a short one takes minutes, a long one most of a day. **Surface scan** reads every sector from Ignis and names the ranges it could not read
 
-Spin-down and TRIM are set on the **Disks** tab (see [Settings of a volume](#settings-of-a-volume)).
+Spin-down and TRIM are set on the **Drives** tab (see [Settings of a volume](#settings-of-a-volume)).
 
-A failing disk, an array missing a disk, filesystem errors and unreadable sectors also appear under the bell, and by email if you set that up (see [System › Email & notifications](system.md#email--notifications)).
+A failing disk, an array missing a disk, filesystem errors and unreadable sectors also appear under the bell, and by email if you set that up (see [Settings › Notifications](system.md#notifications)).
 
 ## Storage Analyzer
 
-**Analyzer** shows what uses the space on your volumes:
+**Usage** shows what uses the space on your volumes:
 
 * **Space by folder**: a map of the folders; click one to look inside
 * **By kind of file** and **By last change**
@@ -186,7 +186,7 @@ A failing disk, an array missing a disk, filesystem errors and unreadable sector
 * **Duplicates** (files of 1 MB or more that are the same), **Empty folders**, and files **Not changed for three years**
 * **Growth**: how the used space grew day by day
 
-It scans every night (02:30 unless you set another time) and when you press **Scan now**, at the lowest priority so your machines do not notice it. A right-click on a file or folder opens it in Storage, copies its path, or moves a file in a share to that share's recycle bin, from where Drive can restore it. Every list can be saved as CSV.
+It scans every night (02:30 unless you set another time) and when you press **Scan now**, at the lowest priority so your machines do not notice it. A right-click on a file or folder opens it in Files, copies its path, or moves a file in a share to that share's recycle bin, from where Drive can restore it. Every list can be saved as CSV.
 
 ---
 

@@ -6,7 +6,7 @@ Antivirus scans your shares, and if you like the system itself, for viruses, tro
 
 ## Installing
 
-Install **Antivirus** from the [Extensions](../apps.md) page. It scans the shares you made in [Drive & Shares](drive-shares.md); you can add other folders to scan as well.
+Install **Antivirus** from the [All apps](../apps.md) page. It scans the shares you made in [Drive & Shares](drive-shares.md); you can add other folders to scan as well.
 
 * When it first starts, it downloads the virus definitions (about 110 MB).
 * Memory: the scanner takes about 1 GB while it runs. With **Keep the scanner loaded** on, it keeps that memory all the time.
@@ -45,7 +45,7 @@ A finding's **...** menu (or a right-click on its row) also has **Exclude this f
 
 ## How it tells you
 
-When it finds something, the bell at the top says so. If **System › Email & notifications** sends security messages by email or webhook, you get them there too (see [System](../system.md)).
+When it finds something, the bell at the top says so. If **Settings › Notifications** sends security messages by email or webhook, you get them there too (see [System](../system.md)).
 
 ## Good to know
 
@@ -58,4 +58,4 @@ When it finds something, the bell at the top says so. If **System › Email & no
 * Antivirus also watches shares you add or choose after it started.
 * Your files stay where they are. Only infected files are moved into quarantine, with a note of where each came from. **Restore** puts a quarantined file back in its place (next to the original name if a new file has taken it).
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)

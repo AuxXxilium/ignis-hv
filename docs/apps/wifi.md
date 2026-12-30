@@ -1,10 +1,10 @@
 # 📶 WiFi
 
-WiFi lets a WiFi card in your Ignis box serve a WiFi of its own, or connect Ignis to an existing WiFi. Use it to make Ignis your home router with WiFi, to give guests a WiFi of their own, or to run a box that has no network cable. WiFi has no page of its own: once it is installed, each WiFi card shows as a card under **Network & Firewall › Networks**, and you set it up there.
+WiFi lets a WiFi card in your Ignis box serve a WiFi of its own, or connect Ignis to an existing WiFi. Use it to make Ignis your home router with WiFi, to give guests a WiFi of their own, or to run a box that has no network cable. WiFi has no page of its own: once it is installed, each WiFi card shows as a card under **Network › Networks**, and you set it up there.
 
 ## Installing
 
-Install **WiFi** from the [Extensions](../apps.md) page. It needs no other app.
+Install **WiFi** from the [All apps](../apps.md) page. It needs no other app.
 
 It brings the drivers and firmware for WiFi cards from Intel, MediaTek, Realtek, Qualcomm Atheros and Broadcom. You need such a card in the box: the WiFi card's settings appear only when WiFi is installed and Ignis finds a card. Not sure your card is supported? **Driver Check** on Ignis's **Info** page lists every WiFi card with the driver it uses, and says when the WiFi app has a driver for it.
 
@@ -12,7 +12,7 @@ WiFi is built for the kernel of your Ignis release. After a system update it upd
 
 ## First steps
 
-1. Open **Network & Firewall**, go to the **Networks** tab and press **Edit** on your WiFi card. Its editor opens on the **WiFi** section.
+1. Open **Network**, go to the **Networks** tab and press **Edit** on your WiFi card. Its editor opens on the **WiFi** section.
 2. Check the **Country** (two letters, such as `DE` or `US`) behind the gear on **Networks** (**Settings for all networks**). It decides which channels and power are allowed. Until you save one, Ignis takes the country of your box's time zone.
 3. With no WiFi made yet, the WiFi section opens on **New WiFi**. Enter the **WiFi name** and the **Password** (8 to 63 characters), and pick the **Security**: **WPA2 and WPA3 (recommended)**, **WPA3 only** or **WPA2 only**.
 4. Tick the **Bands** the WiFi should be on: 2.4, 5 and 6 GHz.
@@ -20,7 +20,7 @@ WiFi is built for the kernel of your Ignis release. After a system update it upd
 
 ## What you find in the WiFi section
 
-Across the top, one tab per WiFi you serve, then **Join a WiFi** and **Radios**. **New WiFi** makes another one, for example a guest WiFi beside your own. The **?** on the Network & Firewall page explains it in its WiFi section.
+Across the top, one tab per WiFi you serve, then **Join a WiFi** and **Radios**. **New WiFi** makes another one, for example a guest WiFi beside your own. The **?** on the Network page explains it in its WiFi section.
 
 ### A WiFi you serve
 
@@ -60,4 +60,4 @@ Your phones, laptops and TVs see the WiFi name you chose and connect with its pa
 * For 2.4 and 5 GHz at the same time, you need two radios: two WiFi cards, or a card that is two radios.
 * The WiFis, their timers and the country are part of Ignis's own settings. The WiFi app itself only brings the drivers, so updating or reinstalling it leaves your WiFis as they are.
 
-[All apps](README.md) · [Extensions page](../apps.md)
+[All apps](README.md) · [Installing apps](../apps.md)
