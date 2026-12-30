@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.30
+
+*2026-12-30*
 
 **Security**
 
