@@ -12,6 +12,7 @@ What each Ignis release brings, the newest first.
 - Local Desktop: a screen change goes back by itself after 15 seconds unless you keep it. Ctrl+Alt+Backspace puts every monitor back to automatic.
 - Local Desktop: touch and pen turn with the picture.
 - Local Desktop: the box's own screen opens in the desktop layout again.
+- Benchmark: the shared result no longer has a "Loader" line. "OS" names Ignis and its version.
 
 ## 26.12.30
 
