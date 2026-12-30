@@ -12,6 +12,7 @@ What each Ignis release brings, the newest first.
 - Local Desktop: a screen change goes back by itself after 15 seconds unless you keep it. Ctrl+Alt+Backspace puts every monitor back to automatic.
 - Local Desktop: touch and pen turn with the picture.
 - Local Desktop: the box's own screen opens in the desktop layout again.
+- **iPhone and iPad: a long press opens the menu** of a file, a machine, an app and every other row, without marking the text under your finger.
 - Benchmark: the shared result no longer has a "Loader" line. "OS" names Ignis and its version.
 - **AI: other apps now reach your AI over HTTPS**, with the certificate of your Ignis. If you already have tokens, HTTP stays on until you turn it off under Other apps.
 
