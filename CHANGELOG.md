@@ -2,6 +2,11 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+- **Link, Hosts:** every linked device shows its readings, and the gear chooses which.
+- Arc Control's Fleet shows more values of an Ignis host.
+
 ## 26.12.30
 
 *2026-12-30*
