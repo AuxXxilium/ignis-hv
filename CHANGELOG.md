@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 26.12.30.1
+
+*2026-12-30*
 
 - **Security: please update Ignis and its extensions.** A file with a specially made name could make Files, share links, Photos, Video, Audio, Documents and Game Servers send another file of the device.
 - **Ignis speaks Turkish (Türkçe)**, the interface, all extensions, the recovery screens and the Ignis app. English fills in whatever is missing. Corrections are welcome.
