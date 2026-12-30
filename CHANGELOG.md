@@ -6,6 +6,9 @@ What each Ignis release brings, the newest first.
 
 **With this release Ignis moves from alpha to beta.** Everything planned for the first stage is in: storage, network and router, virtual machines and containers, apps and backup. Things can still go wrong, so keep a backup of what matters to you, and tell us what you find.
 
+- **Drive & Shares: rights for single folders inside a share.** They are the same over Files, the network, SFTP and FTP, and in the media apps. The rights dialog of a folder shows who may do what.
+- Security: a folder downloaded as a zip, also through a public link, no longer brings along what a link inside it points to elsewhere.
+
 ## 26.12.30.1
 
 *2026-12-30*
