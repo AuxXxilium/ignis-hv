@@ -2,7 +2,7 @@
 
 AI runs language models on your own Ignis, on its graphics card where it has one, beside the online services you already use (OpenAI, Anthropic, Gemini and others), all in one chat. Ask questions about your own documents without sending them anywhere, try open models on the GPU you have, and give other apps one address for every model.
 
-<img alt="AI: the engine on the GPU, local models and online providers" src="../../assets/screenshots/apps/ai.png" width="100%">
+<img alt="AI: a chat with a model on this device, with the earlier chats beside it" src="../../assets/screenshots/apps/ai.png" width="100%">
 
 ## Installing
 

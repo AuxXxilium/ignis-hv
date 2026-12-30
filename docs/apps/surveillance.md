@@ -2,7 +2,7 @@
 
 Surveillance records your IP cameras on your Ignis box, without a cloud subscription. You get a live grid in the browser, recording all the time or on motion, motion events on a timeline, and clips to download. With the Vision Runtime it also recognises people, vehicles, animals, faces and number plates, and alerts you.
 
-<img alt="Surveillance: four cameras live in a grid, two recording, one with motion" src="../../assets/screenshots/apps/surveillance.png" width="100%">
+<img alt="Surveillance: four cameras live in a grid, three recording, one with motion" src="../../assets/screenshots/apps/surveillance.png" width="100%">
 
 ## Installing
 

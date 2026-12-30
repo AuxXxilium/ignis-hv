@@ -2,7 +2,7 @@
 
 The base of everything media and graphics, installed once instead of in every app: the one FFmpeg (with `ffmpeg` and `ffprobe`), the graphics card's drivers for video and 3D, the libraries that read music tags and photo details, support for HEIC pictures, and the one DLNA server for TVs and players.
 
-<p><img alt="Media Runtime: FFmpeg with its hardware paths, VirtIO GPU (3D) and the graphics cards" src="../../assets/screenshots/apps/media.png" width="100%"></p>
+<p><img alt="Media Runtime: the graphics card with its video paths, and 3D for Linux machines" src="../../assets/screenshots/apps/media.png" width="100%"></p>
 
 ## Installing
 

@@ -124,7 +124,7 @@ A paperless archive: scans, PDFs and photos of letters become searchable PDFs, f
 
 **Use it for:** going paperless at home or in a small office; finding last year's invoice or a contract by a word in it; a scanner that saves into a share and Documents files it.
 
-<img alt="Documents: filed letters as tiles with their correspondents, types and tags" src="assets/screenshots/apps/documents.png" width="100%">
+<img alt="Documents: filed letters as tiles with the search and filters above them" src="assets/screenshots/apps/documents.png" width="100%">
 
 #### 💾 Backup & Sync
 
@@ -280,7 +280,7 @@ Runs servers for Minecraft, Valheim, Factorio and about 145 more games, with a c
 
 **Use it for:** a Minecraft world for your children and their friends; a server for your gaming group that runs when nobody's PC is on.
 
-<p><img alt="Game Servers: five servers with players and usage" src="assets/screenshots/apps/games.png" width="49%"> <img alt="Game Servers: a Minecraft server's add-ons from Modrinth" src="assets/screenshots/apps/games-addons.png" width="49%"></p>
+<p><img alt="Game Servers: four servers with players and usage" src="assets/screenshots/apps/games.png" width="49%"> <img alt="Game Servers: a Minecraft server's add-ons from Modrinth" src="assets/screenshots/apps/games-addons.png" width="49%"></p>
 
 #### 🗃️ Git Server
 
@@ -294,7 +294,7 @@ Runs language models on your own GPU, beside online services such as OpenAI, Ant
 
 **Use it for:** asking questions about your own documents without sending them anywhere; trying open models on the GPU you have; one chat for the online services you already pay for.
 
-<img alt="AI: the engine on the GPU, local models and online providers" src="assets/screenshots/apps/ai.png" width="100%">
+<img alt="AI: a chat with a model on this device, with the earlier chats beside it" src="assets/screenshots/apps/ai.png" width="100%">
 
 #### 🌍 Web Browser
 
@@ -318,7 +318,7 @@ Runs Windows programs in your browser without a Windows licence. Each environmen
 
 **Use it for:** an old Windows program you still need, from any device; a tool that should only see one folder.
 
-<img alt="Windows Apps: three sets of Windows programs with their icons" src="assets/screenshots/apps/winapps.png" width="100%">
+<img alt="Windows Apps: two sets of Windows programs with their icons" src="assets/screenshots/apps/winapps.png" width="100%">
 
 #### 📱 Android Apps
 
@@ -334,7 +334,7 @@ The Ignis desktop you know from the browser, on a monitor plugged into the box i
 
 **Use it for:** a box in the living room or the office that you use right where it stands; checking on Ignis without another computer.
 
-<img alt="Local Desktop: the graphics card, resolution and keyboard layout for the monitor at the box" src="assets/screenshots/apps/localdesktop.png" width="100%">
+<img alt="Local Desktop: the desktop is on the monitor, with the graphics card, the resolution and the keys to switch" src="assets/screenshots/apps/localdesktop.png" width="100%">
 
 ### 🧰 Runtimes
 
@@ -352,7 +352,7 @@ The screen the Web Browser, Windows Apps, Android Apps, Remote Desktop and the L
 
 **Use it for:** you rarely add it yourself; it lets the apps above draw their screens, on your graphics card where there is one.
 
-<p><img alt="Display Runtime: the graphics cards and the running sessions" src="assets/screenshots/apps/display.png" width="49%"> <img alt="Media Runtime: FFmpeg's hardware paths and the graphics cards" src="assets/screenshots/apps/media.png" width="49%"></p>
+<p><img alt="Display Runtime: the graphics cards and the running sessions" src="assets/screenshots/apps/display.png" width="49%"> <img alt="Media Runtime: the graphics card with its video paths, and 3D for Linux machines" src="assets/screenshots/apps/media.png" width="49%"></p>
 
 #### 🌐 Web Runtime
 
@@ -380,7 +380,7 @@ Watches the UPS your box runs on. When the power fails it shuts down your machin
 
 **Use it for:** no broken disks or VMs after a power cut; other servers on the same UPS told to shut down too.
 
-<img alt="UPS: on mains power, the battery and a day with a short power cut" src="assets/screenshots/apps/ups.png" width="100%">
+<img alt="Power &amp; UPS: on mains power with the battery ready, the power drawn now and what it costs" src="assets/screenshots/apps/ups.png" width="100%">
 
 #### 💡 LED Control
 

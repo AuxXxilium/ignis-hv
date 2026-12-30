@@ -2,7 +2,7 @@
 
 Watches the UPS (uninterruptible power supply) your Ignis box runs on. When the power fails, it shuts down your machines, containers and apps in the order you choose, then Ignis, before the battery is empty, and starts them again when the power is back. Other devices on the same UPS, such as a Synology, can follow it through Ignis and shut down too.
 
-<img alt="UPS: on mains power, the battery and a day with a short power cut" src="../../assets/screenshots/apps/ups.png" width="100%">
+<img alt="Power &amp; UPS: on mains power with the battery ready, the power drawn now and what it costs" src="../../assets/screenshots/apps/ups.png" width="100%">
 
 ## Installing
 

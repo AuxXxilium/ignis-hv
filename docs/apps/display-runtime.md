@@ -2,7 +2,7 @@
 
 The screen the Web Browser, Windows Apps, Android Apps, Remote Desktop and the [Local Desktop](local-desktop.md) run on. It draws their sessions on a graphics card of your box (or on the processor when no card is free) and streams the app screens and the machine consoles to your browser. It was called the **Graphics Runtime** before.
 
-<p><img alt="Display Runtime: where new sessions draw, the ports of the app screens and the running sessions" src="../../assets/screenshots/apps/display.png" width="100%"></p>
+<p><img alt="Display Runtime: app screens are ready, the running sessions and the graphics cards" src="../../assets/screenshots/apps/display.png" width="100%"></p>
 
 ## Installing
 

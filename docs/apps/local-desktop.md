@@ -2,7 +2,7 @@
 
 The Ignis desktop on a monitor plugged into the box itself. You get the same desktop you know from the browser, with your icons, pinned apps and wallpaper, and work on it with a keyboard and mouse at the box. Handy when the box sits under your desk or next to the TV, or when you just want to check something without picking up another computer.
 
-<img alt="Local Desktop: the screen's state, the graphics cards with their monitors, and the settings" src="../../assets/screenshots/apps/localdesktop.png" width="100%">
+<img alt="Local Desktop: the desktop is on the monitor, with the graphics card, the resolution and the keys to switch" src="../../assets/screenshots/apps/localdesktop.png" width="100%">
 
 ## Installing
 

@@ -2,7 +2,7 @@
 
 Game Servers runs dedicated servers for multiplayer games on your Ignis: Minecraft (Java and Bedrock, with Paper, Fabric, Forge and modpacks), Factorio, Valheim and the games LinuxGSM supports, 149 in the catalog. Each server has a live console, players, settings, files, mods, backups and timetables. A Minecraft world for your children and their friends, or a server for your gaming group, keeps running when nobody's PC is on.
 
-<p><img alt="Game Servers: five servers with players and usage" src="../../assets/screenshots/apps/games.png" width="49%"> <img alt="Game Servers: a Minecraft server's add-ons from Modrinth" src="../../assets/screenshots/apps/games-addons.png" width="49%"></p>
+<p><img alt="Game Servers: four servers with players and usage" src="../../assets/screenshots/apps/games.png" width="49%"> <img alt="Game Servers: a Minecraft server's add-ons from Modrinth" src="../../assets/screenshots/apps/games-addons.png" width="49%"></p>
 
 ## Installing
 
