@@ -6,6 +6,7 @@ What each Ignis release brings, the newest first.
 
 - **Link, Hosts:** every linked device shows its readings, and the gear chooses which.
 - Arc Control's Fleet shows more values of an Ignis host.
+- **Storage: a RAID from another system that is not running is protected, whatever its kind.** Its drives are no longer offered as free, and erasing one asks for the name of the volume.
 
 ## 26.12.30
 
