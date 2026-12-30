@@ -7,6 +7,11 @@ What each Ignis release brings, the newest first.
 - **Link, Hosts:** every linked device shows its readings, and the gear chooses which.
 - Arc Control's Fleet shows more values of an Ignis host.
 - **Storage: a RAID from another system that is not running is protected, whatever its kind.** Its drives are no longer offered as free, and erasing one asks for the name of the volume.
+- **Local Desktop: set resolution, refresh rate, orientation and size for each monitor**, at the box with a right-click and Screen, or from any other device.
+- Local Desktop: several monitors side by side, each with its own desktop, or the same picture on all. Every monitor has a number and can show it large on its own screen.
+- Local Desktop: a screen change goes back by itself after 15 seconds unless you keep it. Ctrl+Alt+Backspace puts every monitor back to automatic.
+- Local Desktop: touch and pen turn with the picture.
+- Local Desktop: the box's own screen opens in the desktop layout again.
 
 ## 26.12.30
 
