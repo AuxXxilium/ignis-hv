@@ -5,6 +5,8 @@ What each Ignis release brings, the newest first.
 ## Next
 
 - **Overview: the window no longer freezes while you change its size.** At a few sizes the drawing of the mainboard went back and forth without end, and the browser tab stood still.
+- **Pages stay where you are reading.** When new figures came in, Network > Overview could go back to its top. Only what changed is drawn again now, and a page that goes to its top by itself is put back, in the apps too.
+- **Network and firewall: everything on the page is kept current.** The firewall's state, the adapters, WiFi, Blocked and unusual traffic stayed as they were when the page was opened. One reading that fails no longer empties the map.
 
 ## 26.12.31
 
