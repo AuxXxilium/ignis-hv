@@ -2,6 +2,10 @@
 
 What each Ignis release brings, the newest first.
 
+## Next
+
+- **Overview: the window no longer freezes while you change its size.** At a few sizes the drawing of the mainboard went back and forth without end, and the browser tab stood still.
+
 ## 26.12.31
 
 *2026-12-31*
