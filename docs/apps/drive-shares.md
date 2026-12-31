@@ -52,6 +52,25 @@ If you may write to the share, **Edit** opens text, Markdown, code and CSV files
 
 **Create link** shows the address with **Copy** and a QR code for a phone.
 
+### Rights for single folders
+
+A folder inside a share can have rights of its own, for example `Taxes` in `Family`, which only the parents may open. They are the same in Files, over SMB, FTP and SFTP, and in Photos, Video and Audio.
+
+<p><img alt="Rights for the folder Taxes: the parents may change it, for everyone else it is closed" src="../../assets/screenshots/apps/drive-rights.png" width="60%"></p>
+
+1. In **Files**, right-click the folder and choose **Rights for this folder…**. You need the storage permission for it.
+2. Choose for each group and each user: the arrow (as the folder above), the lock (closed), the eye (may see) or the pencil (may change). The three boxes at the top show at once who may do what.
+3. **Save**. Closed folders are closed right away; in a large share, writing the rights to all files takes a little longer.
+
+**As the folder above** takes the rights off again. The settings of a share (its pencil) list its **Folders with their own rights**.
+
+* What you choose for a user counts before what you choose for their groups. If one of a user's groups is closed out, so is the user.
+* A folder can only narrow or widen things for people who may use the share. It lets nobody new into it.
+* A closed folder is closed with everything in it. Rights further down do not open it again.
+* Guests, computers that connect by NFS, and players such as TVs get only what the least entitled entry gets.
+* The rights go along when the folder is moved or renamed inside the share. A copy starts without any.
+* Whoever manages the storage still reaches every folder in Files, Photos, Video and Audio. Docker does not know these rights: who may manage extensions can give a container any folder.
+
 ### Converting
 
 **Convert** turns videos into H.264 in MP4 (or H.265 / AV1), music into AAC or MP3, and HEIC, TIFF, WebP and BMP pictures into JPEG. The new file goes beside the original or into another folder. **Convert new files here…** on a folder converts everything new that arrives there. Converting needs the [Media Runtime](media-runtime.md) and uses the graphics card when it can.
