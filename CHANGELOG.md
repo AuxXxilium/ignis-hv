@@ -10,6 +10,7 @@ What each Ignis release brings, the newest first.
 - **Security: Backup & Sync and rights on folders.** A folder put back from a backup older than its rights was open again as it was on that day. Now the rights of today hold.
 - **Web Station: WordPress is safer and faster.** A PHP file that got into the uploads through a hole in a plugin no longer runs. Pictures, fonts, styles and scripts stay in the visitor's browser for a while, so the next page opens faster.
 - **Benchmark 2.0: what the kernel gets through, and honest storage figures.** Storage is measured past every cache, with 4K accesses and the time the slowest 1% take; older storage results do not compare. The new kernel test leaves the disks out. CPU and GPU scores stay comparable. Results you publish go to nDesk and the public score list.
+- **Background work leaves the fast cores to you.** On processors with performance and efficiency cores, backups and Ignis's own background services run on the efficiency cores from the start. What you have chosen yourself stays as it is.
 
 ## 26.12.31
 
