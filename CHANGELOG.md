@@ -8,6 +8,7 @@ What each Ignis release brings, the newest first.
 - **Pages stay where you are reading.** When new figures came in, Network > Overview could go back to its top. Only what changed is drawn again now, and a page that goes to its top by itself is put back, in the apps too.
 - **Network and firewall: everything on the page is kept current.** The firewall's state, the adapters, WiFi, Blocked and unusual traffic stayed as they were when the page was opened. One reading that fails no longer empties the map.
 - **Security: Backup & Sync and rights on folders.** A folder put back from a backup older than its rights was open again as it was on that day. Now the rights of today hold.
+- **Web Station: WordPress is safer and faster.** A PHP file that got into the uploads through a hole in a plugin no longer runs. Pictures, fonts, styles and scripts stay in the visitor's browser for a while, so the next page opens faster.
 
 ## 26.12.31
 
