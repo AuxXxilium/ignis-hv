@@ -2,7 +2,9 @@
 
 What each Ignis release brings, the newest first.
 
-## Next
+## 27.01.02
+
+*2027-01-02*
 
 - **Important for RAID: a restart while a RAID was still syncing could, in rare cases, take a drive out of it;** a RAID 5 or 6 could then fail to start. Ignis now stops the sync first and continues it after the start. If a RAID stands still although all its drives are there, Storage offers to start it again.
 - **The names of your home network stay at home.** Devices can be reached as `name.lan`, and lookups of their names and private addresses no longer go to your provider or public DNS servers, with and without AdGuard Home. The ending can be changed under Network > Router & DHCP.
