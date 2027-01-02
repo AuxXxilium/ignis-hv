@@ -4,12 +4,21 @@ What each Ignis release brings, the newest first.
 
 ## Next
 
+- **Important for RAID: a restart while a RAID was still syncing could, in rare cases, take a drive out of it;** a RAID 5 or 6 could then fail to start. Ignis now stops the sync first and continues it after the start. If a RAID stands still although all its drives are there, Storage offers to start it again.
+- **The names of your home network stay at home.** Devices can be reached as `name.lan`, and lookups of their names and private addresses no longer go to your provider or public DNS servers, with and without AdGuard Home. The ending can be changed under Network > Router & DHCP.
+- **User data: a place for your own files on the drive Ignis runs on.** With a single drive you can now make shares there. A part always stays free for Ignis, and the free space you see already leaves it out. New installations with one drive have it from the start, others find it under Storage.
+- **DNS for virtual machines and containers.** Each private network can use the servers of this appliance, AdGuard Home or your own. On bridged networks it works where Ignis hands out the addresses.
+- **A choice of two kernels.** Settings > Kernel & memory offers the newer Linux 7.3 beside the standard one. It is tried for one start and kept only when network, data and the interface are fine; otherwise the standard one starts again by itself. Both are built for more speed.
+- **AdGuard Home: custom rules are a simple list** of addresses, allowed or blocked, with search and tidying up. Devices appear there by the names you gave them in Ignis.
+- **Network: a clearer map.** Each network is a card with its devices as tiles, and a network without a name is simply the "Home network". Remote access is now called "VPN & DynDNS".
+- **Dialogs on the apps' pages take clicks again,** and scroll bars have the look of the interface again in Chrome and Edge.
+- **Calmer cards:** the coloured corners are gone. Only what needs attention has a gentle tint and a dot beside its name.
 - **Overview: the window no longer freezes while you change its size.** At a few sizes the drawing of the mainboard went back and forth without end, and the browser tab stood still.
 - **Pages stay where you are reading.** When new figures came in, Network > Overview could go back to its top. Only what changed is drawn again now, and a page that goes to its top by itself is put back, in the apps too.
 - **Network and firewall: everything on the page is kept current.** The firewall's state, the adapters, WiFi, Blocked and unusual traffic stayed as they were when the page was opened. One reading that fails no longer empties the map.
 - **Security: Backup & Sync and rights on folders.** A folder put back from a backup older than its rights was open again as it was on that day. Now the rights of today hold.
 - **Web Station: WordPress is safer and faster.** A PHP file that got into the uploads through a hole in a plugin no longer runs. Pictures, fonts, styles and scripts stay in the visitor's browser for a while, so the next page opens faster.
-- **Benchmark 2.0: what the kernel gets through, and honest storage figures.** Storage is measured past every cache, with 4K accesses and the time the slowest 1% take; older storage results do not compare. The new kernel test leaves the disks out. CPU and GPU scores stay comparable. Results you publish go to nDesk and the public score list.
+- **Benchmark 2.0: what the kernel gets through, and honest storage figures.** Storage is measured past every cache, with 4K accesses and the time the slowest 1% take; older storage results do not compare. The new kernel test leaves the disks out. CPU and GPU scores stay comparable. Results you publish go to nDesk and the public score list. The processor's clock is measured, so it is right on every processor.
 - **Background work leaves the fast cores to you.** On processors with performance and efficiency cores, backups and Ignis's own background services run on the efficiency cores from the start. What you have chosen yourself stays as it is.
 
 ## 26.12.31
