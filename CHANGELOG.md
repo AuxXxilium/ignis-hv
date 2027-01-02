@@ -13,6 +13,8 @@ What each Ignis release brings, the newest first.
 - **Network: a clearer map.** Each network is a card with its devices as tiles, and a network without a name is simply the "Home network". Remote access is now called "VPN & DynDNS".
 - **Encrypting a large drive starts right away.** The restart before it read the whole drive first, which could take hours.
 - **Dialogs on the apps' pages take clicks again,** and scroll bars have the look of the interface again in Chrome and Edge.
+- **Your machine's name at the top.** Once you have given Ignis a host name of your own, it stands in the header, the menu and the browser tab instead of "Ignis HV", so several machines are easy to tell apart. The sign-in page does not show it.
+- **Fewer false alarms:** a container download, an export or a speed test that finishes while the page is asking is no longer shown as broken off, and an Intel graphics unit with little to do shows its clock instead of standby.
 - **Calmer cards:** the coloured corners are gone. Only what needs attention has a gentle tint and a dot beside its name.
 - **Overview: the window no longer freezes while you change its size.** At a few sizes the drawing of the mainboard went back and forth without end, and the browser tab stood still.
 - **Pages stay where you are reading.** When new figures came in, Network > Overview could go back to its top. Only what changed is drawn again now, and a page that goes to its top by itself is put back, in the apps too.
