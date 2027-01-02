@@ -11,6 +11,7 @@ What each Ignis release brings, the newest first.
 - **A choice of two kernels.** Settings > Kernel & memory offers the newer Linux 7.3 beside the standard one. It is tried for one start and kept only when network, data and the interface are fine; otherwise the standard one starts again by itself. Both are built for more speed.
 - **AdGuard Home: custom rules are a simple list** of addresses, allowed or blocked, with search and tidying up. Devices appear there by the names you gave them in Ignis.
 - **Network: a clearer map.** Each network is a card with its devices as tiles, and a network without a name is simply the "Home network". Remote access is now called "VPN & DynDNS".
+- **Encrypting a large drive starts right away.** The restart before it read the whole drive first, which could take hours.
 - **Dialogs on the apps' pages take clicks again,** and scroll bars have the look of the interface again in Chrome and Edge.
 - **Calmer cards:** the coloured corners are gone. Only what needs attention has a gentle tint and a dot beside its name.
 - **Overview: the window no longer freezes while you change its size.** At a few sizes the drawing of the mainboard went back and forth without end, and the browser tab stood still.
