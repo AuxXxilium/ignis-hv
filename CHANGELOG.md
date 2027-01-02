@@ -17,6 +17,7 @@ What each Ignis release brings, the newest first.
 - **Dialogs on the apps' pages take clicks again,** and scroll bars have the look of the interface again in Chrome and Edge.
 - **Your machine's name in the browser tab.** Once you have given Ignis a host name of your own, the tab shows it instead of "Ignis HV", so several machines are easy to tell apart. The sign-in page does not show it.
 - **Fewer false alarms:** a container download, an export or a speed test that finishes while the page is asking is no longer shown as broken off, and an Intel graphics unit with little to do shows its clock instead of standby.
+- **Drive & Shares (updated on the same day): files on a remote server.** "Download as zip" and "Convert new files here" are no longer offered there; they did not work. Single files download as before. If you updated earlier, get the new version under All apps.
 - **Calmer cards:** the coloured corners are gone. Only what needs attention has a gentle tint and a dot beside its name.
 - **Overview: the window no longer freezes while you change its size.** At a few sizes the drawing of the mainboard went back and forth without end, and the browser tab stood still.
 - **Pages stay where you are reading.** When new figures came in, Network > Overview could go back to its top. Only what changed is drawn again now, and a page that goes to its top by itself is put back, in the apps too.
